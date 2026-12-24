@@ -126,10 +126,10 @@ pgRNA 出核后:一部分被翻译成蛋白;一部分被包进新核衣壳,再�
 | 步骤 | 药物类别 | 代表药 |
 |------|---------|-------|
 | ① 附着 | Entry Inhibitor | Bulevirtide |
-| ④ cccDNA | (尚无药)CRISPR 在研 | — |
+| ④ cccDNA | (尚无获批药)基因编辑在研 | PBGENE-HBV(I 期) |
 | ⑤ 逆转录 | 核苷类似物 NUCs | ETV / TDF / TAF |
-| ⑤ mRNA | siRNA / ASO | Bepirovirsen、VIR-2218 |
-| ⑥ 装配 | Capsid Modulator | ABI-H3733 |
+| ⑤ mRNA | siRNA / ASO | Bepirovirsen(2026 年获批)、Xalnesiran(在研) |
+| ⑥ 装配 | Capsid Modulator | ALG-000184(在研) |
 | HBsAg 输出 | siRNA / ASO | 同上 |
 | 免疫耐受 | 治疗性疫苗 / PD-1 / TLR | 多款在研 |
 

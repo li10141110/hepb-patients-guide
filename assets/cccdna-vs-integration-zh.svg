@@ -117,7 +117,7 @@
     <text x="270" y="622" fill="#059669">✅ 有效</text>
     <text x="450" y="622" fill="#059669">✅ 有效</text>
     <text x="640" y="622" fill="#059669">深度下降 2-3 log</text>
-    <text x="810" y="622" fill="#f97316">III 期</text>
+    <text x="810" y="622" fill="#f97316">ASO 已获批</text>
   </g>
   <line x1="55" y1="630" x2="900" y2="630" stroke="#e2e8f0"/>
 
@@ -126,7 +126,7 @@
     <text x="270" y="647" fill="#f97316">▲ 切补货</text>
     <text x="450" y="647" fill="#dc2626">❌ 无效</text>
     <text x="640" y="647" fill="#f97316">不显著降</text>
-    <text x="810" y="647" fill="#f97316">II/III 期</text>
+    <text x="810" y="647" fill="#f97316">II 期</text>
   </g>
   <line x1="55" y1="655" x2="900" y2="655" stroke="#e2e8f0"/>
 
@@ -135,7 +135,7 @@
     <text x="270" y="672" fill="#059669">✅ 直接切</text>
     <text x="450" y="672" fill="#f97316">⚠️ 风险大</text>
     <text x="640" y="672" fill="#059669">彻底清除潜力</text>
-    <text x="810" y="672" fill="#dc2626">临床前</text>
+    <text x="810" y="672" fill="#dc2626">I 期</text>
   </g>
 
   <text x="480" y="705" text-anchor="middle" font-size="10" font-weight="600" fill="#4c1d95">💡 siRNA / ASO 是**唯一能"通吃两个来源"**的机制,这就是它们的革命性</text>

@@ -12,17 +12,19 @@ Capsid Assembly Modulator(CAM)就打这一步。
 
 **两大家族,打法不同:**
 
-**A. CAM-I(异型装配,Heterologous)**
+**A. CAM-I(异型装配,文献里也叫 CAM-A,Aberrant)**
 - 干扰核心蛋白之间的正确对接
 - 结果:装配出**畸形的、非功能性的外壳**
 - 无法包住 pgRNA,复制中断
-- 代表:Bersacapavir(JNJ)、ABI-H3733
+- 代表:GLS4、RO7049389(Roche)
 
 **B. CAM-E(空壳装配,Empty)**
 - 让核心蛋白装得更快,但**是空的**
 - 装配的外壳里**没有 pgRNA**
 - 复制中断 + 减少 cccDNA 补货
-- 代表:**ALG-000184**(新一代,见下文)
+- 代表:**ALG-000184**(新一代,见下文)、Bersacapavir(JNJ,已终止)
+
+> ⚠️ **旧版更正**:以前把 Bersacapavir 归为 CAM-I。按 [2025 年综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC11925432/)的分类,它属于 **CAM-E**。
 
 不管是哪种,结果都是——**新病毒装不出来,cccDNA 池的补货被切断**。
 
@@ -51,18 +53,13 @@ CAM 的独特价值:
 
 ### CAM-I 家族(异型装配)
 
-**ABI-H3733**(Assembly Biosciences → now Gilead)
-- 二代 CAM-I
-- II 期进行中
-- 强效核衣壳畸形化
-- ABI-H2158(前身)—— 因肝毒性 II 期终止,现换为 H3733
+**GLS4**(东阳光,中国)、**RO7049389**(Roche)
+- 都做过 II 期
 
-**JNJ-56136379 / Bersacapavir**(Janssen)
-- 曾是最有希望的 CAM-I
-- **2022 年终止开发**(详见下文)
+### Assembly Biosciences 的系列
 
-**RG7907 / RG7834**(Roche)
-- II 期,部分数据显示合成致死效应
+- **ABI-H2158**:因肝毒性在 II 期终止
+- **ABI-4334**(新一代):Ib 期完成后,Gilead 在 2026 年 3 月放弃了选择权,公司正在另找合作伙伴([Fierce Biotech 2026-03-20](https://www.fiercebiotech.com/biotech/gilead-turns-down-chance-take-assemblys-phase-1-stage-hbv-antiviral))
 
 ### CAM-E 家族(空壳装配)⭐
 
@@ -86,7 +83,7 @@ CAM 的独特价值:
 
 **为什么 ALG-000184 值得持续关注:**
 - UHN II 期数据读出后,将是 CAM-E 家族最重要的临床验证
-- 若数据积极,CAM-E 可能在下一代联合方案里取代失败的 CAM-I
+- 若数据积极,CAM-E 可能成为下一代联合方案的一环
 
 **其他若干候选,细节待用 ClinicalTrials.gov 最新核对。**
 
@@ -145,9 +142,11 @@ CAM 的独特价值:
 
 ### B-SUPREME Phase 2 会告诉我们什么
 
+> 📅 **2026 年 4 月**:第一次中期分析没有触发"无效"停止线,监查委员会建议把 HBeAg 阴性组从原计划扩大到 100 人;FDA 给予快速通道资格。**疗效数据仍处于盲态,没有公布**([Aligos 公告 2026-04-14](https://investor.aligos.com/news-releases/news-release-details/aligos-therapeutics-announces-first-interim-analysis-results))。
+
 目前进行中的 **B-SUPREME 试验(NCT06963710)** 是关键:
 - **200 名患者,48 周 ALG-000184 单药 vs TDF**
-- 2025 年 7 月启动,预计 2027 年 3 月读出
+- 2025 年启动,预计 2027 年读出主要结果
 - 全球 50+ 中心,包括**多伦多、温哥华、Edmonton**
 - 主要终点:HBV DNA < LLOQ(10 IU/mL)
 
@@ -160,8 +159,9 @@ CAM 的独特价值:
 Bersacapavir 曾是最有希望的 CAM 候选。**Janssen 在 2022 年终止了它的开发**。
 
 原因:
-- III 期数据显示,即使联合 NUC + siRNA + Bersacapavir,停药后 HBsAg 反弹率仍高
-- 三药联合方案在**治愈终点上没有显著优势**
+- **IIb 期**(不是 III 期)REEF-1、REEF-2 的结果不理想
+- REEF-2:siRNA + Bersacapavir + 核苷药治疗 48 周,停药后**没有一人**达到功能性治愈([REEF-2](https://air.unimi.it/handle/2434/1157595))
+- REEF-1:加了 Bersacapavir 的组,达到停药标准的比例(9%)反而低于单用 siRNA 的组(16-19%)([2025 年综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC11925432/))
 
 **教训:**
 
@@ -177,10 +177,10 @@ Bersacapavir 曾是最有希望的 CAM 候选。**Janssen 在 2022 年终止了�
 
 基于最新数据,学界对两大家族的认知正在更新:
 
-- **CAM-E(空壳)** — ALG-000184 用 96 周数据证明:不仅能压 DNA/RNA,还能显著降 HBcrAg 和 HBsAg。双重机制(空壳装配 + 阻断 cccDNA 核输入)是关键。
-- **CAM-I(异型)** — 对已存在的核衣壳破坏更彻底,但 Bersacapavir 的失败让这一派需要新的临床证据
+- **CAM-E(空壳)** — ALG-000184 的 96 周数据在 2025 年 AASLD 年会上报告过,提示 HBcrAg 和 HBsAg 也会下降;但还没有同行评审发表,只能算"值得期待",不能算"证明"
+- **CAM-I(异型)** — 同样缺少停药后治愈的证据
 
-**ABI-H3733**(CAM-I)试图突破 Bersacapavir 的困境;**ALG-000184**(CAM-E)则在 UHN 的 II 期试验中接受更大样本验证。两条路线谁跑赢,还有待 II/III 期头对头数据。
+**两类都还没有拿出"停药后治愈"的数据。** 谁更好,要等 II/III 期。
 
 ---
 
@@ -242,11 +242,11 @@ CAM 领域正在经历一次**重新定位**:
 
 - CAM 干扰**核衣壳装配**,切断 cccDNA 补货
 - 两大家族:**CAM-I**(异型装配) vs **CAM-E**(空壳装配)
-- ⭐ **ALG-000184**(pevifoscorvir sodium)是唯一进入 Phase 2 的 CAM-E
+- ⭐ **ALG-000184**(pevifoscorvir sodium)是目前最受关注的 CAM-E,Phase 2 进行中
 - **已发表数据(28 天,PMID 41554267)**:HBV DNA 降 3-4 log,部分 HBeAg 阳性患者 HBsAg 降 0.2-0.8 log
 - **96 周长期数据(声称 HBsAg 降 1.5 log,HBcrAg 降 3.5 log)尚未同行评审发表**,需等待
 - **B-SUPREME Phase 2(NCT06963710)**:200 人,48 周单药 vs TDF,2027 年读出,全球 50+ 中心含多伦多/温哥华
-- Bersacapavir(JNJ)III 期止步——CAM 单靠自己不够
+- Bersacapavir(JNJ,也是 CAM-E)IIb 期止步——CAM 单靠自己不够
 - 定位:**联合疗法中的"补货切断者"**——HBsAg 下降有限,需联合 siRNA/ASO
 
 ---

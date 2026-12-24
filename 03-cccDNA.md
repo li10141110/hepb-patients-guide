@@ -134,7 +134,7 @@ HBsAg 有两个来源:
 
 **A. 让它沉默** — 不消灭,但让它不再转录。表观遗传学修饰、干扰转录因子。安全,但一解除抑制病毒就复活。
 
-**B. 直接切(CRISPR/Cas9)** — 用基因编辑在 cccDNA 上切一刀。理论上一次根除,但递送难、可能误伤宿主基因组。目前临床前,少数进 I 期。
+**B. 直接切(CRISPR/Cas9)** — 用基因编辑在 cccDNA 上切一刀。理论上一次根除,但递送难、可能误伤宿主基因组。2026 年 11 月,ARCUS 基因编辑药 PBGENE-HBV 公布了首批人体肝穿数据:两名患者 cccDNA 下降约 10 倍和 35 倍。这是公司公布的极小样本,还不能说明能治愈([Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data),详见 [Ch 28](./28-CRISPR.md))。
 
 **C. 碱基编辑** — 不切,只精确改写关键碱基,让病毒基因失活。更精细,但离临床更远。
 

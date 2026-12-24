@@ -55,7 +55,7 @@ CRISPR 系统必须**送到肝细胞核内**。这是最大难题。
 - **LNP(脂质纳米颗粒)** — 新冠 mRNA 疫苗的技术,可能是首选
 - **电穿孔** — 体外治疗,不适合肝
 
-**LNP + mRNA-Cas9 是目前最看好的组合**——参考 Intellia 的镰刀细胞病成功案例。
+**LNP + mRNA-Cas9 是目前最看好的组合**——参考 Intellia 用 LNP 在体内编辑肝脏基因(转甲状腺素蛋白淀粉样变性)的临床经验。
 
 **② 脱靶(Off-target)**
 
@@ -86,10 +86,18 @@ CRISPR/Cas9 蛋白本身来自细菌,人体可能产生**抗 Cas9 抗体**——
 
 ## 目前的临床进展
 
-**Precision BioSciences(ARCUS)**
-- 用了改良的 Cas9(叫 ARCUS 核酸酶)
-- **临床前 → 早期 I 期**
-- 靶向 cccDNA 关键位点
+**Precision BioSciences:PBGENE-HBV(ARCUS)** ⭐
+
+- ARCUS 是一种**归巢核酸内切酶**,**不是 Cas9**,也不需要向导 RNA(旧版写成"改良的 Cas9",有误)
+- 用 LNP 递送 mRNA,切割 cccDNA,同时让整合 DNA 失活
+- 📅 **已进入 I 期人体试验** ELIMINATE-B(NCT06680232)。2026 年 11 月 AASLD 年会公布([Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data)):
+  - 25 名患者,共 59 次给药
+  - 24 名可评估患者的 HBsAg 都有下降,最多接近 94%
+  - **两名患者的配对肝穿:cccDNA 下降约 10 倍和 35 倍**
+  - 主要副作用是输注反应;选定剂量组无严重不良事件,1 例 ALT 一过性升到 306
+  - II 期 ELIMINATE-B2 计划 2027 年第一季度开始给药
+
+**怎么看这些数据?** 这是公开资料里少有的、在人体肝组织中看到 cccDNA 明显下降的报告,意义很大。但是:**肝穿只有 2 个人;公告没有报告任何人 HBsAg 转阴;数据来自公司,尚未同行评审。** 离"根治"还很远。
 
 **Excision BioTherapeutics**
 - 曾开发抗 HIV 的 CRISPR 药物
@@ -99,7 +107,7 @@ CRISPR/Cas9 蛋白本身来自细菌,人体可能产生**抗 Cas9 抗体**——
 - 复旦大学、上海科技大学等实验室
 - 主要在临床前
 
-**综合来说:CRISPR 治乙肝目前仍在早期临床或临床前阶段。距离获批,预计还有 5-10 年。**
+**综合来说:基因编辑治乙肝已经从临床前走到 I 期,即将进入 II 期。距离获批,预计仍要 5-10 年(我的推测)。**
 
 ---
 
@@ -199,9 +207,9 @@ CRISPR 是**乙肝领域最激动人心也最有争议的方向**。
 
 ## 📍 本章要点
 
-- CRISPR 是**唯一能直接消除 cccDNA 的技术**
+- 基因编辑(CRISPR、ARCUS 等)是**目前唯一直接针对 cccDNA 本身的思路**
 - 四大挑战:递送、脱靶、覆盖率、免疫反应
-- 目前处于**临床前 → 早期 I 期**
+- 进展最快的 **PBGENE-HBV(ARCUS)已在 I 期**,首次报告人体肝内 cccDNA 下降(仅 2 例肝穿)
 - LNP + mRNA-Cas9 是最看好的递送方式
 - **碱基编辑**和 **Prime Editing** 是更精细的变种
 - 监管门槛极高,时间线保守估计 10-20 年
@@ -210,6 +218,7 @@ CRISPR 是**乙肝领域最激动人心也最有争议的方向**。
 ---
 
 **延伸阅读**
+- [Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data)
 - Ramanan V. et al. *CRISPR/Cas9 cleavage of HBV cccDNA*. Sci Rep. 2015
 - Yang HC, Chen PJ. *The potential and challenges of CRISPR-Cas9 for HBV*. Emerg Microbes Infect. 2018
 

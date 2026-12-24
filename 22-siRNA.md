@@ -37,27 +37,24 @@ siRNA = **small interfering RNA**(小干扰 RNA)。
 
 ## 目前的主要候选药
 
-**Vir-2218**(Vir Biotechnology)
-- 皮下注射
-- 每 4 周一次
-- 已进入 II/III 期
-- 常与 Peg-IFN 或治疗性抗体 VIR-3434 联合
+> 📅 **2026 年 12 月核对**:截至目前,**还没有任何 siRNA 获批用于乙肝**。几款药的名字和东家都变了,容易混淆:
 
-**JNJ-3989**(Arrowhead / Janssen)
-- 也叫 ARO-HBV
-- II/III 期
-- 与 NUCs 联合
+**Xalnesiran**(Roche,原名 RG6346 / DCR-HBVS)
+- II 期结果发表于 NEJM(2024 年 12 月),见下文
 
-**RG6346**(Roche / Dicerna)
-- 也叫 DCR-HBVS
-- II 期
-- 数据显示强力 HBsAg 下降
+**Daplusiran/Tomligisiran**(GSK,原名 JNJ-3989 / ARO-HBV)
+- Arrowhead 发明,Janssen 开发过,现归 GSK
+- 正在做"先 siRNA、后 Bepirovirsen"的 IIb 期 B-United([GSK 试验登记](https://www.gsk-studyregister.com/trials/218309))
 
-**Elebsiran**(Alnylam)
-- II 期
-- 半衰期长,给药频率更低
+**Elebsiran**(Vir,原名 VIR-2218)
+- **旧版把 Elebsiran 和 VIR-2218 列成两个药,其实是同一个**(Alnylam 发明,授权给 Vir)
+- 乙肝方向没有合作伙伴就不进 III 期([Vir 公告 2025-05](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx));丁肝方向 III 期已达主要终点
 
-**中国候选药**:恒瑞、正大天晴、Silence Therapeutics 合作项目等,详细阶段待用最新数据核对。
+**Imdusiran**(Arbutus,AB-729)
+- 公司称 IIa 期有 8 人达到功能性治愈,后续随访又增加 2 人;IIb 期在筹备([Arbutus 2026 Q2](https://www.technologypresswirenetherlands.com/article/933607709-arbutus-reports-second-quarter-2026-financial-results-and-provides-corporate-update))
+
+**HRS-5635**(恒瑞)
+- 中国 III 期,约 540 人,预计 2028 年完成([36氪 2026](https://eu.36kr.com/en/p/3852263194121219))
 
 ---
 
@@ -80,22 +77,26 @@ GalNAc(N-乙酰半乳糖胺)是肝细胞表面 **ASGPR 受体**特异识别的�
 
 一些代表性临床数据:
 
-**JNJ-3989 + NUC**:
-- HBsAg 下降 **1.5-2.5 log**
-- 大部分患者达到 < 100 IU/mL
-- 少数达到 < 10 IU/mL
+**Xalnesiran(NEJM,II 期)**——停药 24 周后 HBsAg 转阴率([Healio 对 NEJM 论文的报道](https://www.healio.com/news/gastroenterology/20250121/chronic-hbv-treatment-with-xalnesiran-plus-immunomodulator-confers-highest-hbsag-loss)):
 
-**VIR-2218 单药**:
-- HBsAg 下降 **1.5-1.7 log**
-- 部分患者接近功能性治愈的临界值
+| 方案 | 转阴率 |
+|------|--------|
+| siRNA 单用(+ 核苷药) | 3-7% |
+| siRNA + Ruzotolimod(TLR7) | 12% |
+| **siRNA + Peg-IFN** | **23%** |
+| 只用核苷药 | 0% |
 
-**siRNA + Peg-IFN**:
-- HBsAg 下降更深
-- 少数达到 HBsAg 转阴(约 5-15%)
+转阴**只出现在**基线 HBsAg < 1000 的人里。
 
-**siRNA + 治疗性疫苗或 PD-1**:
-- 早期数据显示叠加效应
-- 停药后维持率仍在观察中
+**JNJ-3989 + Bersacapavir + 核苷药(REEF-2)**([REEF-2](https://air.unimi.it/handle/2434/1157595)):
+- 48 周时 HBsAg 平均降 1.9 log
+- 停掉所有药后,**0 人**达到功能性治愈
+- 但停药 48 周时仍有 47% 的人 HBsAg < 100(对照组 15%)
+
+**Elebsiran + Tobevibart(MARCH)**([Vir 公告 2025-05](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx)):
+- 功能性治愈 4%(2/51);加 Peg-IFN 10%(3/30)
+
+**一句话:siRNA 降 HBsAg 很强,但"降得低"不等于"治愈"。加上免疫药才有像样的转阴率。**
 
 ---
 
@@ -144,9 +145,9 @@ siRNA 和 ASO 常被并列讨论,但机制略有不同:
 | 靶点选择 | 更严格 | 灵活性略高 |
 | 给药频率 | 4-12 周 | 每周(bepirovirsen) |
 | 递送 | GalNAc | 部分 GalNAc,部分裸露 |
-| 代表药 | VIR-2218、JNJ-3989 | Bepirovirsen |
+| 代表药 | Xalnesiran、Elebsiran | Bepirovirsen(已获批) |
 
-**都是 mRNA 层面攻击,效果类似,细节不同。**
+**都是 mRNA 层面攻击,但临床结果并不一样:** 到目前为止,ASO 单药加核苷药的停药治愈率更高,已经获批;siRNA 降得更持久,但单用很少治愈。有一种解释是 Bepirovirsen 还能直接刺激免疫,这一点仍在研究。
 
 ---
 
@@ -174,13 +175,11 @@ siRNA 和 ASO 常被并列讨论,但机制略有不同:
 
 ## 5-10 年后的图景
 
-如果我押注,siRNA 是**未来 5 年最有可能获批的新型药物之一**。
+**以下是推测,不是承诺:**
 
-**可能的场景:**
-
-- **2027-2029** — Bepirovirsen(ASO)或 VIR-2218(siRNA)获批,作为核苷药**附加**方案
-- **2030+** — siRNA + 免疫的联合方案获批
-- **2035+** — siRNA 加入初治标准方案,替代或与 NUC 组合
+- **2026** — ASO 药物 Bepirovirsen 已经先一步获批
+- **2027-2028** — B-United 等"siRNA → ASO"序贯试验、恒瑞 III 期陆续有结果
+- **2030 前后** — 首个 siRNA 可能获批,大概率是联合方案
 
 **siRNA 不会独自治愈乙肝,但它是"第一次真正在 HBsAg 上取得突破"的药物类别。**
 
@@ -192,14 +191,15 @@ siRNA 和 ASO 常被并列讨论,但机制略有不同:
 - **通吃 cccDNA 和整合 DNA 两个来源**
 - 靠 GalNAc 递送,精准到肝
 - HBsAg 深度下降 2-3 log(核苷药做不到)
-- 主要候选:**VIR-2218、JNJ-3989、RG6346、Elebsiran**
+- 主要候选:**Xalnesiran、Daplusiran/Tomligisiran、Elebsiran、Imdusiran、HRS-5635**;**都还没获批**
 - 单药不能治愈,需要联合免疫策略
-- **是未来 5 年最有希望获批的新型药物之一**
+- 加 Peg-IFN 后停药转阴率约 23%(II 期,小样本)
 
 ---
 
 **延伸阅读**
-- Yuen MF. et al. *JNJ-3989 in chronic HBV*. Lancet Gastroenterol Hepatol. 2022
-- Gane E. et al. *VIR-2218 clinical data*. J Hepatol. 2023
+- Xalnesiran II 期:[PubMed 39774313](https://pubmed.ncbi.nlm.nih.gov/39774313/)
+- [REEF-2](https://air.unimi.it/handle/2434/1157595)(NCT04129554)
+- [Vir 公告 2025-05](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx)
 
 > 下一章 → [Ch 23 · ASO](./23-ASO.md)

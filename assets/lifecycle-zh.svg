@@ -63,8 +63,8 @@
     <text x="410" y="452" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="600">4. 病毒硬盘</text>
     <text x="410" y="465" text-anchor="middle" font-size="9" fill="#334155">viral reservoir</text>
     <rect x="345" y="475" width="130" height="30" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
-    <text x="410" y="489" text-anchor="middle" font-size="10" font-weight="600" fill="#92400e">🔬 CRISPR</text>
-    <text x="410" y="501" text-anchor="middle" font-size="9" fill="#92400e">(临床前 preclinical)</text>
+    <text x="410" y="489" text-anchor="middle" font-size="10" font-weight="600" fill="#92400e">🔬 基因编辑</text>
+    <text x="410" y="501" text-anchor="middle" font-size="9" fill="#92400e">(I 期 Phase 1)</text>
   </g>
 
   <!-- ⑤ 转录 + 逆转录 -->
@@ -134,7 +134,7 @@
     <rect x="30" y="600" width="900" height="90" rx="10" fill="#faf5ff" stroke="#a855f7"/>
     <text x="50" y="625" font-size="13" font-weight="700" fill="#6b21a8">免疫层面 · Immune Layer</text>
     <text x="50" y="646" font-size="11" fill="#581c87">上面是"打病毒"。但要真正治愈,还要"唤醒免疫"——</text>
-    <text x="50" y="665" font-size="11" fill="#581c87">💊 治疗性疫苗(VTP-300)· PD-1 抑制剂 · TLR 激动剂 · 中和抗体(VIR-3434)</text>
+    <text x="50" y="665" font-size="11" fill="#581c87">💊 治疗性疫苗· PD-1 抑制剂 · TLR 激动剂 · 中和抗体(VIR-3434)</text>
     <text x="50" y="682" font-size="10" fill="#7c3aed">"降抗原(siRNA)+ 唤醒免疫(疫苗+PD-1)"是当前最热的联合思路</text>
   </g>
 

@@ -4,6 +4,32 @@
 
 ---
 
+## 📅 2026 年 12 月更新所用的来源
+
+**指南**
+- [WHO 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11462912)(执行摘要);[EASL 2025](https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext)、[EASL 2025 中文要点](https://pmc.ncbi.nlm.nih.gov/articles/PMC12861808/);[AASLD/IDSA 2025](https://journals.lww.com/hep/fulltext/2026/04000/aasld_isda_practice_guideline_on_treatment_of.24.aspx);[APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/);[中国 2022 版](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/)、[贾继东教授解读](https://www.cn-healthcare.com/articlewm/20230307/content-1520483.html)
+
+**流行病学**
+- [WHO 乙肝实况报道](https://www.who.int/news-room/fact-sheets/detail/hepatitis-b);[WHO《2026 全球肝炎报告》](https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/hepatitis/reports/global-hepatitis-report-2026);[世界肝炎联盟对 WHO 2026 报告的简报](https://www.worldhepatitisalliance.org/wp-content/uploads/2026/07/WHO-Global-Report-2026-Briefing_Final.pdf);[HBSN 2025 综述,含 2020 年全国血清学调查](https://hbsn.amegroups.org/article/view/133540/html);中国行动计划 2025—2030:[行动计划报道](https://www.jiemian.com/article/13343640.html)
+
+**Bepirovirsen**
+- III 期论文 [NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131);[FDA 说明书](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf);96 周数据 [HCPLive 2026-11,AASLD 年会报道](https://www.hcplive.com/view/bepirovirsen-functional-cure-durable-through-week-96-in-chronic-hepatitis-b)
+- 日本 [GSK 公告 2026-08-24](https://www.gsk.com/media/yd3hdtnz/bepirovirsen-japan-approval-sea.pdf);中国 [新华网 2026-11-27](https://www.news.cn/health/20261127/32235d39d1d34ac9b00a158ff3c8e507/c.html)、[新浪财经 2026-11-26](https://finance.sina.com.cn/roll/2026-11-26/doc-inkaapnv8830095.shtml)
+
+**其他药物**
+- 派格宾:[央视网 2025-10-13](https://jiankang.cctv.com/2025/10/13/ARTIr8EPyjUOfwyCx4GXhClp251013.shtml);Xalnesiran:[Healio 对 NEJM 论文的报道](https://www.healio.com/news/gastroenterology/20250121/chronic-hbv-treatment-with-xalnesiran-plus-immunomodulator-confers-highest-hbsag-loss);[REEF-2](https://air.unimi.it/handle/2434/1157595);MARCH:[Vir 公告 2025-05](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx);VTP-300:[Barinthus 公告 2025 Q1](https://investors.barinthusbio.com/news-releases/news-release-details/barinthus-bio-reports-first-quarter-2025-financial-results-and)
+- ALG-000184:[Aligos 公告 2026-04-14](https://investor.aligos.com/news-releases/news-release-details/aligos-therapeutics-announces-first-interim-analysis-results);ABI-4334:[Fierce Biotech 2026-03-20](https://www.fiercebiotech.com/biotech/gilead-turns-down-chance-take-assemblys-phase-1-stage-hbv-antiviral);PBGENE-HBV:[Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data);AHB-137:[AusperBio 公告 2025-12-22](https://www.prnewswire.com/news-releases/ausperbio-completes-patient-enrollment-in-phase-iii-aushine-study-of-ahb-137-for-chronic-hepatitis-b-302647929.html)
+- 立贝韦塔单抗:[北京生命科学研究所转发的公司公告 2026-01-23](http://www.nibs.ac.cn/newsshow.php?cid=4&sid=14&id=2917)
+- Bulevirtide:[Gilead 公告 2026-05-22](https://www.gilead.com/news/news-details/2026/fda-grants-accelerated-approval-to-gileads-hepcludex-bulevirtide-gmod-the-first-and-only-approved-treatment-for-chronic-hepatitis-delta-virus-hdv);ECLIPSE 1:[ECLIPSE 1 报道 2026-11](https://www.panabee.com/news/vir-biotechnology-phase-3-eclipse-1-trial-meets-primary-endpoint-with-44-response-rate-i);B-United:[GSK 试验登记](https://www.gsk-studyregister.com/trials/218309);Imdusiran:[Arbutus 2026 Q2](https://www.technologypresswirenetherlands.com/article/933607709-arbutus-reports-second-quarter-2026-financial-results-and-provides-corporate-update)
+- 国内管线:[36氪 2026](https://eu.36kr.com/en/p/3852263194121219);综述:[2025 年综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC11925432/)
+
+**早治疗的证据**
+- ATTENTION 试验:[Lancet Gastroenterol Hepatol 2025;10:295-305](https://pure.korea.ac.kr/en/publications/early-antiviral-treatment-with-tenofovir-alafenamide-to-prevent-s/)
+
+> 证据强弱不同:指南、NEJM 论文、药品说明书最可靠;会议数据、公司公告次之;媒体报道最弱,正文里都注明了来源类型。
+
+---
+
 ## 综合入门
 
 - **WHO. *Global Hepatitis Report*.** 最新版
@@ -66,9 +92,8 @@
 - AASLD *HCC Practice Guidance*. Hepatology. 2023.
 
 **指南对比:**
-- Terrault NA. et al. *AASLD 2018 HBV Guidance*. Hepatology.
-- *EASL 2017 Clinical Practice Guidelines*. J Hepatol.
-- Sarin SK. et al. *APASL 2015/2022 Guidelines*. Hepatol Int.
+- 现行版本见本页开头"2026 年 12 月更新所用的来源"
+- 已被取代的旧版:AASLD 2018、EASL 2017、APASL 2015
 - 中华医学会肝病学分会. *慢性乙型肝炎防治指南 2022 版*.
 
 ---
@@ -106,7 +131,7 @@
 
 **ASO:**
 - Yuen MF. et al. *Bepirovirsen in HBV: B-Clear*. NEJM. 2022.
-- GSK. *B-Well trial* on ClinicalTrials.gov.
+- Hou J. et al. *Phase 3 Results of Bepirovirsen Treatment for Chronic Hepatitis B Virus Infection*. [NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131)
 
 **Capsid Modulators:**
 - Yuen MF. et al. *Capsid inhibitors in HBV*. J Hepatol. 2022.
@@ -206,7 +231,7 @@
 ---
 
 **Jason Lee, PhD**
-**乙肝治愈手册 · V3.1 · 2026**
+**乙肝治愈手册 · V3.3 · 2026**
 
 ---
 
