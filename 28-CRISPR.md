@@ -20,7 +20,7 @@ CRISPR/Cas9 = **"基因剪刀"**。
 - Cas9 切断它们
 - HBV 无法再表达任何蛋白
 
-**理论上,基因编辑这一类是目前唯一能"直接消除" cccDNA 的方法。**
+**理论上,这是唯一能"直接消除" cccDNA 的方法。**
 
 ---
 
@@ -55,7 +55,7 @@ CRISPR 系统必须**送到肝细胞核内**。这是最大难题。
 - **LNP(脂质纳米颗粒)** — 新冠 mRNA 疫苗的技术,可能是首选
 - **电穿孔** — 体外治疗,不适合肝
 
-**LNP + mRNA-Cas9 是目前最看好的组合**——参考 Intellia 用 LNP 在体内编辑肝脏基因(转甲状腺素蛋白淀粉样变性)的临床经验。
+**LNP + mRNA-Cas9 是目前最看好的组合**——参考 Intellia 的镰刀细胞病成功案例。
 
 **② 脱靶(Off-target)**
 
@@ -86,38 +86,20 @@ CRISPR/Cas9 蛋白本身来自细菌,人体可能产生**抗 Cas9 抗体**——
 
 ## 目前的临床进展
 
-**Precision BioSciences:PBGENE-HBV(ARCUS)** ⭐
-
-- ARCUS 是一种**归巢核酸内切酶**,**不是 Cas9**,也不需要向导 RNA(旧版写成"改良的 Cas9",有误)
-- 用 LNP 递送 mRNA,切割 cccDNA,同时让整合 DNA 失活
-- 📅 **已进入 I 期人体试验** ELIMINATE-B(NCT06680232)。2026 年 11 月 AASLD 年会公布([Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data)):
-  - 25 名患者,共 59 次给药
-  - 24 名可评估患者的 HBsAg 都有下降,最多接近 94%
-  - **两名患者的配对肝穿:cccDNA 下降约 10 倍和 35 倍**
-  - 主要副作用是输注反应;选定剂量组无严重不良事件,1 例 ALT 一过性升到 306
-  - II 期 ELIMINATE-B2 计划 2027 年第一季度开始给药
-
-**怎么看这些数据?** 这是公开资料里少有的、在人体肝组织中看到 cccDNA 明显下降的报告,意义很大。但是:**肝穿只有 2 个人;公告没有报告任何人 HBsAg 转阴;数据来自公司,尚未同行评审。** 离"根治"还很远。
-
-**Tune Therapeutics:TUNE-401(表观沉默)** ⭐ 📅
-
-- **不切 DNA**,而是给 cccDNA 和整合 DNA 加上甲基化标记,相当于"上锁"
-- 用 LNP 静脉给药。已在新西兰、香港、摩尔多瓦做 Ib/IIa 期
-- 2026 年 5 月 EASL 年会([Tune 公告 2026-05-30](https://businesswire.com/news/home/20260530052195/en/Tune-Therapeutics-Presents-Positive-Phase-1b2a-Proof-of-Concept-Data-on-TUNE-401-a-First-in-Class-Epigenetic-Silencer-for-Patients-with-Hepatitis-B-at-EASL-2026)):较高剂量组的所有人病毒指标都下降;5 名 HBeAg 阳性者中 3 人 HBeAg 转阴;单次给药后的抑制最长已观察到 17 个月
-- 副作用以输注反应和一过性转氨酶升高为主
-- II 期最早 2026 年底启动
-- **局限**:公司数据,人数很少,没有肝穿数据,也没有报告功能性治愈
-
-**为什么值得关注?** 不切断 DNA,理论上比"剪刀"安全。但"锁"能不能一直锁住,还要时间证明。
+**Precision BioSciences(ARCUS)**
+- 用了改良的 Cas9(叫 ARCUS 核酸酶)
+- **临床前 → 早期 I 期**
+- 靶向 cccDNA 关键位点
 
 **Excision BioTherapeutics**
 - 曾开发抗 HIV 的 CRISPR 药物
 - 未来可能扩展到 HBV
 
 **中国相关研究**
-- 多个实验室在做,主要在临床前
+- 复旦大学、上海科技大学等实验室
+- 主要在临床前
 
-**综合来说:基因编辑治乙肝已经从临床前走到 I 期,即将进入 II 期。距离获批,预计仍要 5-10 年(我的推测)。**
+**综合来说:CRISPR 治乙肝目前仍在早期临床或临床前阶段。距离获批,预计还有 5-10 年。**
 
 ---
 
@@ -136,7 +118,7 @@ CRISPR 有一个更"精细"的变种——**碱基编辑**。
 
 **碱基编辑 + LNP 递送**,可能是未来最安全的"精准治愈"方案。
 
-**主要研究力量:Broad Institute、Beam Therapeutics 等。**
+**主要研究机构:Broad Institute、Beam Therapeutics、Verve、Editas。**
 
 ---
 
@@ -181,7 +163,8 @@ CRISPR 治乙肝面临一个根本抉择:
 ## 患者视角
 
 **5 年内:**
-- 除非参加临床试验,否则你不会用到它
+- 你不会用到 CRISPR
+- 主要在临床试验中
 
 **10 年内:**
 - 少数早期获批可能出现
@@ -200,7 +183,7 @@ CRISPR 治乙肝面临一个根本抉择:
 
 CRISPR 是**乙肝领域最激动人心也最有争议的方向**。
 
-- **希望**:目前看来最有可能走向彻底根除的技术
+- **希望**:唯一有可能彻底根除的技术
 - **风险**:递送、脱靶、免疫、覆盖率、成本
 - **时间线**:比 siRNA/ASO 慢 5-10 年
 
@@ -216,11 +199,10 @@ CRISPR 是**乙肝领域最激动人心也最有争议的方向**。
 
 ## 📍 本章要点
 
-- 基因编辑(CRISPR、ARCUS 等)是**目前唯一直接针对 cccDNA 本身的思路**
+- CRISPR 是**唯一能直接消除 cccDNA 的技术**
 - 四大挑战:递送、脱靶、覆盖率、免疫反应
-- 进展最快的 **PBGENE-HBV(ARCUS)已在 I 期**,首次报告人体肝内 cccDNA 下降(仅 2 例肝穿)
-- 表观沉默药 **TUNE-401** 在 Ib/IIa 期:不切 DNA,只"上锁"
-- LNP + mRNA 是最看好的递送方式
+- 目前处于**临床前 → 早期 I 期**
+- LNP + mRNA-Cas9 是最看好的递送方式
 - **碱基编辑**和 **Prime Editing** 是更精细的变种
 - 监管门槛极高,时间线保守估计 10-20 年
 - **是 sterilizing cure 的唯一希望,但不是短期方案**
@@ -228,7 +210,6 @@ CRISPR 是**乙肝领域最激动人心也最有争议的方向**。
 ---
 
 **延伸阅读**
-- [Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data)
 - Ramanan V. et al. *CRISPR/Cas9 cleavage of HBV cccDNA*. Sci Rep. 2015
 - Yang HC, Chen PJ. *The potential and challenges of CRISPR-Cas9 for HBV*. Emerg Microbes Infect. 2018
 

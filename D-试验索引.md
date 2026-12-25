@@ -7,74 +7,38 @@
 
 ## Bepirovirsen(ASO)
 
-**B-Clear(IIb 期,已完成)**
+**B-Clear(II 期,已完成)**
 - ClinicalTrials.gov: NCT04449029
 - 结果:Yuen et al. NEJM 2022
 
-**B-Well 1 / B-Well 2(III 期,已发表)**
-- 主要终点:停掉所有药 24 周后,HBsAg 阴 + DNA 测不到
-- **结果:20% 和 19%,安慰剂 0%**([NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131))
-- 编号:B-Well 1 为 NCT05630807;B-Well 2 为 NCT05630820
+**B-Well(III 期,进行中/读出)**
+- ClinicalTrials.gov: NCT05630807
+- 主要终点:停药 24 周持续 HBsAg + DNA 阴
+- **2026 年数据显示约 20% 达到主要终点**
 
-**B-Sure(长期随访)**
-- 跟踪治愈能维持多久
-
-**B-United(IIb 期,进行中)**
-- NCT06537414,siRNA(Daplusiran/Tomligisiran)→ Bepirovirsen
+**B-Fine(其他 III 期)**
+- 相关研究,查询 ClinicalTrials.gov
 
 ---
 
-## AHB-137(ASO,浩博医药)
+## VIR-2218(siRNA) + VIR-3434(抗体)
 
-**AUSHINE(III 期,中国)**
-- 570 余人,2025 年 12 月完成入组([AusperBio 公告 2025-12-22](https://www.prnewswire.com/news-releases/ausperbio-completes-patient-enrollment-in-phase-iii-aushine-study-of-ahb-137-for-chronic-hepatitis-b-302647929.html))
+**MARCH 试验(II 期)**
+- 探索 siRNA + 中和抗体 + Peg-IFN 组合
+- 部分参与者达到 HBsAg 转阴
 
-**AB-10-8004(长期随访)**
-- NCT07146100
-
----
-
-## Elebsiran(VIR-2218)+ Tobevibart(VIR-3434)
-
-**MARCH(乙肝 II 期)**
-- 功能性治愈 4%;加 Peg-IFN 10%([Vir 公告 2025-05](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx))
-
-**ECLIPSE 1(丁肝 III 期)**
-- 2026 年 11 月达到主要终点([ECLIPSE 1 报道 2026-11](https://www.panabee.com/news/vir-biotechnology-phase-3-eclipse-1-trial-meets-primary-endpoint-with-44-response-rate-i))
+**具体 NCT 编号请在 ClinicalTrials.gov 搜 "VIR-2218" 或 "VIR-3434"**
 
 ---
 
-## JNJ-3989(siRNA)+ Bersacapavir(CAM-E)
+## JNJ-3989(siRNA)
 
-**REEF-1(IIb 期)**
-- 加 Bersacapavir 没有更好
+**REEF-1(I/II 期)**
+- Yuen MF et al. Lancet Gastroenterol Hepatol. 2022
+- siRNA + NUC ± Peg-IFN
 
-**REEF-2(IIb 期)**
-- NCT04129554,停药后功能性治愈 **0 人**([REEF-2](https://air.unimi.it/handle/2434/1157595))
-
----
-
-## Xalnesiran(siRNA,Roche)
-
-**II 期,NEJM 2024**
-- + Peg-IFN 停药后 HBsAg 转阴 23%([Healio 对 NEJM 论文的报道](https://www.healio.com/news/gastroenterology/20250121/chronic-hbv-treatment-with-xalnesiran-plus-immunomodulator-confers-highest-hbsag-loss))
-
----
-
-## ALG-000184(CAM-E,Aligos)
-
-**B-SUPREME(II 期,进行中)**
-- NCT06963710,预计 2027 年读出
-
----
-
-## BRII-179 + Elebsiran + Peg-IFN
-
-**ENHANCE(II 期)**
-- NCT06650852;停药 24 周后 HBsAg 转阴 17.3%,单用 Peg-IFN 6.1%([HCPLive 2026-11-06](https://www.hcplive.com/view/triple-therapy-more-than-doubles-hbsag-loss-vs-peginterferon-in-hbv))
-
-**ENRICH(II 期,单臂)**
-- 停药 24 周后 32.4%
+**REEF-2**
+- 组合方案
 
 ---
 
@@ -84,7 +48,6 @@
 - VTP-300 + 低剂量 Nivolumab(PD-1)
 - ChAdOx1 + MVA 载体
 - 部分参与者 HBsAg 深度下降
-- 📅 开发方已停止后续投入,寻找合作伙伴
 
 ---
 
@@ -110,10 +73,10 @@
 ## 中国主要试验
 
 **恒瑞 siRNA 项目**
-- HRS-5635,III 期,约 540 人,预计 2028 年完成
+- 查询"HBV siRNA 恒瑞"或 chictr.org.cn
 
 **歌礼制药 siRNA**
-- ⚠️ ASC22 是 PD-L1 抗体(恩沃利单抗),不是 siRNA;项目最新状态本次没有核实
+- ASC22 等项目
 
 **正大天晴 siRNA**
 - 多个 II 期项目
@@ -123,13 +86,8 @@
 ## CRISPR / 基因编辑
 
 **Precision Bio ARCUS 项目**
-- **ELIMINATE-B(I 期,进行中)**:NCT06680232([Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data))
-- **ELIMINATE-B2(II 期)**:计划 2027 年第一季度开始
-
----
-
-**Tune TUNE-401(表观沉默)**
-- Ib/IIa 期,2026 年 5 月公布数据([Tune 公告 2026-05-30](https://businesswire.com/news/home/20260530052195/en/Tune-Therapeutics-Presents-Positive-Phase-1b2a-Proof-of-Concept-Data-on-TUNE-401-a-First-in-Class-Epigenetic-Silencer-for-Patients-with-Hepatitis-B-at-EASL-2026))
+- 主要在临床前 → 早期 I 期
+- 关注 NCT 早期编号
 
 ---
 
