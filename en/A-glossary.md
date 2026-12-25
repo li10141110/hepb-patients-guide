@@ -13,6 +13,8 @@
 **Anti-HBe** — Antibody to HBeAg, hepatitis B e antibody
 **Anti-HBs** — Antibody to HBsAg, hepatitis B surface antibody, protective antibody
 **APASL** — Asian Pacific Association for the Study of the Liver
+**AHB-137** — AusperBio's investigational ASO
+
 **APRI** — AST to Platelet Ratio Index, a serological score for liver fibrosis
 **ARCUS** — Precision BioSciences' gene editing system
 **ART** — Antiretroviral Therapy (HIV)
@@ -21,8 +23,10 @@
 
 ## B
 
-**Bepirovirsen** — GSK's ASO-class investigational drug
-**Bulevirtide** — An approved Entry Inhibitor (EU)
+**Bepirovirsen** — GSK's ASO, approved in 2026 in Japan, the US (Hibsago) and China (贺舒可)
+
+**BRII-179** — Brii's therapeutic vaccine, combined with Elebsiran and Peg-IFN, Phase II
+**Bulevirtide** — An approved entry inhibitor for hepatitis D (EU 2020, US 2026)
 
 ## C
 
@@ -40,6 +44,8 @@
 ## E
 
 **EASL** — European Association for the Study of the Liver
+**Elebsiran** — Vir's siRNA, the same drug as VIR-2218
+
 **ETV** — Entecavir
 **EMA** — European Medicines Agency
 
@@ -53,6 +59,8 @@
 
 **GalNAc** — N-Acetyl Galactosamine, a liver-targeting delivery moiety
 **Genotype** — HBV is divided into 10 genotypes, A through J
+
+**GST-HG141** — Cosunter's core protein modulator, Phase III in China
 
 ## H
 
@@ -74,11 +82,13 @@
 
 ## J
 
-**JNJ-3989** — Arrowhead/Janssen's siRNA (also known as ARO-HBV)
+**JNJ-3989** — An siRNA (also known as ARO-HBV), now owned by GSK and renamed Daplusiran/Tomligisiran
 
 ## L
 
 **LAM** — Lamivudine (first-generation nucleoside analog)
+**Libevitug** — A monoclonal antibody that binds PreS1, for hepatitis D (conditionally approved in China, January 2026)
+
 **LNP** — Lipid Nanoparticle, a delivery vehicle
 
 ## M
@@ -123,19 +133,31 @@
 **TDP2** — Tyrosyl-DNA Phosphodiesterase 2, an enzyme involved in cccDNA formation
 **TLR** — Toll-like Receptor, an innate immunity sensor
 
+**TMF** — Tenofovir Amibufenamide, a first-line nucleos(t)ide analog in China
+
+**Tobevibart** — Vir's anti-HBsAg monoclonal antibody, the same drug as VIR-3434
+
+**TUNE-401** — Tune's epigenetic silencer, which "locks" cccDNA and integrated DNA, Phase Ib/IIa
+
 ## U
 
 **ULN** — Upper Limit of Normal
 
 ## V
 
-**VIR-2218** — Vir Biotechnology's siRNA
-**VIR-3434** — Vir Biotechnology's anti-HBsAg monoclonal antibody
-**VTP-300** — Vaccitech's (now Barinthus) therapeutic vaccine
+**VIR-2218** — see Elebsiran
+**VIR-3434** — see Tobevibart
+**VTP-300** — Vaccitech's (now Barinthus) therapeutic vaccine; in-house development stopped in 2025
 
 ## W
 
 **WHO** — World Health Organization
+
+---
+
+## X
+
+**Xalnesiran** — Roche's siRNA, formerly RG6346
 
 ---
 

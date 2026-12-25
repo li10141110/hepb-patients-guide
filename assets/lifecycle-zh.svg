@@ -25,7 +25,7 @@
 
   <!-- 细胞核 -->
   <ellipse cx="480" cy="410" rx="200" ry="130" fill="url(#nucleus)" stroke="#3b82f6" stroke-width="2"/>
-  <text x="480" y="315" text-anchor="middle" font-size="12" font-weight="600" fill="#1e40af">细胞核 Nucleus</text>
+  <text x="480" y="315" text-anchor="middle" font-size="12" font-weight="600" fill="#1e40af">细胞核</text>
 
   <!-- 病毒 (外部) -->
   <g>
@@ -111,7 +111,7 @@
   </g>
 
   <!-- 整合 DNA -->
-  <g>
+  <g transform="translate(30,-130)">
     <rect x="480" y="440" width="80" height="14" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
     <rect x="490" y="440" width="20" height="14" fill="#dc2626"/>
     <text x="520" y="470" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="600">整合 DNA</text>
@@ -138,5 +138,5 @@
     <text x="50" y="682" font-size="10" fill="#7c3aed">"降抗原(siRNA)+ 唤醒免疫(疫苗+PD-1)"是当前最热的联合思路</text>
   </g>
 
-  <text x="480" y="710" text-anchor="middle" font-size="9" fill="#94a3b8">Jason Lee, PhD · 乙肝治愈手册 V3.1</text>
+  <text x="480" y="710" text-anchor="middle" font-size="9" fill="#94a3b8">Jason Lee, PhD · 乙肝治愈手册 V3.4</text>
 </svg>

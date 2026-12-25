@@ -60,7 +60,7 @@ That explains a strange pattern — many long-term treated patients have:
 
 ## cccDNA vs integrated DNA
 
-![Comparing the two sources](../assets/cccdna-vs-integration-zh.svg)
+![Comparing the two sources](../assets/cccdna-vs-integration-en.svg)
 
 | Dimension | cccDNA | Integrated DNA |
 |------|--------|---------|

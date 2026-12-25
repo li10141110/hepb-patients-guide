@@ -184,7 +184,7 @@ We'll go through them one by one.
 
 ## A sample lab report
 
-![Lab report annotated](../assets/labreport-zh.svg)
+![Lab report annotated](../assets/labreport-en.svg)
 
 Text version:
 

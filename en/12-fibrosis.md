@@ -20,7 +20,7 @@ So when you're gauging how serious someone's hepatitis B is, the most important 
 
 ## Grading fibrosis
 
-![Fibrosis grading](../assets/fibrosis-zh.svg)
+![Fibrosis grading](../assets/fibrosis-en.svg)
 
 The internationally used **METAVIR score** breaks liver fibrosis into 5 grades:
 

@@ -130,7 +130,7 @@ The key is whether the **primary endpoint** has clinical meaning:
 - Government / national grants → relatively independent
 - Drug company → possibly biased, but the data itself still needs to be examined
 
-**It's not that drug-company-funded work should be ignored, it just means you should **keep an extra eye out**.**
+**It's not that drug-company-funded work should be ignored, it just means you should keep an extra eye out.**
 
 ---
 
@@ -160,24 +160,24 @@ What do I care about?
 
 ## A real example
 
-Suppose you find: *"Bepirovirsen in chronic hepatitis B: 24-week results of a phase 3 trial"*, NEJM 2026.
+This is a real paper: *Phase 3 Results of Bepirovirsen Treatment for Chronic Hepatitis B Virus Infection*, [NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131).
 
 **The 5-minute read:**
 
 1. **Title** — Bepirovirsen phase 3 results, in NEJM. **Must-read**.
 2. **Abstract** —
-   - Drug: Bepirovirsen 300 mg weekly
-   - Population: adults stable on nucleoside therapy, HBsAg > 100
-   - Primary endpoint: sustained HBsAg negative + DNA negative 24 weeks off-therapy
-   - Result: **20% met the primary endpoint** (treatment group) vs 1% (control)
-3. **Figure 2** — HBsAg decline curve over time
-4. **Conclusion** — significantly better than control, planning to file for registration
-5. **Limitations** — proportion of Asian patients, long-term (> 1 year) data still awaited
+   - Drug: Bepirovirsen 300 mg weekly (extra doses in the first two weeks), 24 weeks
+   - Population: adults stable on nucleoside therapy, **no cirrhosis**, HBsAg **100–3000**
+   - Primary endpoint: HBsAg negative + DNA undetectable 24 weeks after stopping **all** drugs
+   - Result: **20% and 19%** in the two trials, **0%** on placebo
+3. **Subgroups** — 25–28% with HBsAg ≤ 1000; only 5–10% at 1000–3000
+4. **Safety** — ALT above 3 × in 24%; platelets below 100 × 10⁹/L in about 10%
+5. **Limitations** — only 8% were HBeAg positive; GSK designed and analyzed the trials itself; no data beyond week 72 at the time
 
 **After 5 minutes, you can answer:**
-- Bepirovirsen lets 1 in 5 patients reach functional cure
-- But if your HBsAg > 3000, the data may be less applicable to you
-- Longer follow-up data is still needed
+- About 1 in 5 of the people enrolled reached functional cure; **4 in 5 did not**
+- If your HBsAg > 3000 or you have cirrhosis, this result **doesn't apply to you**
+- Next, look up the long-term follow-up and the warnings on the label
 
 ---
 
@@ -205,10 +205,10 @@ Suppose you find: *"Bepirovirsen in chronic hepatitis B: 24-week results of a ph
 - Or ask ChatGPT/Claude: "explain XX in simple language"
 
 **Don't understand the statistics?**
-- Odds Ratio (OR) — relative risk, >1 = worse, <1 = better
-- Hazard Ratio (HR) — similar
+- Odds Ratio (OR) — >1 means "the event" happens more often, <1 less often. **Whether that's good or bad depends on whether the event is a cure or a death**
+- Hazard Ratio (HR) — similar, but it also takes time into account
 - P value — smaller is more significant, < 0.05 is generally considered "meaningful"
-- 95% CI — confidence interval, non-overlapping means the difference is real
+- 95% CI — confidence interval: how precise the estimate is. If the interval for an OR/HR **crosses 1**, you can't say the groups differ; the wider it is, the less certain
 
 **You don't have to become a statistician. Just be wary of "borderline significance" claims when you read the conclusions.**
 

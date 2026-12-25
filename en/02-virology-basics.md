@@ -64,7 +64,7 @@ Clinically, "HBeAg positive/negative" is an important checkpoint — it marks a 
 
 **This is the most important figure in the whole book.** Take your time.
 
-![HBV life cycle](../assets/lifecycle-zh.svg)
+![HBV life cycle](../assets/lifecycle-en.svg)
 
 Text version:
 

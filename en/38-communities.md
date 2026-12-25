@@ -20,7 +20,7 @@ What a community can give you:
 - Cutting-edge news
 - Practical experience
 
-**Of course, communities can also be **noise-filled disaster zones**. So you have to pick carefully.**
+**Of course, communities can also be noise-filled disaster zones. So you have to pick carefully.**
 
 ---
 
@@ -55,16 +55,16 @@ What a community can give you:
 - Quality is a bit higher than Chinese communities
 
 **HepB Foundation:**
-- Official organization, US 401(c)3 nonprofit
+- Official organization, a US 501(c)(3) nonprofit
 - https://www.hepb.org
 - High-quality education and patient resources
 
-**Coalition Against Hepatitis for People of Asian & African communities (CHIPO)**:
-- HBV advocacy for Asian and African communities
-- Aimed at North American immigrant communities
+**CHIPO (Coalition Against Hepatitis for People of African Origin)**:
+- Hepatitis B advocacy for African immigrant communities in the US
+- For Asian American communities, see groups such as Hep B United
 
 **Twitter/X:**
-- Follow top HBV researchers (like @HBVRevill, @MaFabien, etc.)
+- Follow the official accounts of HBV researchers and societies
 - Papers and new drugs are often discussed here first
 
 ---
@@ -76,7 +76,7 @@ What a community can give you:
 - Abstracts are free
 
 **EASL** (European Association for the Study of the Liver)
-- International Liver Congress (ILC) every June
+- The EASL Congress, every May–June
 - Most comprehensive HBV updates
 
 **APASL** (Asian Pacific Association for the Study of the Liver)
@@ -155,13 +155,13 @@ An unavoidable question: **should I tell my family and friends I'm a hepatitis B
 **My suggestion (personal opinion):**
 
 - **Spouse / long-term partner**: must tell (vaccination and intimacy)
-- **Parents / children**: usually should tell (possible hereditary or family screening significance)
-- **Siblings**: recommended to tell (shared genetic risk)
+- **Parents / children**: usually should tell (they need screening and vaccination; hepatitis B is **not** a genetic disease)
+- **Siblings**: recommended to tell (they may share the same source of infection and need screening too)
 - **Close friends**: voluntary
 - **General coworkers**: no need to tell
 - **General social contacts**: no need to tell
 
-**Hepatitis B is **your private medical information**. You have the right to decide who to tell.**
+**Hepatitis B is your private medical information. You have the right to decide who to tell.**
 
 ---
 
@@ -169,12 +169,12 @@ An unavoidable question: **should I tell my family and friends I'm a hepatitis B
 
 You're not fighting alone.
 
-- **250 million** people worldwide are like you
+- **240 million** people worldwide are like you
 - **Tens of thousands** of scientists worldwide are studying this disease
 - **Hundreds** of drug companies worldwide are developing new drugs
 - The era you're in is **the most hopeful moment in hepatitis B history**
 
-**You're not "the one unlucky person", you're **a member of the generation rewriting history**.**
+**You're not "the one unlucky person", you're a member of the generation rewriting history.**
 
 ---
 
