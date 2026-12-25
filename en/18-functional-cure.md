@@ -1,180 +1,191 @@
-# Ch 18 · What is "functional cure"
+# Ch 18 · What Is "Functional Cure"
 
-> One word, argued over for 20 years.
+> One term, 20 years of argument.
 
 ---
 
 ## Three kinds of "cure"
 
-The word "cure" has three levels in the HBV field.
+In hepatitis B, the word "cure" has three levels.
 
-**① Virological cure = complete clearance**
-- cccDNA fully cleared
-- Integrated DNA silenced or unexpressed
-- HBV fully eradicated from the body
+**① Virological cure = complete eradication**
+- cccDNA completely cleared
+- Integrated DNA silent or not expressed
+- HBV gone from the body
 
-**Not achievable today, this is a long-term aspiration.**
+**Not possible today. It's the long-term vision.**
 
 **② Functional cure**
-- HBsAg **persistently negative**
+- HBsAg **stays negative**
 - Anti-HBs appears (not required, but better)
-- HBV DNA **persistently undetectable**
-- **No rebound after stopping**
-- cccDNA still present, but "silenced"
+- HBV DNA **stays undetectable**
+- **No rebound after stopping treatment**
+- cccDNA is still there, but "silenced"
 
-**This is today's realistic goal, and the core endpoint of every new-drug trial.**
+**This is today's realistic goal and the core endpoint of new drug trials.**
 
 **③ Partial cure**
-- Long-term HBV DNA suppression
-- HBeAg seroconversion
-- HBsAg still positive
-- Requires long-term medication
+- **24 weeks after stopping treatment**, HBsAg is still positive but **< 100 IU/mL**
+- HBV DNA is below the limit of detection
+- A "halfway station" to functional cure
 
-**This is the standard endpoint for NUCs.**
+> 📅 The old version used "partial cure" for people whose DNA is held down by long-term nucleosides. That was wrong. According to the [report of the 2022 AASLD-EASL endpoints conference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12373085), partial cure also has to be an **off-treatment** state. Holding the virus down with ongoing pills is only **virological suppression**, which is where nucleosides normally get you.
 
 ---
 
-## Why it's called "functional"
+## Why "functional"
 
-Because it doesn't chase eliminating the virus, only stops the virus from **functionally "expressing"**.
+Because it doesn't aim to destroy the virus. It aims to stop the virus from **functionally "expressing" itself**.
 
-- Virus is still there (cccDNA still in the hepatocyte nucleus)
+- The virus is still there (cccDNA stays in the hepatocyte nucleus)
 - Integrated DNA is still there
-- But both are suppressed to a level **the immune system can keep in check**
-- Like a tamed "sleeping lion"
+- But both are held down to a level **the immune system can keep under control**
+- Like a "sleeping lion" that has been tamed
 
-**Upside of this definition**: realistic and achievable, doable within a finite course.
-**Cost of this definition**: you have to accept that HBV-related **liver cancer risk isn't zero**.
+**The upside of this definition**: it's realistic and can be reached within a finite course.
+**The price of this definition**: you have to accept that HBV-related **liver cancer risk doesn't go to zero**.
 
 ---
 
-## The official version of the definition
+## The official definition
 
-**AASLD / EASL 2019 consensus**:
+**[report of the 2022 AASLD-EASL endpoints conference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12373085)**:
 
 > **Functional cure** =
-> **Persistent HBsAg negativity + HBV DNA undetectable + normal ALT + 6+ months off treatment**
+> **24 weeks after stopping treatment, HBsAg loss (undetectable on standard assays) + HBV DNA below the limit of detection**
 
-Some guidelines are stricter and require Anti-HBs seroconversion.
+Anti-HBs is a bonus, not a requirement.
 
 ---
 
 ## Why it's an important goal
 
-Patients who reach functional cure:
+People who reach functional cure:
 
-- **No lifelong medication needed** — less burden of compliance and cost
-- **Liver cancer risk significantly reduced** — but not zero
-- **No long-term rebound after stopping** — quality of life near normal
-- **Psychological load massively lightened**
+- **Don't need lifelong pills** — less burden on adherence and money
+- **Have a much lower liver cancer risk** — but not zero
+- **Don't rebound long after stopping** — quality of life close to normal
+- **Carry a much lighter psychological load**
 
-Studies show that in patients reaching functional cure:
-- Annual HCC incidence **drops to 0.05–0.2%** (vs 1–3% untreated)
-- Cirrhosis progression basically halts
+Studies show that people who reach functional cure:
+- Get liver cancer much less often than those still HBsAg positive, especially if they clear it before 50 and before cirrhosis
+- See cirrhosis progression almost stop
 
-**This is why the entire HBV new-drug field has taken "functional cure" as the consensus endpoint.**
-
----
-
-## How to reach it today
-
-**Spontaneous** — very rare (< 0.5%/year)
-
-**Long-term NUCs** — **0.3–1% per year**, mostly in patients with low baseline HBsAg
-
-**Peg-IFN 48 weeks** — **3–10%**, mostly in the high-response profile
-
-**NUCs → Peg-IFN switch** — some studies show **10–15%**
-
-**New-drug combinations (clinical trials)** — **20–30%+** (early data)
+**That's why the whole field of new HBV drugs treats "functional cure" as the agreed endpoint.**
 
 ---
 
-## The significance of GSK's 2026 news
+## How people get there today
 
-In 2026, GSK released pivotal Phase 3 data for Bepirovirsen (ASO):
+**Spontaneously** — very rare (< 0.5% a year)
 
-> **1 in 5 (about 20%) of patients reached functional cure**
+**Long-term nucleosides** — **0.3–1% a year**, mostly people with low baseline HBsAg
 
-This data is historic — **if approved, it will be** the first approved drug explicitly aimed at functional cure**.
+**Peg-IFN for 48 weeks** — **3–10%**, mostly people with high-responder features
 
-Details:
-- Bepirovirsen as monotherapy, 24-week injection course
-- HBsAg loss rate of about 20% in the high-dose arm
-- Sustained for 24–48 weeks after stopping
-- Some patients had Anti-HBs seroconversion
+**Nucleoside → Peg-IFN switch** — **10–15%** in some studies
 
-**This is the concrete basis for saying "the 2020s are the pivot from 'control' to 'cure.'"**
+**Pegbing + nucleoside (approved in China in 2025)** — **31.4%** in Phase III (a selected population; can't be compared directly)
+
+**Bepirovirsen + nucleoside (approved in 2026)** — **19%**; **26%** if baseline HBsAg ≤ 1000
+
+**Other new-drug combinations (Phase II)** — about **10–30%**, in small samples, some without a control group
+
+---
+
+## 2026: the first new-mechanism drug approved with functional cure as the goal
+
+In May 2026, two Phase III trials of GSK's Bepirovirsen were published in the *New England Journal of Medicine* ([NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131)):
+
+> **About 1 in 5 patients (19%, 233/1220) reached functional cure; in the placebo group, 0/614.**
+
+Approvals followed over the next few months:
+
+- **Japan, 2026-08-24** (first in the world, [GSK statement, 2026-08-24](https://www.gsk.com/media/yd3hdtnz/bepirovirsen-japan-approval-sea.pdf))
+- **US, 2026-10-20** (brand name Hibsago)
+- **China, 2026-11-26** (brand name 贺舒可, [Xinhua, 2026-11-27, in Chinese](https://www.news.cn/health/20261127/32235d39d1d34ac9b00a158ff3c8e507/c.html))
+
+The details:
+
+- Weekly injections for 24 weeks, **on top of a nucleoside drug the whole time**
+- After the injections, **at least 24 more weeks** of the nucleoside, and only then, if criteria are met, consider stopping
+- Only for adults with **HBsAg ≤ 3000, suppressed DNA and no cirrhosis**
+- 48 weeks after stopping all drugs, **91%** of those cured were still cured ([HCPLive, Nov 2026, AASLD meeting report](https://www.hcplive.com/view/bepirovirsen-functional-cure-durable-through-week-96-in-chronic-hepatitis-b), conference data)
+- **Serious risks**: hepatitis flares and low platelets, with a boxed warning in the US
+
+**This is the concrete basis for saying "the 2020s are the turn from control to cure."** But remember the other side: **four out of five were not cured.** Full criteria and risks are in [Ch 23](./23-aso.md).
 
 ---
 
 ## What to do after reaching functional cure
 
-Even if you get there, you're not "completely well."
+Even when you get there, you aren't "completely fine."
 
-**You must continue:**
+**You still have to:**
 
-- **Recheck every 6 months** — at least the first 2 years
-- **Abdominal ultrasound + AFP every 6–12 months**
-- **HBsAg quantitation recheck** (small chance of rebound)
-- **Watch out for immunosuppression** — chemotherapy, organ transplantation, biologics, etc., can reactivate the virus
+- **Have a check-up every 6 months** — for at least the first 2 years
+- **Get an abdominal ultrasound + AFP every 6–12 months**
+- **Recheck HBsAg quantitation** (there's a very small chance of rebound)
+- **Watch out for immunosuppression** — chemotherapy, organ transplants and biologics can reactivate the virus
 
 **HBV reactivation risk:**
 
-- Chemotherapy and B-cell depleters (rituximab, etc.) are high risk
-- Even with HBsAg already negative and Anti-HBs present
-- **Prophylactic antivirals may be needed**
+- Chemotherapy and B-cell depleting drugs (such as rituximab) are high risk
+- Even if HBsAg is already negative and you have Anti-HBs
+- **You may need preventive antivirals**
 
 **HCC surveillance can't stop:**
 
-- Genomic damage caused by prior integrated DNA is permanent
-- Especially in high-risk groups (men > 40, family history, prior cirrhosis)
-- **At least yearly high-quality imaging is recommended**
+- The genome damage from earlier integration is permanent
+- Especially for higher-risk people (men over 40, family history, previous cirrhosis)
+- **[AASLD/IDSA 2025](https://journals.lww.com/hep/fulltext/2026/04000/aasld_isda_practice_guideline_on_treatment_of.24.aspx) advises continued screening after HBsAg loss for**: people with cirrhosis, people with a family history of liver cancer, and people who cleared HBsAg after 40 (men) or 50 (women). The usual practice is ultrasound (± AFP) every 6 months
+- [APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/): with advanced fibrosis or cirrhosis, screen **for life**
 
 ---
 
-## A psychological angle
+## The psychological side
 
-When patients get the "functional cure" report, two common reactions:
+When people get the report that says "functional cure," there are two common reactions:
 
-**A. Huge relief**
-"Finally free."
+**A. Enormous relief**
+"I'm finally free."
 
-**B. Cautious skepticism**
-"Is it real? Will it rebound?"
+**B. Careful doubt**
+"Is it real? Will it come back?"
 
-Both are reasonable. **The rational stance is "celebrate + stay cautious"**:
+Both make sense. **The sensible attitude is "celebrate + stay careful"**:
 - Let yourself be happy
-- But keep the monitoring cadence
-- Don't do high-risk stuff (alcohol, sketchy supplements)
-- Keep an annual full checkup
+- But keep up the monitoring
+- Don't do high-risk things (alcohol, supplements of unknown origin)
+- Keep the full yearly check-up
 
-**From this moment, you shift from "patient" to "recovered." Mindset can change, monitoring cannot.**
+**From this moment you go from "patient" to "recovered." Your mindset can change. Your monitoring can't.**
 
 ---
 
-## An open question: when can cccDNA actually be cleared
+## An open question: when can cccDNA really be cleared?
 
-After functional cure, cccDNA is still there. **Can it be naturally used up?**
+After functional cure, cccDNA is still there. **Could it wear away on its own?**
 
-- No definite answer yet
-- Mathematical models estimate **decades** for natural clearance
-- Only younger patients with a stronger immune system might speed this up
-- CRISPR or future direct cccDNA drugs might make "precise clearance" possible
+- There's no firm answer yet
+- Mathematical models estimate **decades** for it to empty naturally
+- It might go faster only in younger people with stronger immunity
+- Only CRISPR or a future drug aimed directly at cccDNA might "clear it precisely"
 
-**Functional cure is "cessation of hostility," not "the enemy is gone."**
+**Functional cure is "an end to hostilities," not "the enemy is gone."**
 
 ---
 
 ## 📍 Key Points
 
-- Three tiers of cure: virological eradication > functional cure > partial cure
-- **Functional cure = persistent HBsAg negativity + undetectable DNA + no rebound after stopping**
-- The **consensus endpoint** for all new drugs today
-- Peg-IFN achieves it in 3–10%, new-drug trials 20–30%+
-- **After reaching it, still need regular monitoring, especially for liver cancer**
-- Can reactivate under immunosuppression
-- cccDNA still present — **functional cure ≠ virological eradication**
+- Three levels of cure: virological eradication > functional cure > partial cure
+- **Functional cure = HBsAg stays negative + DNA undetectable + no rebound off treatment**
+- It's the **agreed endpoint** for today's new drugs
+- Peg-IFN reaches it in 3–10%; Bepirovirsen in 19% in Phase III (26% with HBsAg ≤ 1000)
+- Bepirovirsen was approved in Japan, the US and China in 2026, the **first new-mechanism drug approved with functional cure as the goal**
+- **Regular monitoring is still needed afterwards, especially for liver cancer**
+- The virus can reactivate under immunosuppression
+- cccDNA is still there — **functional cure ≠ virological eradication**
 
 ---
 

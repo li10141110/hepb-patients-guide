@@ -2,7 +2,8 @@
 
 > Numbers are cold. But every number is a real person.
 
-> ⚠️ Data in this chapter still needs to be cross-checked against the latest WHO reports and the Polaris Observatory dataset.
+> 📅 **December 2026 update**: global figures now use the 2024 estimates WHO published in 2026 ([WHO hepatitis B fact sheet](https://www.who.int/news-room/fact-sheets/detail/hepatitis-b), [WHO Global Hepatitis Report 2026](https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/hepatitis/reports/global-hepatitis-report-2026)); China figures use the 2020 national serosurvey ([HBSN 2025 review, including the 2020 national serosurvey](https://hbsn.amegroups.org/article/view/133540/html)).
+> ⚠️ Country-by-country rates and the North American figures have not been individually checked and are still the old estimates.
 
 ---
 
@@ -10,17 +11,17 @@
 
 Chronic HBV carriers globally, roughly —
 
-> **250 million people.**
+> **240 million people** (2024)
 
 What does that mean?
 
-- Roughly the population of **Brazil**
+- More than the entire population of **Brazil**
 - **6 times** the number of HIV-infected people
 - **5 times** the number of chronic HCV cases
 
 **Chronic hepatitis B is the most common chronic viral infection in the world. Period.**
 
-Every year, HBV-related disease kills around **800,000 to 1.1 million** people worldwide — **on par with AIDS, more than malaria**.
+In 2024 about **1.1 million people** died of HBV-related disease, **17% more** than in 2015 and nearly twice the number who died of AIDS. About **900,000** people were newly infected in the same year ([WHO hepatitis B fact sheet](https://www.who.int/news-room/fact-sheets/detail/hepatitis-b), [World Hepatitis Alliance briefing on the WHO 2026 report](https://www.worldhepatitisalliance.org/wp-content/uploads/2026/07/WHO-Global-Report-2026-Briefing_Final.pdf)).
 
 ---
 
@@ -36,7 +37,7 @@ WHO splits prevalence into three tiers:
 
 Some representative numbers (recent estimates):
 
-- **China** ~5.6% (was 9.75% in 1992)
+- **China** 5.86% (2020 survey; about 9.7% in 1992)
 - **Vietnam** ~8%
 - **Mongolia** ~9% (one of the world's highest)
 - **India** 1-3%
@@ -44,11 +45,11 @@ Some representative numbers (recent estimates):
 - **Canada** ~0.4%
 - **Japan** ~0.6%
 
-**Over half of the world's HBV patients live in the Western Pacific region** — mainly China, Vietnam, the Philippines.
+**About four in ten of the world's HBV infections are in the Western Pacific region** (about 102 million, mainly China, Vietnam and the Philippines), followed by Africa (about 64 million) and South-East Asia (about 43 million) ([WHO hepatitis B fact sheet](https://www.who.int/news-room/fact-sheets/detail/hepatitis-b)).
 
 ---
 
-## China: from 9.75% to 5.6%
+## China: from 9.75% to 5.86%
 
 China is **the most notable case study** in global HBV control.
 
@@ -61,7 +62,8 @@ Timeline:
 - **2005** — newborn vaccine fully free
 - **2006** — under-5 rate down to **0.96%**
 - **2014** — under-5s at **0.32%**
-- **2020** — general population estimated at **5.6%**
+- **2020** — fourth national survey: general population **5.86%**, children under 5 **0.30%**
+- **2025** — nine government departments publish the national viral hepatitis action plan for 2025–2030
 
 In one line:
 
@@ -71,12 +73,22 @@ From 1992 to today, an estimated **30 million chronic infections have been preve
 
 **But the stock problem is still huge.**
 
-At 5.6%, China still has **around 70 million chronic carriers**, close to a third of the global total.
+At 5.86%, China still has **around 75 million chronic carriers**, close to a third of the global total ([HBSN 2025 review, including the 2020 national serosurvey](https://hbsn.amegroups.org/article/view/133540/html)).
 
 Of those:
-- About 20-30 million need antiviral treatment
-- **Only 15-20% are actually on proper treatment**
-- Huge numbers **don't know they're infected**
+- Among infected people aged 15 and over, **58.78% know they are infected**, so about four in ten don't
+- **Only 17.33% are on antiviral treatment**
+- How many need treatment depends on the guideline. Criteria have widened a lot since 2022, so the old "20–30 million" estimate is too low
+
+**National targets for 2030** ([report on the action plan, in Chinese](https://www.jiemian.com/article/13343640.html)):
+
+| Indicator | Target |
+|------|------|
+| Timely newborn first dose | ≥ 90% |
+| HBsAg prevalence in children under 5 | ≤ 0.2% |
+| Mother-to-child transmission rate | ≤ 1% |
+| Chronic HBV diagnosed | ≥ 80% |
+| Newly reported patients on antiviral treatment | ≥ 80% |
 
 ---
 
@@ -160,21 +172,23 @@ A minority don't produce antibodies (**non-responders**), reasons include:
 
 WHO's target:
 
-> **By 2030, reduce new HBV infections by 90% and HBV-related deaths by 65%.**
+> **By 2030, compared with 2015: cut new HBV infections by 95%, cut viral hepatitis deaths by 65%, and bring HBsAg prevalence in children under 5 below 0.1%.**
 
-Progress:
+Progress (2024 data, [WHO hepatitis B fact sheet](https://www.who.int/news-room/fact-sheets/detail/hepatitis-b), [World Hepatitis Alliance briefing on the WHO 2026 report](https://www.worldhepatitisalliance.org/wp-content/uploads/2026/07/WHO-Global-Report-2026-Briefing_Final.pdf)):
 
-- **New infections** — close to on-track (thanks to the vaccine)
-- **HBV-related deaths** — **behind target**, actually slowly rising
+- **New infections** — down **32%** from 2015. Real progress, but far from 95%
+- **Children under 5** — **0.6%** globally; 85 countries are already below 0.1%
+- **HBV-related deaths** — **not falling; up 17%**
 
 Reasons:
-- 250 million stock; even with zero new infections, it takes decades to work through
-- Global treatment coverage is only **~13%**
+- 240 million existing infections; even with zero new ones, it takes decades to work through
+- Only **27%** of infected people are diagnosed and only **4.3%** (about 10 million) are on treatment
+- Only **45%** of newborns worldwide get the first dose within 24 hours; in Africa, **17%**
 - Once liver cancer develops, prognosis is poor
 
 To actually hit the WHO target, three things need to happen together:
 1. Keep expanding vaccine coverage (especially African children)
-2. Improve screening (globally 50% of infected people don't know)
+2. Improve screening (about 73% of infected people worldwide are still undiagnosed)
 3. **A breakthrough in curative therapy** (the battle for the next 10 years)
 
 ---
@@ -182,10 +196,10 @@ To actually hit the WHO target, three things need to happen together:
 ## Some numbers that made me stop and think
 
 - Every **30 seconds**, someone in the world dies from HBV-related disease
-- ~900,000 new liver cancer cases each year globally; **more than half are HBV-related**
-- HBV-related deaths in China: ~350,000-400,000 per year
-- Of infected people globally, **fewer than 1 in 7 gets proper treatment**
-- Fewer than **40%** of infected people worldwide **know they're infected**
+- About 870,000 new liver cancer cases each year globally; about **39% are caused by HBV** (2022, [Lancet Commission on liver cancer, 2025](https://www.eurekalert.org/news-releases/1092387))
+- HBV-related deaths in China vary a lot by model: one 2025 review lists about 219,000 for 2021 ([HBSN 2025 review, including the 2020 national serosurvey](https://hbsn.amegroups.org/article/view/133540/html)). The 350,000–400,000 in the old version had no reliable source and has been removed
+- Of infected people globally, **fewer than 1 in 20 is on treatment** (4.3%)
+- Only **27%** of infected people worldwide **know they're infected**
 
 The numbers are cold, but they remind us:
 
@@ -195,18 +209,20 @@ The numbers are cold, but they remind us:
 
 ## 📍 Key Points
 
-- ~**250 million** chronic HBV carriers globally, more than HIV and HCV combined
-- 800,000-1.1 million deaths per year, on par with HIV
-- China went from 9.75% in 1992 to 5.6%, but stock is still around **70 million**
+- ~**240 million** chronic HBV carriers globally (2024), more than HIV and HCV combined
+- About 1.1 million deaths per year, nearly twice HIV, and still rising
+- China went from 9.75% in 1992 to 5.86% in 2020, but there are still around **75 million** people infected
+- Globally only 27% are diagnosed and 4.3% treated
 - Neonatal chronicity rate is 90%, adult infection < 5%
 - Post-vaccine era: **stock >> new**
 - North America is low-prevalence, but **immigrant communities have significantly higher rates**
-- WHO 2030 progress: on track for new infections, behind on deaths
+- WHO 2030 progress: new infections down 32% (target 95%), deaths up instead of down
 
 ---
 
 **Further Reading**
-- WHO. *Global Hepatitis Report* (latest edition)
+- [WHO Global Hepatitis Report 2026](https://www.who.int/teams/global-hiv-hepatitis-and-stis-programmes/hepatitis/reports/global-hepatitis-report-2026)
+- [HBSN 2025 review, including the 2020 national serosurvey](https://hbsn.amegroups.org/article/view/133540/html)
 - Polaris Observatory Collaborators. Lancet Gastroenterol Hepatol
 - Chang MH. et al. *Long-term effects of hepatitis B immunization in preventing liver cancer*. Gastroenterology. 2016
 

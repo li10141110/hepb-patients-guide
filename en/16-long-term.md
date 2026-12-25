@@ -6,7 +6,7 @@
 
 ## A premise
 
-Before NUCs existed, the 10-year survival rate for chronic HBV was **catastrophic**. Today, a first-line patient on standard therapy has a life expectancy close to normal.
+Before NUCs existed, there was almost nothing to offer patients with decompensated cirrhosis. Today, people without cirrhosis on standard therapy have a life expectancy close to normal.
 
 That in itself is a miracle.
 
@@ -85,7 +85,8 @@ TAF is kidney- and bone-friendly, but it has another issue — **blood lipids**.
 
 Clinical trials found:
 
-- After switching to TAF, **LDL and total cholesterol go up by 20–30 mg/dL on average**
+- Six months after switching from TDF to TAF, **LDL is up by about 6 mg/dL and total cholesterol by about 8 mg/dL on average** ([Hepatol Int 2023](https://link.springer.com/article/10.1007/s12072-023-10528-7)). The old version said 20–30, which was too high
+- Part of the reason is that TDF itself lowers lipids; stop it and they go back to where they were
 - Some patients need lifestyle or drug intervention
 - Whether long-term cardiovascular risk goes up — **data is still being collected**
 
@@ -113,7 +114,7 @@ Clinical trials found:
 | GI discomfort | Rare | Occasional | Rare |
 | Rare severe | Lactic acidosis | Fanconi syndrome | Not yet common |
 
-**Idealized choice: young, no kidney/bone issues, can afford it → TAF; older with kidney/bone risk → also TAF; genuinely tight budget → generic TDF or ETV**
+**A simplified way to choose: kidney/bone risk → TAF or ETV rather than TDF; high lipids or cardiovascular risk → watch TAF's effect on lipids and consider ETV; saving money with healthy kidneys and bones → generic TDF or ETV**
 
 ---
 
@@ -205,6 +206,6 @@ Stopping can bring:
 
 **Further Reading**
 - Buti M. et al. *Long-term TDF renal and bone safety*. Aliment Pharmacol Ther. 2018
-- Agarwal K. et al. *Switching to TAF: 96-week results*. J Hepatol. 2020
+- Lampertico P. et al. *Switching from TDF to TAF in virologically suppressed patients with chronic hepatitis B*. Lancet Gastroenterol Hepatol. 2020
 
 > Next chapter → [Ch 17 · Interferon: an old drug in a new role](./17-interferon.md)

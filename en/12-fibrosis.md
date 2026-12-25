@@ -18,7 +18,7 @@ So when you're gauging how serious someone's hepatitis B is, the most important 
 
 ---
 
-## The four stages of fibrosis
+## Grading fibrosis
 
 ![Fibrosis grading](../assets/fibrosis-zh.svg)
 
@@ -34,8 +34,8 @@ The internationally used **METAVIR score** breaks liver fibrosis into 5 grades:
 
 **Key thresholds:**
 
-- **F2 is the lower trigger for treatment** — most guidelines recommend starting antivirals at F2 and above
-- **F3-F4 needs HCC screening every 3-6 months**
+- **F2 and above should definitely be treated** — all guidelines agree. The reverse isn't true: [APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/) and [China 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/) no longer make you wait for F2 (see [Ch 14](./14-guidelines.md))
+- **F3-F4 needs HCC screening at least every 6 months**
 - **F4 (cirrhosis)** — regardless of DNA level, almost always needs treatment
 
 ---
@@ -110,10 +110,11 @@ APRI = (AST / AST upper limit) / platelets (10⁹/L) × 100
 
 **Reference:**
 
-- APRI < 0.5: low probability of fibrosis
-- APRI 0.5 - 1.5: moderate
-- APRI > 1.5: significant fibrosis
-- APRI > 2.0: suggests cirrhosis
+- APRI ≤ 0.5: significant fibrosis is less likely
+- APRI > 0.5: suggests **significant fibrosis (≥ F2)**
+- APRI > 1.0: suggests **cirrhosis**
+
+> 📅 These are the new [WHO 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11462912) cut-offs, lower than the old 1.5 and 2.0. Lower cut-offs miss fewer people but raise more false alarms, so a positive result is best confirmed with FibroScan. WHO's elastography cut-offs are > 7 kPa (significant fibrosis) and > 12.5 kPa (cirrhosis).
 
 **FIB-4 and APRI are both WHO-recommended screening tools for low-resource settings.**
 
@@ -189,8 +190,8 @@ The keys are:
 ## 📍 Key Points
 
 - Fibrosis predicts long-term risk better than the virus itself
-- Grading uses **METAVIR F0-F4**; F2 is usually the treatment trigger
-- **FibroScan is the standard non-invasive tool**; for HBV the kPa thresholds are 7.5 (F2) and 12.5 (F4)
+- Grading uses **METAVIR F0-F4**; F2 and above must be treated, but you don't have to wait for F2
+- **FibroScan is the standard non-invasive tool**; for HBV the kPa thresholds are about 7–7.5 (F2) and 12.5 (F4)
 - **FIB-4 + APRI are free estimators** — only need blood work
 - Biopsy is the gold standard but used less and less
 - Imaging + AFP is the **HCC screening double-check**

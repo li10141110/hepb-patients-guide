@@ -38,8 +38,8 @@ Rough scale:
 
 - In untreated patients, DNA levels don't map neatly onto liver damage — during **immune tolerance**, DNA is often > 10⁷ but ALT is normal
 - Treatment goal: push it to **undetectable**
-- During treatment, DNA sometimes "blips" (small swings within 1-2 log): **some researchers call this a blip, and it usually doesn't mean switching drugs**
-- If it keeps climbing: think about **resistance** or **adherence issues**
+- During treatment, DNA sometimes goes from "undetectable" to a very low number (a few dozen, say) and is undetectable again on recheck: that's a **blip**, and it usually doesn't mean switching drugs
+- **A rise of 10-fold (1 log) or more above your lowest on-treatment value, confirmed on recheck**, is a **virological breakthrough**, not normal fluctuation. First check for missed doses, then for **resistance**
 
 ---
 
@@ -48,7 +48,7 @@ Rough scale:
 The meaning of HBsAg quantitation has been completely reshaped in the last 5 years.
 
 Before — **"HBsAg positive is positive, the number doesn't matter much."**
-Now — **"How fast HBsAg quantitation drops is the primary endpoint for evaluating new drugs."**
+Now — **"HBsAg quantitation is the core number for judging the chance of cure and choosing who gets the new drugs."**
 
 Why?
 
@@ -71,9 +71,16 @@ Because functional cure (HBsAg turning negative) has to go through a drop in qua
 
 **Pay special attention to the 100 IU/mL threshold.**
 
-Lots of data show that once HBsAg **drops below 100 IU/mL**, spontaneous or interferon-induced clearance rates go up a lot. This is called the **"HBsAg cliff"** — **once you're past it, the chance of cure jumps sharply**.
+Lots of data show that once HBsAg **drops below 100 IU/mL**, spontaneous or interferon-induced clearance rates go up a lot. I call this the "cure cliff": **once you're past it, the chance of cure is clearly higher** (that's my metaphor, not an official term).
 
-**One key endpoint for new drug trials is: "HBsAg drops below 100 and stays there for 24 weeks."**
+**In new drug trials, "HBsAg < 100 and DNA undetectable, held for 24 weeks off treatment" is called "partial cure" and is a secondary endpoint. The primary endpoint is still HBsAg loss.**
+
+**Since 2026 there are two more numbers to remember: 3000 and 1000.**
+
+- **≤ 3000 IU/mL** — the upper limit of the approved population for Bepirovirsen
+- **≤ 1000 IU/mL** — clearly better results: a 26% functional cure rate, versus only 5–10% at 1000–3000 ([NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131))
+
+**Many hospitals never used to measure HBsAg quantitation. Now it directly decides whether a new drug is open to you. If you've never had it done, ask for it at your next check-up.**
 
 ---
 
@@ -85,7 +92,7 @@ Three patterns:
 
 **A. Plateau** — bounces around 1000-3000 for years. Most common in patients on nucleoside drugs. Reflects integrated DNA dominance.
 
-**B. Slow decline** — drops 0.1-0.3 log per year. Typical natural progression.
+**B. Slow decline** — drops about 0.1 log per year. Typical natural progression.
 
 **C. Rapid decline** — more than 1 log drop in half a year. Seen in:
 - Responders to interferon
@@ -140,13 +147,13 @@ Not every hospital runs quantitation. If you're in a new drug trial, they may as
 
 **Whether to start treatment** — mainly DNA + ALT + fibrosis + family history. HBsAg quantitation is a reference.
 
-**Which regimen to pick** — high DNA calls for TAF/TDF/ETV; low DNA may allow observation.
+**Which regimen to pick** — if treatment is needed, first line is TAF/TDF/ETV. Low DNA doesn't mean no treatment; look at ALT, age, fibrosis and family history (see [Ch 14](./14-guidelines.md)).
 
 **Evaluating treatment response** — is DNA suppressed, is HBsAg dropping.
 
 **Deciding when to stop** — DNA undetectable is only necessary; **HBsAg quantitation < 100 or negative** is a stronger indicator.
 
-**Estimating HCC risk** — high HBsAg quantitation (> 10⁴) is linked to higher HCC risk.
+**Estimating HCC risk** — in HBeAg-negative people whose DNA isn't high, HBsAg ≥ 1000 suggests higher risk. Young HBeAg-positive patients often have very high HBsAg, so this rule doesn't apply to them.
 
 ---
 
@@ -154,7 +161,7 @@ Not every hospital runs quantitation. If you're in a new drug trial, they may as
 
 Numbers fluctuate. Don't panic over one bad result.
 
-- HBV DNA can swing 1-2 log naturally
+- If you are **not on treatment**, HBV DNA commonly goes up and down; if you **are on treatment**, a rise of 1 log or more needs a recheck
 - HBsAg quantitation can differ across labs
 - A single ALT spike isn't necessarily bad (could be the immune system fighting)
 
@@ -167,7 +174,7 @@ Numbers fluctuate. Don't panic over one bad result.
 - **HBV DNA** = current viral activity; **HBsAg quantitation** = total antigen inventory
 - HBV DNA goal: **push it to undetectable**
 - HBsAg quantitation **< 100 IU/mL** is the "cure cliff" — cross it and clearance rates jump
-- Core endpoint in new drug trials is often "HBsAg dropped below 100 and sustained"
+- The primary endpoint for new drugs is HBsAg **loss**; Bepirovirsen requires a baseline of **≤ 3000**, and **≤ 1000** does better
 - After long-term treatment, **DNA negative but HBsAg high** is typical — reflects integrated DNA dominance
 - HBV RNA / HBcrAg are supplementary new markers
 - **Trends over single points**

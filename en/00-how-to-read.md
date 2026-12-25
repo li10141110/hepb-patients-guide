@@ -10,7 +10,7 @@ Below are recommended paths. Pick the one that fits you.
 
 ## 🩸 I'm Newly Diagnosed
 
-**You need to calm down and understand three things first.**
+**First, take a breath. Then read in this order.**
 
 1. **[Ch 1 It Started with a Drop of Blood](./01-drop-of-blood.md)** — what this disease is
 2. **[Ch 10 Reading a Lab Report](./10-lab-report.md)** — what each number on your report means
@@ -47,7 +47,7 @@ Below are recommended paths. Pick the one that fits you.
 
 ## 👨‍👩‍👧 I'm a Family Member
 
-**Read these two first:**
+**Start with these three:**
 
 1. **[Preface](./00-preface.md)** — understand the patient's mindset
 2. **[Ch 5 Epidemiology](./05-epidemiology.md)** — you're not alone, they're not alone
@@ -81,6 +81,7 @@ I use a few consistent symbols throughout:
 - **🔑 Drug target hint** — which drug class targets this step
 - **📍 Key Points** — condensed summary at chapter end
 - **⚠️ Data pending verification** — number needs to be checked against latest reports
+- **📅 Update** — revised against current sources; what changed and why is in the [December 2026 update notes](./00-update-2026-12.md)
 - **✅ / ❌** — supported / not supported, effective / not effective
 
 ---

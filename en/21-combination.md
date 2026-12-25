@@ -16,7 +16,7 @@ HIV went from "death sentence" to "chronic disease."
 
 ---
 
-## Why single drugs can't do it
+## Why hitting one step isn't enough
 
 Look back at the viral life cycle in Chapter 2. You'll see that **HBV has 7 points that can be attacked**. But each drug only hits one:
 
@@ -41,7 +41,7 @@ Look back at the viral life cycle in Chapter 2. You'll see that **HBV has 7 poin
 ## Three design ideas for combination therapy
 
 **A. Multi-point antiviral**
-- NUC + siRNA/ASO + Capsid inhibitor
+- NUC + siRNA/ASO + Capsid inhibitor (the REEF-2 trial already suggests this route isn't enough by itself)
 - Goal: suppress the virus from all sides, reduce antigen
 - Style: **"stifle it"**
 
@@ -55,7 +55,7 @@ Look back at the viral life cycle in Chapter 2. You'll see that **HBV has 7 poin
 - Goal: multi-pronged attack
 - Style: **"cocktail"**
 
-**Most current mainstream trials are combo B or C.**
+**Type B combinations get the most attention now**, and most are still in Phase II.
 
 ---
 
@@ -77,23 +77,43 @@ Think of it like giving a tired soldier rest + tactical training. Rest (lowering
 
 ---
 
-## Specific combinations in development
+## Specific combinations (as of December 2026)
 
-**GSK's approach: Bepirovirsen (ASO) + PD-1L (cobitolimod?)**
-- 24 weeks of ASO monotherapy, plus short-term PD-1 modulation before/after
+> 📅 Most of the combinations in the old version have been stopped, redirected or changed hands. This is the checked status.
 
-**Arrowhead + Roche: JNJ-3989 (siRNA) + Peg-IFN + NUC**
-- Triple combo, evaluating deep HBsAg reduction
+**Approved: nucleoside + Bepirovirsen (ASO)**
+- Strictly speaking, this is already a two-drug combination
+- 19% functional cure in Phase III (see [Ch 23](./23-aso.md))
 
-**Vir Biotechnology: VIR-2218 + VIR-3434 (neutralizing antibody) + Peg-IFN**
-- siRNA drops antigen + antibody clears virus + immunity
+**Approved in China: nucleoside + Pegbing (long-acting interferon)**
+- Approved October 2025, see [Ch 17](./17-interferon.md)
 
-**Alnylam / Vir: VIR-2218 (siRNA) + therapeutic vaccine**
-- Antigen reduction + immune training
+**GSK: siRNA (daplusiran/tomligisiran, formerly JNJ-3989) → then Bepirovirsen**
+- Phase IIb B-United (NCT06537414); recruitment closed, results not out yet ([GSK study register](https://www.gsk-studyregister.com/trials/218309))
+- The idea: use the siRNA to push HBsAg down first, so more people enter Bepirovirsen's effective range
 
-**Multiple companies: Capsid inhibitor + siRNA + NUC**
+**Roche: Xalnesiran (siRNA) + Peg-IFN or a TLR7 agonist**
+- Phase II, HBsAg loss 24 weeks after stopping: 23% with Peg-IFN, 12% with Ruzotolimod, 3–7% with neither
+- Loss was seen **only** in people with baseline HBsAg < 1000 ([Healio on the NEJM paper](https://www.healio.com/news/gastroenterology/20250121/chronic-hbv-treatment-with-xalnesiran-plus-immunomodulator-confers-highest-hbsag-loss))
 
-**Details to be cross-checked against the latest ClinicalTrials.gov data on enrollment and results.**
+**Vir: Elebsiran (VIR-2218) + Tobevibart (VIR-3434) ± Peg-IFN**
+- Phase II MARCH: functional cure 4% (2/51); 10% (3/30) with Peg-IFN
+- The company says it won't run a hepatitis B Phase III without a partner ([Vir press release, May 2025](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx)). It now focuses on **hepatitis D**
+
+**Brii / Vir: Elebsiran + BRII-179 (therapeutic vaccine) + Peg-IFN** 📅
+- Phase II ENHANCE (147 people, randomized, baseline HBsAg 100–3000): HBsAg loss **17.3%** 24 weeks after stopping, versus 6.1% with Peg-IFN alone
+- Phase II ENRICH (148 people, single arm): **32.4%**
+- Source: [HCPLive, 2026-11-06](https://www.hcplive.com/view/triple-therapy-more-than-doubles-hbsag-loss-vs-peginterferon-in-hbv), conference data
+- This is some of the best evidence so far for "drop antigen + wake immunity"
+
+**Cosunter (广生堂): GST-HG131 + GST-HG141 + nucleoside (all oral)** 📅
+- GST-HG131 is an oral HBsAg inhibitor; in Phase II it lowered HBsAg by 0.9 log on average at 12 weeks
+- GST-HG141 is a core protein modulator; as an add-on it is in Phase III, with 578 people enrolled by February 2026
+- The triple combination is in Phase II. Source: [Sina Finance, Dec 2026, in Chinese](https://cj.sina.com.cn/articles/view/1801487174/6b60834602003bycw)
+
+**Failed: siRNA + capsid inhibitor (REEF-2)**
+- HBsAg fell about 1.9 log, but **nobody** reached functional cure after stopping ([REEF-2](https://air.unimi.it/handle/2434/1157595))
+- Lesson: **"stifling" the virus without waking the immune system isn't enough**
 
 ---
 
@@ -119,7 +139,7 @@ Phase 4 (48+ weeks):
   → Immunity holds, HBsAg stays negative, functional cure achieved
 ```
 
-**Multiple Phase III trials are testing variants of this pathway.**
+**No Phase III trial is testing a four-stage regimen like this. It is only an idea.** The closest are Phase II sequential trials such as B-United (siRNA followed by ASO).
 
 **Key questions:**
 - How long? 12 months? 24 months?
@@ -144,7 +164,7 @@ There are still some big pitfalls on the road to combination therapy:
 
 **③ High cost**
 - Single drugs are already expensive, combos even more so
-- **How to make it affordable for 250 million patients globally is a must-answer question**
+- **How to make it affordable for 240 million patients globally is a must-answer question**
 
 **④ Defining "off-treatment success"**
 - How long counts as success? 1 year? 5 years? Lifetime?
@@ -156,10 +176,12 @@ There are still some big pitfalls on the road to combination therapy:
 
 China is catching up fast in combination therapy:
 
-- Hengrui, Chia Tai Tianqing, and other domestic firms are working on siRNA and Capsid inhibitors
+- **AusperBio AHB-137** (ASO): Phase III finished enrolling more than 570 people in December 2025 ([AusperBio press release, 2025-12-22](https://www.prnewswire.com/news-releases/ausperbio-completes-patient-enrollment-in-phase-iii-aushine-study-of-ahb-137-for-chronic-hepatitis-b-302647929.html))
+- **Hengrui HRS-5635** (siRNA): Phase III under way, expected to finish in 2028 ([36Kr, 2026](https://eu.36kr.com/en/p/3852263194121219))
+- Chia Tai Tianqing, Qilu, Ribo and others also have siRNA programs
 - Several domestic Phase III projects are moving forward
 - **Large Chinese patient base is a key resource for global combination trials**
-- Labs at Fudan, Peking University, ShanghaiTech, and others are doing basic research
+- Many universities and institutes are doing basic research
 
 **In the next 5-10 years, we may see a China-led combination regimen get approval.**
 
@@ -172,7 +194,7 @@ If you're a patient stable on NUCs, combination therapy means:
 - **Don't stop treatment.** Not unless you're in a clinical trial
 - **Watch ClinicalTrials.gov** for trials that fit you
 - **Ask your doctor** whether any Phase III trials are recruiting in your city
-- **Keep HBsAg quantitative low.** Many trials require HBsAg < 3000 or < 1000
+- **Get your HBsAg quantitation measured.** Bepirovirsen is approved for ≤ 3000, and many trials require < 3000 or < 1000
 
 **In the coming years, if a combination regimen gets approved, whether you can use it depends on:**
 - Your baseline status
@@ -186,7 +208,7 @@ If you're a patient stable on NUCs, combination therapy means:
 
 ## 📍 Key Points
 
-- **Single drugs can't cure HBV.** Lesson from HIV
+- **Hitting one step doesn't cure most people**; even Bepirovirsen is used on top of a nucleoside
 - Three combination approaches: multi-point antiviral / antiviral + immunity / full-scale
 - **"Drop antigen + wake immunity"** is the mainstream path
 - Key combo: **NUC + siRNA/ASO + immunity** (vaccine or PD-1)
@@ -198,6 +220,5 @@ If you're a patient stable on NUCs, combination therapy means:
 
 **Further Reading**
 - Fanning GC. et al. *Therapeutic strategies for HBV cure*. Nat Rev Drug Discov. 2019
-- Yuen MF. et al. *Combination therapies for chronic HBV*. J Hepatol. 2024
 
-> Next chapter → [Ch 22 · siRNA](./22-sirna.md)
+> Next chapter → [Ch 21.5 · Drug map](./21.5-drug-map.md), then [Ch 22 · siRNA](./22-sirna.md)

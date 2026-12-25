@@ -65,7 +65,7 @@ If those brakes can be released, T cells might get their killing power back.
 
 ## Why do all those empty shells also help the virus
 
-Chapter 2 mentioned that HBsAg empty shells in the blood outnumber complete virus particles by **10,000 to 1**.
+Chapter 2 mentioned that HBsAg empty shells in the blood vastly outnumber complete virus particles.
 
 These shells aren't infectious themselves, but they:
 
@@ -103,9 +103,11 @@ Chronic HBV infection is clinically divided into four phases, reflecting the **b
 | **Low replication** | HBeAg-, low DNA, normal ALT | Done fighting, ceasefire |
 | **Reactivation** | HBeAg-, DNA rebound | Virus mutated and escaped, war restarts |
 
-One person can bounce between these phases throughout their life.
+One person can bounce between these phases throughout their life, and many people sit in a "gray zone" between two of them.
 
-**The immune clearance phase is the most "dramatic" one** — ALT is high, liver damage is obvious, but it's also the phase with the best chance of spontaneous seroconversion. So doctors are very cautious about intervening here — **stepping in too early can actually suppress the immune response**.
+> 📅 The newer guidelines use different names. EASL calls the first two phases "HBeAg-positive chronic infection / chronic hepatitis" and the last two "HBeAg-negative chronic infection / chronic hepatitis." "Infection" means the virus is there without much inflammation; "hepatitis" means there is liver damage. Also, the "tolerance" phase isn't completely safe and the immune system isn't completely silent, which is one reason the new guidelines treat more people (see [Ch 14](./14-guidelines.md)).
+
+**The immune clearance phase is the most "dramatic" one** — ALT is high and liver damage is obvious, but it's also the phase with the best chance of spontaneous seroconversion. Some doctors used to wait and see whether it would happen on its own. **Current guidelines are clear: if ALT is raised and DNA is high, treat.** Don't let the liver take repeated hits while you "wait for immunity."
 
 ---
 

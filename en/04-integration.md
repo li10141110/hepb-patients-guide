@@ -33,18 +33,16 @@ This "accident" actually **happens a lot** in hepatocytes.
 
 Hepatitis, oxidative stress, cell division — they all create double-strand breaks in the host genome, and during repair HBV gets pulled in.
 
-An infected person's liver can have **10⁷ to 10⁹ integration sites**.
+Roughly **1 in every 1,000 to 10,000 hepatocytes carries an integration** ([Tu et al., Viruses 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7911709)). With about 200 billion hepatocytes in a liver, a rough calculation gives tens of millions to over a hundred million sites.
 
 ---
 
 ## What actually gets integrated?
 
-What gets integrated is **not the complete viral genome**. It's **fragments**.
-
-The region that gets integrated most often is **the S gene** (which encodes HBsAg). So:
+What gets integrated is a **linear piece of HBV DNA with damaged ends**. The key point is that the order is broken: the **S gene region** (which encodes HBsAg) usually stays connected to its promoter, while the core and polymerase genes are separated from theirs ([Tu et al., Viruses 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7911709)). So:
 
 - Integrated DNA **can keep making HBsAg**
-- But **can't make a complete virion** (missing pgRNA, C region, P region)
+- But **can't make a complete virion** (it can't produce functional pgRNA)
 
 In other words:
 
@@ -67,12 +65,12 @@ That explains a strange pattern — many long-term treated patients have:
 | Dimension | cccDNA | Integrated DNA |
 |------|--------|---------|
 | Location | Independent minichromosome in nucleus | Embedded in host genome |
-| Completeness | Complete | Fragmented (often missing C/P) |
+| Completeness | Complete | Damaged ends; C/P separated from their promoter |
 | Can make virus? | Yes | **No** |
 | Can make HBsAg? | Yes | **Yes** |
-| Copies | 1-50 per cell | 10⁷-10⁹ per liver |
+| Copies | About 0.1 per hepatocyte on average (estimate) | About 1 site per 10³–10⁴ hepatocytes |
 | Nucleoside drugs | ❌ ineffective | ❌ ineffective |
-| **siRNA / ASO** | ✅ **effective** | ✅ **equally effective** |
+| **siRNA / ASO** | ✅ **effective** | ✅ **mostly effective** (if the target sequence is still there) |
 | CRISPR | ✅ theoretically feasible | ⚠️ high risk of damaging host |
 
 **Remember those bottom-right rows** — that's the key to understanding why new drugs can do what the old drugs can't.
@@ -83,11 +81,13 @@ That explains a strange pattern — many long-term treated patients have:
 
 siRNA and ASO target **not DNA, but mRNA**.
 
-Whether the mRNA comes from cccDNA or integrated DNA, as long as the sequence matches (the HBV S region sequence is the same), siRNA/ASO can recognize and degrade it.
+Whether the mRNA comes from cccDNA or integrated DNA, as long as **the sequence the drug targets is still there**, siRNA/ASO can recognize and degrade it.
+
+That condition matters. The early drug ARC-520 worked poorly in HBeAg-negative patients, partly because its target sites are often lost in integrated DNA (Wooddell 2017). Later drugs avoid this trap.
 
 **That's their killer feature — they hit everything.**
 
-It's also why in clinical trials, siRNA/ASO monotherapy can knock HBsAg down by 2-3 logs — something nucleoside drugs can't do.
+It's also why, in clinical trials, siRNA/ASO on top of a nucleoside drug lowers HBsAg by 1–2 logs on average, and more in a few people — something nucleoside drugs can't do.
 
 See chapters 22 and 23 for more.
 
@@ -118,8 +118,9 @@ Fragmented integration often **preserves the X region**. HBx protein can:
 Massive numbers of integration sites mean massive insertional mutations — the hepatocyte genome becomes "fragile."
 
 Result:
-- Annual liver cancer rate in untreated chronic HBV: ~0.5-1%
-- In cirrhotic patients: up to 3-8% per year
+- Chronic HBV without cirrhosis: about **0.04%–2.2%** per year
+- With cirrhosis: about **0.4%–8.8%** per year
+- The ranges are wide because age, sex and disease activity matter a lot ([2021 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/34089852/))
 - **Even after the virus is fully suppressed, the cancer risk from integration remains**
 
 That's why liver cancer surveillance **can't stop** even after "functional cure."
@@ -130,7 +131,7 @@ That's why liver cancer surveillance **can't stop** even after "functional cure.
 
 The old belief was that integration was a late-stage thing in chronic infection.
 
-**Research in the last five years has changed that — integration starts in the acute phase of infection**, and can be detected within weeks of infection.
+**Research in the last five years has changed that — integration starts in the acute phase of infection**; in experiments it can be detected within days.
 
 Meaning: even if a newly infected person starts treatment early, **some hepatocytes have already been "marked."**
 
@@ -150,7 +151,7 @@ Directions being explored:
 
 **C. Long-term suppression** — use siRNA/ASO to keep integrated DNA "silent." Needs lifelong treatment, but closer to cure than nucleoside drugs.
 
-**D. Precise CRISPR** — with 10⁷ integration sites, this is **way harder than editing cccDNA**.
+**D. Precise CRISPR** — with tens of millions of integration sites, this is **way harder than editing cccDNA**.
 
 ---
 
@@ -172,7 +173,7 @@ This chapter is **a mental turning point** — it changes the angle you look at 
 ## 📍 Key Points
 
 - HBV has no integrase; integration is a **host DNA repair "accident"**
-- Integration happens early in infection, up to 10⁷-10⁹ sites
+- Integration happens early in infection, in about 1 of every 1,000 to 10,000 hepatocytes
 - Integrated DNA **doesn't make virus but keeps making HBsAg**
 - After long-term treatment, HBsAg's main source **shifts from cccDNA to integrated DNA**
 - **siRNA/ASO is the only mechanism that "hits both sources"**
@@ -183,6 +184,6 @@ This chapter is **a mental turning point** — it changes the angle you look at 
 **Further Reading**
 - Tu T. et al. *HBV DNA Integration*. Viruses. 2021
 - Podlaha O. et al. *Genomic Modeling of HBV Integration Frequency*. PLoS ONE. 2019
-- Johns Hopkins. *Transcription of HBsAg shifts from cccDNA to integrated HBV DNA during treatment*. 2025
+- Taddese M. et al. *Transcription of hepatitis B surface antigen shifts from cccDNA to integrated HBV DNA during treatment*. [J Clin Invest 2025;135(6):e184243](https://www.jci.org/articles/view/184243)
 
 > Next chapter → [Ch 5 · Global and Chinese Epidemiology](./05-epidemiology.md)

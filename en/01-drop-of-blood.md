@@ -30,7 +30,7 @@ People had seen this disease long before Blumberg.
 
 - In the 5th century BC, Hippocrates wrote about "epidemic jaundice"
 - In the 19th century, some people in Europe got hepatitis after smallpox vaccination, and nobody knew why
-- During WWII, a US Army yellow fever vaccine containing human serum infected 50,000 soldiers — back then it was called **serum hepatitis**
+- During WWII, a US Army yellow fever vaccine containing human serum made about 50,000 soldiers ill — back then it was called **serum hepatitis**
 - In 1947, British doctor MacCallum split hepatitis into type A (oral) and type B (blood)
 
 "Hepatitis B" was just an epidemiology label. **Nobody had actually seen the virus.**
@@ -45,6 +45,7 @@ Once the antigen was found, the race was on.
 
 - **1970** — British scientist David Dane saw the whole virus with an electron microscope, 42 nanometers across. Textbooks still call it a **Dane particle**.
 - **1979** — HBV genome sequenced. Just 3,200 bases. One of the smallest animal DNA viruses.
+- **1981** — The first hepatitis B vaccine, made from plasma, is approved in the US.
 - **1986** — Recombinant DNA vaccine goes on the market. **The first genetically engineered vaccine in history.**
 
 From "invisible jaundice" to "a virus you can see" to "a disease you can prevent" — 20 years.
@@ -57,13 +58,13 @@ Someone will ask: we have a vaccine, so what's left to talk about?
 
 Here's the thing — **a vaccine protects the future. It doesn't fix the past.**
 
-The generation born before the vaccine got widespread — 250 million chronic carriers globally. They're still taking pills every day, worrying about rebound if they stop, worrying about cirrhosis, worrying about liver cancer.
+Among the generations born before the vaccine became widespread, about 240 million people still live with chronic infection (WHO, 2024 data). Only about 27% know they are infected, and only 4.3% are on treatment. The treated worry about rebound if they stop. The untreated worry about cirrhosis and liver cancer. And most don't even know they have it.
 
 And right now, we're in a strange window:
 
 1. The old drugs can suppress the virus but can't clear it
-2. A new generation of drugs (siRNA, ASO, therapeutic vaccines) is in phase 3, and **functional cure** is a target we can actually talk about for the first time
-3. CRISPR is starting to aim at cccDNA — "complete cure" isn't science fiction anymore
+2. The new generation is starting to arrive: the ASO drug **Bepirovirsen** was approved in Japan, the US and China during 2026, and **functional cure** became the stated goal of a new-mechanism drug for the first time (see [Ch 23](./23-aso.md))
+3. Gene editing is starting to aim at cccDNA and has entered Phase I human trials — "complete cure" isn't science fiction anymore
 
 **The past 60 years were the era of control. The next 10 might be the era of cure.**
 
