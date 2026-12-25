@@ -17,7 +17,7 @@
 
   <!-- Title -->
   <text x="480" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">乙肝治愈路线图</text>
-  <text x="480" y="66" text-anchor="middle" font-size="13" fill="#64748b">Roadmap to Hepatitis B Cure · V3.1</text>
+  <text x="480" y="66" text-anchor="middle" font-size="13" fill="#64748b">Roadmap to Hepatitis B Cure · V3.3</text>
 
   <!-- ================= SECTION 1: HBV builds its base ================= -->
   <rect x="30" y="90" width="900" height="290" rx="12" fill="#fef2f2" stroke="#fecaca"/>
@@ -65,9 +65,9 @@
     <text x="80" y="295" font-size="11" fill="#7c2d12">• 慢性感染 · Chronic infection(可持续数十年)</text>
     <text x="80" y="315" font-size="11" fill="#7c2d12">• 肝纤维化 → 肝硬化 · Fibrosis → cirrhosis</text>
     <text x="80" y="335" font-size="11" fill="#7c2d12">• 肝细胞癌 · Hepatocellular carcinoma(HCC)</text>
-    <text x="500" y="295" font-size="11" fill="#7c2d12">• 全球 2.54 亿感染者 · 254M globally infected</text>
-    <text x="500" y="315" font-size="11" fill="#7c2d12">• 每年 80-110 万人死亡 · 800k-1.1M deaths/yr</text>
-    <text x="500" y="335" font-size="11" fill="#7c2d12">• 中国 ~7000 万慢性携带 · ~70M in China</text>
+    <text x="500" y="295" font-size="11" fill="#7c2d12">• 全球 2.4 亿感染者 · 240M globally infected</text>
+    <text x="500" y="315" font-size="11" fill="#7c2d12">• 每年约 110 万人死亡 · 1.1M deaths/yr (2024)</text>
+    <text x="500" y="335" font-size="11" fill="#7c2d12">• 中国 ~7500 万慢性感染 · ~75M in China</text>
   </g>
 
   <!-- ================= SECTION 2: Today's arsenal ================= -->
@@ -98,14 +98,14 @@
   <!-- ================= SECTION 3: Tomorrow's arsenal ================= -->
   <rect x="30" y="600" width="900" height="290" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>
   <text x="50" y="625" font-size="15" font-weight="700" fill="#065f46">③ 明天的武器 · Tomorrow's arsenal</text>
-  <text x="50" y="642" font-size="11" fill="#064e3b">新一代药物已进入 II/III 期临床,单药突破有限,联合疗法是共识</text>
+  <text x="50" y="642" font-size="11" fill="#064e3b">首个 ASO 药物 2026 年已获批,其余多在 I-III 期,联合疗法是共识</text>
 
   <g font-size="11" fill="#111827">
     <!-- siRNA -->
     <rect x="55" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="140" y="688" text-anchor="middle" font-weight="700">siRNA</text>
-    <text x="140" y="706" text-anchor="middle" font-size="10" fill="#6b7280">VIR-2218 / JNJ-3989</text>
-    <text x="140" y="723" text-anchor="middle" font-size="10" fill="#6b7280">RG6346</text>
+    <text x="140" y="706" text-anchor="middle" font-size="10" fill="#6b7280">Xalnesiran / HRS-5635</text>
+    <text x="140" y="723" text-anchor="middle" font-size="10" fill="#6b7280">II/III 期</text>
     <text x="140" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ 通吃 cccDNA+整合</text>
     <text x="140" y="756" text-anchor="middle" font-size="10" fill="#6b7280">"关掉 HBsAg 工厂"</text>
 
@@ -113,15 +113,15 @@
     <rect x="235" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="320" y="688" text-anchor="middle" font-weight="700">ASO</text>
     <text x="320" y="706" text-anchor="middle" font-size="10" fill="#6b7280">Bepirovirsen</text>
-    <text x="320" y="723" text-anchor="middle" font-size="10" fill="#6b7280">III 期 B-Well</text>
+    <text x="320" y="723" text-anchor="middle" font-size="10" fill="#6b7280">2026 年获批(日/美/中)</text>
     <text x="320" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ 快速降 HBsAg</text>
     <text x="320" y="756" text-anchor="middle" font-size="10" fill="#6b7280">反义寡核苷酸</text>
 
     <!-- Capsid -->
     <rect x="415" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="500" y="688" text-anchor="middle" font-weight="700">Capsid 调节剂</text>
-    <text x="500" y="706" text-anchor="middle" font-size="10" fill="#6b7280">ABI-H3733</text>
-    <text x="500" y="723" text-anchor="middle" font-size="10" fill="#6b7280">JNJ 系列</text>
+    <text x="500" y="706" text-anchor="middle" font-size="10" fill="#6b7280">ALG-000184</text>
+    <text x="500" y="723" text-anchor="middle" font-size="10" fill="#6b7280">II 期</text>
     <text x="500" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ 装配失败</text>
     <text x="500" y="756" text-anchor="middle" font-size="10" fill="#6b7280">干扰核衣壳组装</text>
 
@@ -129,7 +129,7 @@
     <rect x="595" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="680" y="688" text-anchor="middle" font-weight="700">入胞抑制剂</text>
     <text x="680" y="706" text-anchor="middle" font-size="10" fill="#6b7280">Bulevirtide</text>
-    <text x="680" y="723" text-anchor="middle" font-size="10" fill="#6b7280">(已在欧盟上市)</text>
+    <text x="680" y="723" text-anchor="middle" font-size="10" fill="#6b7280">(丁肝:欧盟/美国获批)</text>
     <text x="680" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ 拦门</text>
     <text x="680" y="756" text-anchor="middle" font-size="10" fill="#6b7280">阻断 NTCP 受体</text>
 
@@ -144,8 +144,8 @@
     <!-- CRISPR row -->
     <rect x="55" y="775" width="435" height="90" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="272" y="798" text-anchor="middle" font-weight="700">CRISPR / 基因编辑</text>
-    <text x="272" y="818" text-anchor="middle" font-size="10" fill="#6b7280">直接切断 cccDNA · 临床前 → 早期 I 期</text>
-    <text x="272" y="836" text-anchor="middle" font-size="10" fill="#059669">✓ 理论上唯一能实现 sterilizing cure 的路径</text>
+    <text x="272" y="818" text-anchor="middle" font-size="10" fill="#6b7280">直接切断 cccDNA · PBGENE-HBV 在 I 期</text>
+    <text x="272" y="836" text-anchor="middle" font-size="10" fill="#059669">✓ 理论上最可能实现 sterilizing cure 的路径</text>
     <text x="272" y="854" text-anchor="middle" font-size="10" fill="#dc2626">✗ 递送、脱靶、安全性挑战巨大</text>
 
     <!-- Combination -->
@@ -182,5 +182,5 @@
   <line x1="480" y1="890" x2="480" y2="910" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)"/>
 
   <!-- Footer -->
-  <text x="480" y="1110" text-anchor="middle" font-size="10" fill="#94a3b8">Jason Lee, PhD · 乙肝治愈手册 V3.1 · 2026 · CC BY-NC-SA · github link →</text>
+  <text x="480" y="1110" text-anchor="middle" font-size="10" fill="#94a3b8">Jason Lee, PhD · 乙肝治愈手册 V3.3 · 2026 · CC BY-NC-SA · github link →</text>
 </svg>

@@ -27,8 +27,9 @@ Entry Inhibitor 就干一件事:**占住 NTCP,让 HBV 认不到路**。
 **Bulevirtide(Hepcludex,Myrcludex B)**
 - 由 MYR Pharma 开发,现属 Gilead
 - 2020 年 EMA 批准(欧盟)
+- **2026 年 5 月 22 日,美国 FDA 加速批准**,用于无肝硬化或代偿期肝硬化的成人慢性丁肝([Gilead 公告 2026-05-22](https://www.gilead.com/news/news-details/2026/fda-grants-accelerated-approval-to-gileads-hepcludex-bulevirtide-gmod-the-first-and-only-approved-treatment-for-chronic-hepatitis-delta-virus-hdv))
 - **主要适应症:慢性 HDV 感染**,而不是纯 HBV
-- 中国、美国尚未批准
+- 中国是否获批:写作时没有查到确切信息
 
 **为什么先批 HDV?**
 
@@ -43,10 +44,10 @@ Entry Inhibitor 就干一件事:**占住 NTCP,让 HBV 认不到路**。
 - **HDV(Hepatitis D)** — 一种"寄生虫"病毒,需要 HBV 才能存活
 - **感染方式**:必须同时或在 HBV 感染基础上感染
 - **危害**:HBV + HDV 双重感染,肝硬化和肝癌风险大幅高于单独 HBV
-- **全球感染者约 1200 万-2000 万**
+- **全球感染者**:估计差别很大,常见说法是 1200 万-2000 万;WHO 2026 报告的估计约为乙肝感染者的 4.5%([世界肝炎联盟对 WHO 2026 报告的简报](https://www.worldhepatitisalliance.org/wp-content/uploads/2026/07/WHO-Global-Report-2026-Briefing_Final.pdf))
 - **重点地区**:中亚、蒙古、东欧、亚马逊流域
 
-**如果你是 HBV 阳性 + 来自高发地区 + 有静脉吸毒史/多次输血史,建议查 HDV。**
+**HBV 阳性者,一生至少应该查一次 HDV 抗体;来自高发地区、有静脉吸毒史或多次输血史的更要查。** 2026 年起这一步更重要:合并丁肝的人不推荐用 Bepirovirsen。
 
 ---
 
@@ -70,7 +71,7 @@ Entry Inhibitor 就干一件事:**占住 NTCP,让 HBV 认不到路**。
 
 ## 用法(HDV 适应症)
 
-- **2 mg 皮下注射,每日一次**
+- **欧盟:2 mg 皮下注射,每日一次;美国:8.5 mg,每日一次**(两地获批剂量不同)
 - 长期使用(至少 48 周)
 - 单药或联合 Peg-IFN
 
@@ -80,7 +81,7 @@ Entry Inhibitor 就干一件事:**占住 NTCP,让 HBV 认不到路**。
 - **胆汁酸升高**(因为 NTCP 也负责运胆汁酸)——通常无临床意义
 - 偶见头痛、疲劳
 
-**总体耐受性良好。**
+**总体耐受性良好。但不能自行停药:** 美国说明书的黑框警告指出,停药后乙肝和丁肝都可能严重发作,停药后至少监测 6 个月。
 
 ---
 
@@ -90,7 +91,7 @@ Entry Inhibitor 就干一件事:**占住 NTCP,让 HBV 认不到路**。
 
 - **小分子 NTCP 抑制剂** — 口服,更方便
 - **preS1 单克隆抗体** — 中和 preS1
-- **广谱抗体(如 VIR-3434)** — 中和 HBsAg,间接阻断入胞
+- **广谱抗体(如 Tobevibart / VIR-3434)** — 中和 HBsAg,间接阻断入胞
 
 **小分子和抗体路径的优势:**
 - 口服 or 更长半衰期
@@ -137,17 +138,14 @@ siRNA/ASO:降 HBsAg
 
 ## 患者视角
 
-**你今天不太可能用到 Bulevirtide**,除非:
+**如果你只有乙肝,没有丁肝**,今天用不到 Bulevirtide。
 
-- 你有 **HDV 合并感染**
-- 你在欧洲(能获取)
-- 或你在专项临床试验
+**如果你合并丁肝**,情况比几年前好得多:
 
-**未来 3-5 年:**
-
-- 口服 NTCP 抑制剂可能进入 II 期
-- HBV 联合方案开始纳入 Entry 类药物
-- 中国、美国可能引进 Bulevirtide 或类似药
+- Bulevirtide 在欧盟和美国都能用
+- **中国有了自己的丁肝药:立贝韦塔单抗(Libevitug,华优诺®,华辉安健)。** 它是单克隆抗体,结合病毒表面的 PreS1,同样让病毒进不了 NTCP 这扇门。2026 年 1 月获中国药监局**附条件批准**,用于无肝硬化或代偿期肝硬化的成人慢性丁肝。关键研究 48 周时,60% 的人丁肝病毒得到抑制,70% 的人 ALT 正常,两项同时达到的复合应答为 44.1%([北京生命科学研究所转发的公司公告 2026-01-23](http://www.nibs.ac.cn/newsshow.php?cid=4&sid=14&id=2917),公司数据)
+- 我没有查到 Bulevirtide 在中国获批的可靠来源
+- 下一个可能是 **Tobevibart + Elebsiran**:每月一次,III 期 ECLIPSE 1 在 2026 年 11 月公布达到主要终点,48 周时 44% 的人丁肝病毒测不到且 ALT 正常,对照组 0%([ECLIPSE 1 报道 2026-11](https://www.panabee.com/news/vir-biotechnology-phase-3-eclipse-1-trial-meets-primary-endpoint-with-44-response-rate-i),公司顶线数据的二手报道)
 
 ---
 
@@ -155,10 +153,11 @@ siRNA/ASO:降 HBsAg
 
 - Entry Inhibitor **占据 NTCP 受体,阻止 HBV 入胞**
 - **防扩散,不清除已感染**
-- **Bulevirtide 是第一个上市的**,主要适应症是 **HDV**
+- **Bulevirtide 是第一个上市的**,主要适应症是 **HDV**;2026 年 5 月在美国也获批
 - HBV 中作用有限,主要作为联合方案的"防扩散"环节
 - 未来发展:**口服 NTCP 抑制剂 + 抗体类**
-- **合并 HDV 的患者是 Bulevirtide 的最大受益者**
+- **中国 2026 年 1 月附条件批准了立贝韦塔单抗**,这是另一种堵住"入口"的丁肝药
+- **合并 HDV 的患者是这类药的最大受益者**
 
 ---
 

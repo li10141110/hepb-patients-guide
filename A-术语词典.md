@@ -21,8 +21,11 @@
 
 ## B
 
-**Bepirovirsen** — GSK 的 ASO 类新药
-**Bulevirtide** — 已上市的 Entry Inhibitor(欧盟)
+**AHB-137** — 浩博医药的 ASO 类在研药
+**Bepirovirsen** — 贝普若韦生,GSK 的 ASO 类药,2026 年在日本、美国(Hibsago)、中国(贺舒可)获批
+**Bulevirtide** — 已上市的 Entry Inhibitor,用于丁肝(欧盟 2020,美国 2026)
+**BRII-179** — 腾盛博药的治疗性疫苗,与 Elebsiran、Peg-IFN 联合,II 期
+**立贝韦塔单抗(Libevitug,华优诺®)** — 结合 PreS1 的单克隆抗体,用于丁肝(中国 2026 年 1 月附条件批准)
 
 ## C
 
@@ -40,6 +43,7 @@
 ## E
 
 **EASL** — European Association for the Study of the Liver,欧洲肝病学会
+**Elebsiran** — Vir 的 siRNA,即 VIR-2218
 **ETV** — Entecavir,恩替卡韦
 **EMA** — European Medicines Agency,欧洲药品管理局
 
@@ -51,6 +55,7 @@
 
 ## G
 
+**GST-HG141** — 广生堂的核心蛋白调节剂,中国 III 期
 **GalNAc** — N-Acetyl Galactosamine,肝靶向递送分子
 **Genotype** — 基因型,HBV 分 A-J 共 10 型
 
@@ -74,7 +79,7 @@
 
 ## J
 
-**JNJ-3989** — Arrowhead/Janssen 的 siRNA(也叫 ARO-HBV)
+**JNJ-3989** — siRNA(也叫 ARO-HBV),现归 GSK,新名 Daplusiran/Tomligisiran
 
 ## L
 
@@ -119,9 +124,12 @@
 
 **T Cell Exhaustion** — T 细胞耗竭
 **TAF** — Tenofovir Alafenamide,富马酸丙酚替诺福韦
-**TDF** — Tenofovir Disoproxil Fumarate,富马酸替诺福韦
+**TDF** — Tenofovir Disoproxil Fumarate,富马酸替诺福韦二吡呋酯
 **TDP2** — Tyrosyl-DNA Phosphodiesterase 2,cccDNA 形成相关酶
 **TLR** — Toll-like Receptor,天然免疫感应分子
+**TUNE-401** — Tune 的表观沉默药,给 cccDNA 和整合 DNA"上锁",Ib/IIa 期
+**TMF** — Tenofovir Amibufenamide,艾米替诺福韦,中国一线核苷(酸)类药
+**Tobevibart** — Vir 的抗 HBsAg 单克隆抗体,即 VIR-3434
 
 ## U
 
@@ -129,13 +137,17 @@
 
 ## V
 
-**VIR-2218** — Vir Biotechnology 的 siRNA
-**VIR-3434** — Vir Biotechnology 的抗 HBsAg 单克隆抗体
-**VTP-300** — Vaccitech(现 Barinthus)的治疗性疫苗
+**VIR-2218** — 见 Elebsiran
+**VIR-3434** — 见 Tobevibart
+**VTP-300** — Vaccitech(现 Barinthus)的治疗性疫苗,2025 年起停止自主开发
 
 ## W
 
 **WHO** — World Health Organization,世界卫生组织
+
+## X
+
+**Xalnesiran** — Roche 的 siRNA,原名 RG6346
 
 ---
 
