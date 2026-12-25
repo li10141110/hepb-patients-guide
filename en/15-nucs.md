@@ -43,7 +43,9 @@ Step 5 of the life cycle chart in Chapter 2 is exactly where they get stuck.
 
 **Fourth generation (today's workhorses): entecavir, TDF, TAF**
 
-These three are **all first-line regimens today**.
+These three are **first-line worldwide**.
+
+**China has a fourth: tenofovir amibufenamide (TMF).** Like TAF, it is a prodrug of tenofovir, and [APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/) lists it as first-line alongside TAF, TDF and ETV. Safety evidence in pregnancy is lacking ([China 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/)), so anyone pregnant or planning pregnancy should not choose it on their own.
 
 ---
 
@@ -70,7 +72,7 @@ These three are **all first-line regimens today**.
 **Cons:**
 - Lamivudine-resistant patients need a higher dose, and it works less well
 - Empty-stomach dosing means strict timing
-- Pregnancy data isn't as good as TDF's
+- **Not recommended in pregnancy**; if you are pregnant or planning to be, talk to your doctor about switching
 
 ---
 
@@ -88,7 +90,7 @@ These three are **all first-line regimens today**.
 **Pros:**
 - Strong potency
 - **Almost no resistance reported over 10 years**
-- Pregnancy category B (relatively safe)
+- The most safety data in pregnancy
 - Cheap
 
 **Cons:**
@@ -116,7 +118,8 @@ These three are **all first-line regimens today**.
 - One pill a day, no strict empty-stomach rule
 
 **Cons:**
-- **Expensive** (still patent-protected, brand price is much higher than TDF)
+- **The brand-name drug is expensive.** In China, though, generic TAF is in the seventh national bulk-purchase round: 10 companies, an average price cut of 96%, and a lowest price of about ¥0.32 per tablet ([Beijing News, 2023-04-10, in Chinese](https://www.bjnews.com.cn/detail/1681130290168070.html)). Prices vary widely elsewhere
+- **Drug interactions** — rifampicin, carbamazepine, phenytoin and St John's wort lower its level; ask your doctor before combining
 - **Metabolic side effects** — some patients see blood lipids go up
 - Long-term data (10+ years) is still being built up
 
@@ -132,9 +135,9 @@ These three are **all first-line regimens today**.
 
 **Prefer TDF when:**
 - Financial pressure, need a cheap option
-- Pregnancy
+- Pregnancy (TDF has the most data; the new AASLD, EASL and APASL guidelines also accept TAF)
 - Young patient with no kidney/bone issues
-- Already need to control high cholesterol anyway
+- High cholesterol (TDF tends to lower blood lipids slightly)
 
 **Prefer ETV when:**
 - No history of lamivudine resistance
@@ -229,7 +232,7 @@ Most patients need to take them **long-term (years to lifelong)**.
 - **Good news: side effects are generally mild, safety is high**
 - **Bad news: HBsAg seroclearance rate is < 1% per year — clearing the virus is basically not on the table**
 
-**The point of new drugs is to break this "lifelong dependence" status quo.**
+**The point of new drugs is to break this "lifelong dependence" status quo.** Bepirovirsen, approved in 2026, is the first step, but it has to be taken **on top of** a nucleoside drug. It doesn't replace one.
 
 Until new drugs enter routine use, **NUCs remain the foundation of every treatment plan** — including future combination therapies, which almost always use NUCs as the base.
 
@@ -239,7 +242,7 @@ Until new drugs enter routine use, **NUCs remain the foundation of every treatme
 
 - The three main nucleoside analogs: **ETV, TDF, TAF**
 - All act at the **reverse transcription** step, suppressing new virus production
-- **TAF is the improved version of TDF**, with fewer kidney/bone side effects but higher cost
+- **TAF is the improved version of TDF**, with fewer kidney/bone side effects; in China, bulk-purchase generics are already very cheap
 - Resistance to first-line drugs is extremely low (< 1%), no need to worry about it too much
 - Main side effects: TDF kidney/bone, TAF lipids, ETV the fewest overall
 - **Don't stop on your own** — high rebound risk
@@ -248,7 +251,7 @@ Until new drugs enter routine use, **NUCs remain the foundation of every treatme
 ---
 
 **Further Reading**
-- Chan HL. et al. *TAF vs TDF in HBV*. Lancet Gastroenterol Hepatol. 2018
+- Agarwal K. et al. *96 weeks treatment of tenofovir alafenamide vs. tenofovir disoproxil fumarate for hepatitis B virus infection*. [J Hepatol. 2018](https://pubmed.ncbi.nlm.nih.gov/29756595/)
 - Buti M. et al. *Long-term TDF safety*. Aliment Pharmacol Ther. 2018
 
 > Next chapter → [Ch 16 · Long-term therapy: bone density, kidney function, and metabolic management](./16-long-term.md)

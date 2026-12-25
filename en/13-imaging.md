@@ -42,7 +42,7 @@ At each follow-up, get an abdominal ultrasound.
 - Spleen size (splenomegaly suggests portal hypertension)
 - Gallbladder, ascites
 
-**Suggested frequency for HBV patients:**
+**Suggested frequency for HBV patients** (most guidelines use every 6 months as the baseline; the tighter intervals below are for people at higher risk):
 
 - Chronic HBV without cirrhosis: **every 6 months**
 - Cirrhosis: **every 3-4 months**
@@ -86,7 +86,7 @@ MRI advantages:
 
 **Primovist MRI is currently the most sensitive method for diagnosing HCC lesions < 2 cm.**
 
-Primovist is taken up by normal liver cells but **not by HCC cells** — so in the delayed phase (20 minutes after injection), HCC shows up as a "black hole," very easy to spot.
+Primovist is taken up by normal liver cells but **not by HCC cells** — so in the **hepatobiliary phase** (about 20 minutes after injection), HCC shows up as a "black hole," very easy to spot.
 
 **Recommended scenarios:**
 
@@ -121,12 +121,11 @@ Chapter 10 covered AFP's limitations. A few more points:
 
 ## Intensified monitoring for high-risk groups
 
-The following groups have higher HCC risk and should be screened every 3-4 months:
+The following groups have higher HCC risk and need screening at least every 6 months; your doctor may shorten that to 3-4 months:
 
 - **Cirrhotic patients** (regardless of DNA status)
 - **Family history of HCC**
 - **Men > 40 or women > 50 with chronic HBV**
-- **HBsAg quantitation > 10⁴**
 - **Coexisting fatty liver, diabetes, alcohol use**
 - **Coexisting HDV or HCV**
 
@@ -138,7 +137,7 @@ A 45-year-old man with hepatitis B, on TAF for 10 years, DNA undetectable long-t
 
 Last year an ultrasound picked up a 1.2 cm nodule in the right liver lobe. His doctor recommended **contrast MRI (Primovist)**.
 
-Result: arterial-phase enhancement + delayed "black hole" — **classic HCC**.
+Result: arterial-phase enhancement + portal venous washout + "black hole" in the hepatobiliary phase — **classic HCC**.
 
 Because the lesion was < 2 cm with no distant spread, the doctor did **radiofrequency ablation (RFA)** — a needle heats and destroys the tumor with minimal trauma.
 
@@ -153,7 +152,7 @@ And all of that rests on **regular imaging surveillance**.
 ## 📍 Key Points
 
 - The core job of imaging is **early HCC detection**
-- **Ultrasound every 3-6 months** is the baseline for all HBV patients
+- **Ultrasound ± AFP every 6 months** is the basic rhythm; doctors decide whether higher-risk people need it more often
 - **Contrast CT / MRI** for nodule characterization
 - **Primovist MRI is the most sensitive diagnostic tool for small HCCs**
 - HCC imaging criterion: **hyperenhancement in the arterial phase + washout later**
@@ -166,4 +165,4 @@ And all of that rests on **regular imaging surveillance**.
 - LI-RADS v2018 (HCC imaging classification)
 - AASLD *HCC Practice Guidance*. Hepatology. 2023
 
-> Next chapter → [Ch 14 · Who Needs Treatment: Comparing Three Major Guidelines](./14-guidelines.md)
+> Next chapter → [Ch 14 · Who Needs Treatment: Comparing the Major Guidelines](./14-guidelines.md)

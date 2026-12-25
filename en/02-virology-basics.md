@@ -15,7 +15,7 @@ Look at this comparison:
 | **HBV (Hepatitis B)** | **3200 bp** | **7** |
 | SARS-CoV-2 | 30000 bp | ~29 |
 
-HBV is the smallest of the bunch. And yet it's the one chronic viral infection that current drugs **basically can't clear**.
+HBV is the smallest of the bunch. And yet it's one of the viruses that current drugs **basically can't clear**.
 
 That's not luck. **Evolution compressed it to the extreme.**
 
@@ -29,7 +29,7 @@ Put HBV-infected serum under an electron microscope and you'll see three kinds o
 2. **Spherical particles** — 22 nm, the most numerous
 3. **Tubular particles** — long rods
 
-Types 2 and 3 have **no viral DNA**. They're empty shells made of HBsAg. In the blood, the empty shells outnumber the real virions by **more than 10,000 to 1**.
+Types 2 and 3 have **no viral DNA**. They're empty shells made of HBsAg. In the blood, the empty shells vastly outnumber the real virions; the usual figure is **1,000 to 100,000 to 1**, depending on the person and the stage of disease.
 
 > 🧠 This detail matters — HBV mass-produces "decoys" to burn through your antibodies. That's its first immune-evasion trick.
 
@@ -64,7 +64,7 @@ Clinically, "HBeAg positive/negative" is an important checkpoint — it marks a 
 
 **This is the most important figure in the whole book.** Take your time.
 
-![HBV life cycle](../assets/lifecycle-zh.svg)
+![HBV life cycle](../assets/lifecycle-en.svg)
 
 Text version:
 
@@ -92,8 +92,8 @@ The DNA that enters is incomplete, called **rcDNA** (relaxed circular DNA).
 rcDNA gets patched up inside the nucleus into a fully closed loop — **cccDNA**.
 
 - It's the "viral hard drive"
-- Stably present for decades
-- **No existing drug can clear it**
+- Persists in the liver for decades (individual molecules turn over, but the pool as a whole is very hard to empty, see [Ch 3](./03-cccdna.md))
+- **No approved drug can clear it**
 
 Next chapter is dedicated to this.
 
@@ -115,7 +115,7 @@ Core proteins wrap around pgRNA + polymerase, forming a new capsid.
 
 New virus goes out to infect the next hepatocyte. At the same time, **some capsids recycle back into the nucleus, refilling the cccDNA pool**.
 
-**As long as one cccDNA remains, it can keep copying itself.**
+**As long as cccDNA is there, the virus has a way to restart.**
 
 ---
 
@@ -126,10 +126,10 @@ Line up the life cycle against the drugs and the HBV drug landscape gets clear:
 | Step | Drug class | Example |
 |------|---------|-------|
 | ① Attachment | Entry Inhibitor | Bulevirtide |
-| ④ cccDNA | (No drug yet) CRISPR in development | — |
+| ④ cccDNA | (No approved drug yet) gene editing in development | PBGENE-HBV (Phase I) |
 | ⑤ Reverse transcription | Nucleoside analogs (NUCs) | ETV / TDF / TAF |
-| ⑤ mRNA | siRNA / ASO | Bepirovirsen, VIR-2218 |
-| ⑥ Assembly | Capsid Modulator | ABI-H3733 |
+| ⑤ mRNA | siRNA / ASO | Bepirovirsen (approved 2026), Xalnesiran (in development) |
+| ⑥ Assembly | Capsid Modulator | ALG-000184 (in development) |
 | HBsAg export | siRNA / ASO | (same as above) |
 | Immune tolerance | Therapeutic vaccine / PD-1 / TLR | multiple in development |
 
@@ -173,7 +173,7 @@ Genotype isn't trivia:
 ## 📍 Key Points
 
 - HBV genome is only 3.2 kb, using overlapping reading frames to encode 7 proteins
-- 99.99% of what's in the blood is empty shells, used to burn through antibodies
+- Most of the particles in the blood are empty shells, used to burn through antibodies
 - 7-step life cycle, each step matching a class of drug
 - **cccDNA is the core problem**, current drugs can't clear it
 - HBV both mutates fast and hides long-term (pararetrovirus)

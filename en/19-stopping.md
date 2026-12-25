@@ -34,19 +34,30 @@ This chapter is about: when you can stop, how to stop, and what to watch after s
 
 ---
 
-## AASLD/EASL/APASL consensus on stopping
+## What the latest guidelines say about stopping
 
-**Stopping criteria for HBeAg-positive patients:**
-- HBeAg seroconversion (HBeAg negative + Anti-HBe positive)
-- DNA undetectable, sustained for **12+ months** (consolidation period)
-- No cirrhosis
+> 📅 **December 2026 update**: rewritten from the 2025–2026 guidelines.
 
-**Stopping criteria for HBeAg-negative patients:**
-- A few guidelines allow stopping when strict criteria are met
-- Most guidelines recommend **long-term treatment** — unless HBsAg seroclearance is reached
+**What all of them share: it's best to wait for HBsAg loss before stopping.** They differ on whether you can try before that.
 
-**Cirrhosis patients:**
-- **Stopping absolutely not recommended** (even if functional cure is reached, extreme caution needed)
+| Guideline | Can you stop while HBsAg is still positive? |
+|------|--------------------------|
+| **AASLD/IDSA 2025** | Recommends **not stopping**. Consider it only with no cirrhosis, DNA undetectable ≥ 2 years, HBsAg < 100, and no HIV/HDV |
+| **EASL 2025** | Possible in selected patients without advanced disease: HBeAg-negative, DNA undetectable for about 3–4 years, and low HBsAg (the Chinese summary gives < 100) |
+| **APASL 2026** | HBeAg-negative, no cirrhosis, DNA undetectable > 3 years: may be assessed by an **experienced doctor** |
+| **China 2022** | HBeAg-positive: after DNA is undetectable, ALT is normal and HBeAg has seroconverted, **consolidate for at least 3 more years** with HBsAg < 100, then try. HBeAg-negative: HBsAg loss plus 6 months of consolidation |
+
+Sources: [AASLD/IDSA 2025](https://journals.lww.com/hep/fulltext/2026/04000/aasld_isda_practice_guideline_on_treatment_of.24.aspx), [EASL 2025 summary, in Chinese](https://pmc.ncbi.nlm.nih.gov/articles/PMC12861808/), [APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/), [China 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/).
+
+> ⚠️ **Correction**: the old text said you could stop after 12 months of consolidation following HBeAg seroconversion. That is out of date. The Chinese guideline asks for **at least 3 years, with HBsAg < 100**.
+
+**After HBsAg loss:** APASL advises confirming it at least twice, 6 months or more apart, before calling it solid.
+
+**With cirrhosis:**
+- HBsAg still positive: **don't stop**
+- Even after HBsAg loss: AASLD still advises continuing if cirrhosis is severe or has ever decompensated
+
+**People who have had Bepirovirsen** follow a separate set of stopping rules, see [Ch 23](./23-aso.md).
 
 ---
 
@@ -128,7 +139,7 @@ Different patients react very differently. Understand these "typical patterns":
 
 - **ALT > 5 × ULN** — alert, contact your doctor
 - **ALT > 10 × ULN + rising bilirubin + prolonged PT** — **emergency, immediately restart treatment + hospital evaluation**
-- **DNA > 10⁴ and rising** — usually a restart is recommended
+- **DNA ≥ 10⁴ IU/mL, or ALT ≥ 5 × ULN, or bilirubin > 2.5 mg/dL (about 43 μmol/L), or any sign of decompensation** — [AASLD/IDSA 2025](https://journals.lww.com/hep/fulltext/2026/04000/aasld_isda_practice_guideline_on_treatment_of.24.aspx) advises **restarting immediately**
 
 ---
 
@@ -138,7 +149,7 @@ If DNA rebounds after stopping, must you restart immediately?
 
 **Not necessarily.**
 
-Some doctors wait 12–24 weeks to see **whether the immune system takes over** — if ALT rises but DNA starts dropping, immunity is doing its job.
+What follows is debated. It can only be discussed while you are **below** the "restart immediately" lines above and closely monitored. Some doctors wait 12–24 weeks to see **whether the immune system takes over** — if ALT rises but DNA starts dropping, immunity is doing its job.
 
 - ALT rising + DNA falling → **observe**, seroconversion possible
 - ALT rising + DNA rising → **restart treatment**
@@ -152,9 +163,9 @@ Some doctors wait 12–24 weeks to see **whether the immune system takes over** 
 
 Stopping in pregnancy is another complex case:
 
-- **High-viral-load mothers (DNA > 2 × 10⁵ IU/mL)** start **TDF** in late pregnancy (weeks 24–28) to block mother-to-child transmission
+- **High-viral-load mothers (DNA > 2 × 10⁵ IU/mL)** start **TDF** (the new international guidelines also accept TAF) somewhere between weeks 24 and 32, depending on the guideline (see [Ch 14](./14-guidelines.md)), to block mother-to-child transmission
 - Postpartum stopping is an option, but with close monitoring
-- **Breastfeeding** on TDF is relatively safe
+- **Breastfeeding** is fine on TDF or TAF
 - ALT may rise after stopping — monitoring needed
 
 ---

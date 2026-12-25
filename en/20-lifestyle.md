@@ -17,12 +17,12 @@ Because a liver already dealing with chronic inflammation can't handle a second 
 The most honest answer about drinking — **if you can not drink, don't**.
 
 - Chronic HBV + alcohol significantly raises cirrhosis risk
-- More than 30 g of alcohol per day (equal to 500 ml beer / 150 ml wine / 50 ml spirits) clearly raises risk
+- More than 30 g of alcohol per day (about 750 ml beer / 300 ml wine / 75 ml strong spirits) clearly raises risk. Smaller amounts can't be called safe either
 - **HBV + alcohol + fatty liver is a "trio of death"**
 
 **If you really must drink:**
 - Less than 3 times a week
-- Less than 20 g of alcohol each time (half a beer or a small glass of wine)
+- Less than 20 g of alcohol each time (no more than 500 ml beer or 200 ml wine)
 - **Cirrhosis patients: not a drop**
 
 ---
@@ -43,7 +43,7 @@ Many patients are told to "avoid spicy food, seafood, and eggs" — **most of th
 - Cirrhosis patients adjust protein intake per doctor's advice
 
 **③ Be careful with supplements and "liver-protecting drugs"**
-- **Sketchy traditional herbs and supplements are the number one source of drug-induced liver injury**
+- **Herbs and supplements of unknown origin are one of the main causes of drug-induced liver injury**
 - He Shou Wu, Tu San Qi, Lei Gong Teng all have documented liver toxicity reports
 - **"Liver-protecting pills" can't replace standard antiviral therapy**
 
@@ -103,7 +103,7 @@ Vaccines chronic HBV patients should complete:
 - **Flu vaccine** — yearly
 - **Pneumococcal vaccine** — especially for cirrhosis
 - **COVID vaccine** — per local recommendations
-- **HPV vaccine** — for eligible women
+- **HPV vaccine** — for people of eligible age, both sexes
 - **Shingles vaccine** — over 50
 - **No HDV vaccine** — but the HBV vaccine indirectly prevents HDV
 
@@ -119,7 +119,7 @@ Vaccines chronic HBV patients should complete:
 **Watch out for:**
 - **Acetaminophen** (Tylenol, Panadol) — safe at normal doses, but don't exceed 2 g/day; stricter for cirrhosis
 - **NSAIDs** (ibuprofen, etc.) — caution in cirrhosis, can cause kidney injury
-- **Antibiotics** — macrolides, antifungals can be hepatotoxic
+- **TB drugs, antifungals and some antibiotics** — can be hepatotoxic
 - **Statins** (cholesterol-lowering) — **generally safe**, check liver function regularly
 - **Traditional Chinese medicine** — **the highest-risk category**, use with caution
 
@@ -149,7 +149,7 @@ Chronic HBV patients commonly have several comorbidities:
 
 **④ Hypertension**
 - Most standard blood pressure drugs are safe
-- Avoid meds that worsen liver injury
+- Tell your doctor about your liver disease before changing drugs
 
 **⑤ Co-infection with HCV / HDV / HIV**
 - Needs specialist assessment, treatment regimens are completely different
@@ -213,4 +213,4 @@ A stable support system can change patient outcomes.
 
 > 📍 **Part IV roadmap: 2026 clinical decision map** (see the top diagram in the README)
 >
-> Next part → [Part V New Research · The new drug revolution](./21-联合疗法.md)
+> Next part → [Part V New Research · The new drug revolution](./21-combination.md)

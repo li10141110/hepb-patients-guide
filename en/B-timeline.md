@@ -9,12 +9,12 @@
 - **1963** — Baruch Blumberg discovers the "Australia antigen"
 - **1965** — Its link to hepatitis is confirmed
 - **1967** — The nature of HBsAg is established
-- **1970** — Dane sees the complete virus under an electron microscope
-- **1976** — Blumberg wins the Nobel Prize
 
 ## 1970s · Dawn of the Vaccine
 
+- **1970** — Dane sees the complete virus under an electron microscope
 - **1971** — First attempts at a serum-derived vaccine
+- **1976** — Blumberg wins the Nobel Prize
 - **1979** — Full sequencing of the HBV genome
 
 ## 1980s · Vaccine Era
@@ -46,7 +46,8 @@
 - **2015** — CRISPR first used to cleave cccDNA (preclinical)
 - **2016** — **TAF (Vemlidy)** approved
 - **2017** — Heplisav-B (CpG-adjuvanted vaccine) approved in the US
-- **2018** — First siRNAs (ARO-HBV/JNJ-3989) enter clinical trials
+- **Mid-2010s** — First-generation siRNA (ARC-520) enters clinical trials, later stopped
+- **2018** — Newer siRNAs (ARO-HBV/JNJ-3989) enter clinical trials
 
 ## 2020-2025 · Eve of the New Drug Revolution
 
@@ -54,19 +55,35 @@
 - **2020** — Bepirovirsen (ASO) Phase II data shows deep HBsAg decline
 - **2020** — WHO 2030 elimination plan mid-term evaluation begins
 - **2021** — AlphaFold accelerates protein structure prediction
-- **2022** — Bersacapavir (Capsid) Phase III terminated — a CAM lesson
+- **2022** — Bersacapavir (Capsid) stopped after Phase IIb — a CAM lesson
 - **2022** — VTP-300 + PD-1 shows HBsAg seroconversion signals
 - **2023** — VIR-2218 + VIR-3434 Phase II
-- **2024** — WHO 2030 mid-term report: new infections on track, deaths not on track
+- **2024** — New WHO hepatitis B guideline lowers the treatment threshold
+- **2024** — Xalnesiran + Peg-IFN Phase II published in NEJM: 23% HBsAg loss off treatment
 - **2025** — Hopkins study: HBsAg source shifts from cccDNA to integrated DNA
-- **2026** — **Bepirovirsen Phase III readout: about 20% functional cure rate** (GSK)
+- **2025.05** — New EASL guideline
+- **2025.10** — Pegbing approved in China for sustained HBsAg clearance
+- **2025.11** — New AASLD/IDSA guideline
 
-## 2027-2035 · The Cure Era
+## 2026 · A Turning Point
 
-- **2027-2028** — Bepirovirsen expected approval
-- **2028-2030** — siRNA + immune combination regimens expected to be approved
-- **2030+** — Therapeutic vaccine combination regimens approved
-- **2030+** — CRISPR early Phase I/II
+- **2026.01** — Libevitug (Huahui Health) gets conditional approval from China's NMPA (hepatitis D)
+- **2026** — New APASL guideline: treat if DNA is detectable and ALT ≥ 40
+- **2026.04** — WHO Global Hepatitis Report 2026: 240 million infected, 1.1 million deaths a year
+- **2026.05** — **Bepirovirsen Phase III published in NEJM: 19% functional cure** ([NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131))
+- **2026.05.22** — Bulevirtide gets accelerated approval from the US FDA (hepatitis D)
+- **2026.08.24** — **Bepirovirsen approved in Japan, a world first**
+- **2026.10.20** — Bepirovirsen approved in the US (Hibsago)
+- **2026.11** — PBGENE-HBV reports a fall in cccDNA in human liver for the first time (2 biopsies)
+- **2026.11** — BRII-179 + Elebsiran + Peg-IFN Phase II: 17.3% HBsAg loss 24 weeks after stopping, vs 6.1% in controls
+- **2026.11.26** — **Bepirovirsen approved in China**
+
+## 2027-2035 · The Cure Era (all of this is speculation)
+
+- **2027** — PBGENE-HBV plans to enter Phase II; ALG-000184 Phase II expected to read out
+- **2027-2028** — Phase III results for Chinese drugs such as AHB-137 and HRS-5635
+- **2030±** — First siRNA combination may be approved
+- **2030+** — Therapeutic vaccine combinations
 - **2032+** — Individualized combination regimens become widespread
 - **2035+** — Functional cure rate breaks 50%
 
@@ -82,12 +99,12 @@
 ## Some Key "Dead-Fire" Lessons
 
 **Bersacapavir (Janssen)**
-- Phase III terminated in 2022
+- Stopped in 2022 after Phase IIb
 - Lesson: CAM alone is not enough for a cure
 
 **GS-4774 (Gilead therapeutic vaccine)**
 - Phase II terminated
-- Lesson: A protein vaccine alone is not potent enough
+- Lesson: A therapeutic vaccine alone is not potent enough
 
 **Inarigivir (RIG-I agonist)**
 - Terminated due to serious adverse events
@@ -105,8 +122,8 @@
 - **Fabien Zoulim** — Pioneer of cure research
 - **Man-Fung Yuen** — Leader of Asian clinical trials
 - **Peter Revill** — Global cure strategy
-- **Peter Y. Chen** — Taiwan vaccine research
-- **Yan Huamiao** — NTCP receptor discovery (National Institute of Biological Sciences, Beijing)
+- **Chen Ding-Shinn, Chang Mei-Hwei** — Hepatitis B control and vaccine-based cancer prevention in Taiwan
+- **Li Wenhui, Yan Huan** — NTCP receptor discovery (National Institute of Biological Sciences, Beijing, 2012)
 
 ---
 

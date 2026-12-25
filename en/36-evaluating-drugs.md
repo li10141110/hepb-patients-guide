@@ -142,7 +142,7 @@ Suppose a company announces:
 - Phase: **preclinical** (mice)
 - Sample: How many mice? How many weeks?
 - Endpoint: DNA suppression (**old drugs already do this in humans**)
-- Long-term: mice don't have a chronic infection model
+- Long-term: ordinary mice can't be infected with HBV; experiments use specially engineered mice, which are very different from people
 - Timing: "expected next year" = empty talk
 - Side effects: mouse data doesn't extrapolate
 
@@ -152,18 +152,20 @@ Suppose a company announces:
 
 ## A positive example
 
-Suppose NEJM publishes:
+A real result published in NEJM in 2026 ([NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131)):
 
-> "Bepirovirsen 300 mg weekly, 24 weeks, in 500 chronic hepatitis B patients stable on nucleoside therapy, primary endpoint (sustained HBsAg negative 24 weeks off-therapy) reached 20% vs 1% control."
+> Bepirovirsen 300 mg weekly for 24 weeks, in two trials with more than 1,800 chronic hepatitis B patients stable on nucleoside therapy. The primary endpoint (HBsAg negative + DNA undetectable 24 weeks after stopping all drugs) was reached by **19%**, versus **0%** on placebo.
 
 **5-minute evaluation:**
 
-- Phase: **Phase III**
-- Sample: 500 (enough)
+- Phase: **Phase III, and two replicate trials**
+- Sample: 1220 vs 614 (enough)
 - Endpoint: **off-therapy durability** (strong)
-- Effect: **20% vs 1%, a 20-fold difference**
+- Effect: **19% vs 0%**
 - Journal: NEJM (top-tier)
-- Long-term: 24 weeks (medium, longer would be nice)
+- Long-term: 91% still cured 48 weeks after stopping (conference data; longer would be nice)
+- Side effects: **boxed warning** (hepatitis flares, low platelets), needs close monitoring; take points off here
+- Population: only HBsAg ≤ 3000 and no cirrhosis
 
 **Conclusion: heavyweight evidence, worth reading deeply, tracking, and discussing with your doctor.**
 
@@ -182,7 +184,7 @@ After a drug reaches Phase III, it still has to go through:
 7. **Real-world data accumulation**
 
 **New data can appear at each step. You should:**
-- Remember key drug names (like Bepirovirsen, VIR-2218, etc. — see Ch 34 watchlist)
+- Remember key drug names (like Bepirovirsen, AHB-137, etc. — see the [Ch 34](./34-patient-actions.md) watch list)
 - Search for the latest papers every six months
 - Watch for disclosures at company investor days
 

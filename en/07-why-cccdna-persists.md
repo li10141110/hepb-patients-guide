@@ -42,7 +42,7 @@ Even if you clear some, as long as:
 
 **The pool gets refilled.**
 
-That's why "partial clearance" is meaningless — **as long as one cccDNA molecule is alive, the whole pool can rebuild in a few months**.
+That's why "partial clearance" doesn't get you there — **as long as some remains and replication isn't held down, the pool can fill up again**.
 
 ---
 
@@ -60,7 +60,9 @@ Nucleoside analogs (ETV/TDF/TAF) act on **reverse transcription** — they stop 
 
 **In theory**, if replenishment is fully cut and hepatocytes turn over naturally, cccDNA should slowly get depleted.
 
-**In reality** — the math says even with perfect viral suppression, cccDNA half-life is estimated at **over 10 years**. Meaning you'd have to take drugs for decades to potentially "drain" it.
+**In reality** — it falls slowly, and ever more slowly. The [2023 review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10058911/) puts the half-life at about 14 weeks in the first year of treatment and about 36–112 weeks in years 2–10. At that pace, draining the whole liver would still take **decades**.
+
+> 📅 The old version said "half-life over 10 years." No source supports that, so it has been corrected.
 
 And this model assumes:
 - Drugs are 100% effective — unrealistic
@@ -100,9 +102,9 @@ Look at the candidate approaches:
 
 **D. Therapeutic vaccine / immunotherapy** — sends T cells to clear cells carrying cccDNA. **This is the indirect clearance approach**.
 
-**E. CRISPR / base editing** — directly cut or rewrite cccDNA. **This is the only "direct removal" approach**, but still very early stage.
+**E. Gene editing / epigenetic silencing** — cut, rewrite or lock cccDNA. **These are the only approaches that act directly on cccDNA**, but they are still very early.
 
-**All currently approved and Phase III drugs are neither D nor E.** They all "hit the surroundings" — lower HBsAg, cut replenishment, lock transcription — **hoping the immune system will clear cccDNA on its own after pressure eases**.
+**None of the approved direct antivirals, nor the ASO, is D or E.** (Interferon does a bit of D; PBGENE-HBV, in class E, is still in Phase I.) They all "hit the surroundings" — lower HBsAg, cut replenishment, lock transcription — **hoping the immune system will clear cccDNA on its own after pressure eases**.
 
 That's why "functional cure" is the realistic goal right now, and "total cccDNA clearance" is the long-term vision.
 
@@ -128,10 +130,10 @@ That's why Chapter 21 focuses on **combination therapy**.
 
 - cccDNA's triple defense: **hidden in the nucleus, host chromatin disguise, backup pool**
 - Nucleoside drugs can only lock "replenishment," not directly clear
-- In theory, long-term nucleoside use could drain cccDNA, but half-life is >10 years
+- In theory, long-term nucleoside use could drain cccDNA, but it slows down as it goes; the estimate is decades
 - In reality, HBsAg seroconversion is only 0.3-1% per year
 - All current drugs "hit the surroundings," relying on immunity to finish
-- Only **CRISPR is the sole "direct removal" path**, still very early
+- Only **the gene-editing class** acts directly on cccDNA, still very early
 
 ---
 

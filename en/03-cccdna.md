@@ -33,7 +33,7 @@ Break the name apart:
 - **Double-stranded** — standard double helix
 - **Supercoiled** — twisted even tighter
 
-An infected cell usually has **1 to 50** cccDNAs. Don't let the number fool you — **just one is enough to keep making virus**.
+There isn't much of it. Early experiments spoke of 1 to 50 copies per infected cell, but estimates from human liver average only **about 0.1 copy per hepatocyte** ([2023 review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10058911/)), because not every cell is infected. Don't let the number fool you — **it is the template for all new virus**.
 
 It **doesn't integrate into the human genome**. It sits in the nucleus like a tiny independent chromosome. Host histones wrap around it and add epigenetic modifications. So some people describe it like this:
 
@@ -46,7 +46,7 @@ It **doesn't integrate into the human genome**. It sits in the nucleus like a ti
 Quick refresher: what HBV delivers into the nucleus is the incomplete **rcDNA**.
 
 - Positive strand is incomplete
-- Negative strand has an RNA primer and the viral polymerase hanging off the end
+- The negative strand has the viral polymerase attached to one end, and the positive strand still carries an RNA primer
 - The ends aren't connected
 
 Turning rcDNA into cccDNA takes 5 repair steps inside the nucleus:
@@ -78,11 +78,16 @@ Unlike HIV, which has to integrate, or RNA viruses that have to replicate franti
 
 Some of the new capsids **recycle back into the nucleus** and turn back into cccDNA. **That's the "refill mechanism" for the cccDNA pool.** Even if you knock some out, as long as replication hasn't fully stopped, the pool gets topped back up.
 
-**③ Hepatocytes live a long time**
+**③ Hepatocytes turn over slowly**
 
-Hepatocyte turnover is roughly 200 days to a few years. And even when a cell divides, cccDNA can get split between the daughter cells.
+In adults, hepatocytes rarely divide. Division does lose some cccDNA, but in a quiet liver that process is slow.
 
-**Result: cccDNA's half-life is measured in years.**
+**So how long does it last?** 📅 The old version said "the half-life is measured in years." That was too absolute. For people on long-term nucleoside drugs, a [2023 review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10058911/) gives these estimates:
+
+- First year: about 14 weeks
+- Years 2–10 on treatment: about 36–112 weeks
+
+In other words, **the longer it goes, the slower it falls**. Single cccDNA molecules aren't immortal, but a small remainder plus refilling is enough to keep the pool going for decades.
 
 ---
 
@@ -100,7 +105,7 @@ cccDNA ──transcribe──> pgRNA ──reverse transcribe──> new DNA ─
 
 Nucleoside drugs work at the **reverse transcription** step. They stop pgRNA from turning back into DNA, so new virions can't be built.
 
-**But — cccDNA is already in the nucleus and doesn't need reverse transcription to exist.**
+**But — cccDNA that is already in the nucleus doesn't need reverse transcription to keep existing.**
 **And — cccDNA is still cranking out mRNA and HBsAg.**
 
 So on nucleoside drugs you see:
@@ -110,7 +115,7 @@ So on nucleoside drugs you see:
 - ❌ HBsAg: **barely dropping**
 - ❌ cccDNA: **still there**
 
-**Stop the drug and cccDNA immediately restarts, the virus comes roaring back.**
+**Stop the drug and cccDNA usually starts up again. In most people the virus rebounds.**
 
 That's the molecular answer to "why can't I stop the drug."
 
@@ -133,7 +138,7 @@ Even if you completely silence cccDNA, the integrated portion keeps making HBsAg
 
 **A. Silence it** — don't destroy it, just stop it from being transcribed. Epigenetic modifications, blocking transcription factors. Safe, but the moment the silencing lifts, the virus comes back.
 
-**B. Cut it directly (CRISPR/Cas9)** — use gene editing to slice cccDNA. In theory, one-and-done, but delivery is hard and there's a risk of off-target damage to the host genome. Currently preclinical, a few phase I.
+**B. Cut it directly (gene editing)** — use gene editing to slice cccDNA. In theory, one-and-done, but delivery is hard and there's a risk of off-target damage to the host genome. In November 2026, the ARCUS gene-editing drug PBGENE-HBV reported its first human liver biopsy data: cccDNA fell about 10-fold and 35-fold in two patients. This is a tiny sample released by the company and doesn't show a cure ([Precision press release, 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data); details in [Ch 28](./28-crispr.md)).
 
 **C. Base editing** — no cutting, just precisely rewrite key bases to knock the viral genes out. Finer-grained, but further from the clinic.
 
@@ -167,7 +172,7 @@ In new drug trials, HBV RNA and HBcrAg are already used as surrogates for cccDNA
 
 - cccDNA is the **covalently closed circular DNA** in the hepatocyte nucleus
 - It's the transcription template for all HBV mRNAs, and the root of chronic infection
-- Stable, self-replenishing, half-life in years
+- Self-replenishing; on long-term treatment the estimated half-life runs from months to about two years, and keeps getting slower
 - Existing nucleoside drugs **cannot clear it**
 - Five future paths to a cure: silence, cut, edit, block formation, immune clearance
 - Currently, **HBV RNA / HBcrAg** are used as indirect readouts

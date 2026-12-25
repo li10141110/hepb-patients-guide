@@ -2,10 +2,19 @@
 
 > From virus to cure — one patient's exploration and roadmap.
 
-**Version**: V3.1 · Full draft complete
+**Version**: V3.4 · Medical content updated December 2026
 **Author**: Jason Lee, PhD
 **English Version** (this folder) · [中文版](../README.md)
 **Free to read forever** — no fees, no ads, no paywall
+
+---
+
+## 📅 December 2026 Update: Read This First
+
+- **The first new-mechanism drug aimed at functional cure is approved**: Bepirovirsen, in Japan, the US and China during 2026 → [Ch 23](./23-aso.md)
+- **Nearly every major guideline is new, and the treatment threshold is lower**: people once told they "don't need treatment" should be reassessed → [Ch 14](./14-guidelines.md)
+- **New global data**: 240 million infected, 1.1 million deaths a year, only 4.3% on treatment → [Ch 5](./05-epidemiology.md)
+- What changed, what it's based on and what's still uncertain → **[Update notes](./00-update-2026-12.md)**
 
 ---
 
@@ -43,6 +52,7 @@ Four sections:
 ### Front Matter
 - [Preface · Why I Wrote This Book](./00-preface.md)
 - [How to Read This Book](./00-how-to-read.md)
+- [📅 December 2026 Update Notes](./00-update-2026-12.md)
 
 ### Part 1 · What · Understanding HBV
 - [Ch 1 It Started with a Drop of Blood](./01-drop-of-blood.md)
@@ -62,7 +72,7 @@ Four sections:
 - [Ch 11 Viral Load and HBsAg Quantification](./11-viral-load.md)
 - [Ch 12 Fibrosis Staging](./12-fibrosis.md)
 - [Ch 13 Imaging](./13-imaging.md)
-- [Ch 14 Who Needs Treatment · Three Guidelines Compared](./14-guidelines.md)
+- [Ch 14 Who Needs Treatment · The Major Guidelines Compared](./14-guidelines.md)
 
 ### Part 4 · How · Today's Treatment
 - [Ch 15 Nucleos(t)ide Analogs](./15-nucs.md)
@@ -74,6 +84,7 @@ Four sections:
 
 ### Part 5 · New Research · The Drug Revolution
 - [Ch 21 Why the Future Is Combination Therapy](./21-combination.md)
+- [Ch 21.5 Drug Map · Every New HBV Drug in One Picture](./21.5-drug-map.md)
 - [Ch 22 siRNA](./22-sirna.md)
 - [Ch 23 ASO and Bepirovirsen](./23-aso.md)
 - [Ch 24 Capsid Assembly Modulator](./24-capsid.md)
@@ -111,6 +122,8 @@ Four sections:
 
 | Version | Date | Changes |
 |---------|------|---------|
+| V3.4 | 2026-12-25 | **Chapter-by-chapter review + full English edition**: all 39 chapters and appendices checked and corrected; Ch 21.5 and Ch 24-34 added in English, plus English figures. |
+| V3.3 | 2026-12-24 | Medical content update (Chinese edition): Bepirovirsen approvals, new guidelines, WHO 2026 data, pipeline check. |
 | V3.1 | 2026-07-05 | Full draft (39 chapters + appendices A-F). Data to be re-verified against WHO 2025 report and Polaris. |
 | V3.0 | 2026-07 | Structural refactor: 7 parts, 39 chapters |
 | V2.0 | — | 8-part structure |
@@ -120,7 +133,8 @@ Four sections:
 
 ## What's Not Done Yet (PRs welcome)
 
-- [ ] Data verification: latest WHO report and Polaris Observatory
+- [x] Core global and China data checked (WHO 2026, 2020 national survey)
+- [ ] Country-by-country and North American data (Polaris Observatory)
 - [ ] Chapter-end "key papers" lists
 - [ ] More visual diagrams
 - [ ] Annual updates on new drug data

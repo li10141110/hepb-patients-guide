@@ -26,7 +26,7 @@ This chapter is about spotting them and protecting yourself.
 
 - Features: no public formula, no clinical trial, only "legend"
 - Common trick: cheap at first, then prices climb
-- **Truth: any real drug goes through clinical trials, publishes papers, and registers trademarks**
+- **Truth: any real drug goes through clinical trials, publishes papers, and gets approved by a drug regulator**
 
 **② "Latest foreign technology"**
 
@@ -37,24 +37,29 @@ This chapter is about spotting them and protecting yourself.
 **③ "Stem cell therapy"**
 
 - Features: uses stem cells to treat hepatitis B
-- **Truth: currently **no stem cell therapy is approved for hepatitis B** — all legitimate clinical trials are very early stage. Any "stem cell cure" charging 100,000+ is a scam**
+- **Truth: currently no stem cell therapy is approved for hepatitis B — all legitimate clinical trials are very early stage. Any "stem cell cure" charging 100,000+ is a scam**
 
 **④ "Immune modulation" packaging**
 
 - Features: uses "immune modulation" or "boost immunity" as the selling point
 - Common trick: some "extract", some "factor"
-- **Truth: real immunotherapy is **PD-1 inhibitors, TLR agonists, and other drugs with clinical data** — not supplements**
+- **Truth: real immunotherapy means PD-1 inhibitors, TLR agonists, and other drugs with clinical data — not supplements**
 
 **⑤ Traditional Chinese medicine "clears the virus"**
 
 - Features: claims to clear HBsAg
-- **Truth: a few Chinese medicines may have mild adjunct anti-inflammatory effects, but **no Chinese medicine can clear HBsAg** — modern nucleoside drugs can't do it in 20 years**
+- **Truth: a few Chinese medicines may have mild adjunct anti-inflammatory effects, but no Chinese medicine can clear HBsAg — modern nucleoside drugs can't do it in 20 years**
 
 **⑥ "Clinical trial" scams**
 
 - Features: asks you to pay to join a "clinical trial"
 - Common trick: bed fees, drug fees, import tariffs
-- **Truth: legitimate clinical trials **don't charge patients** — usually they provide free drugs and tests, and sometimes even a stipend**
+- **Truth: legitimate clinical trials don't charge patients — usually they provide free drugs and tests, and sometimes even a stipend**
+
+**📅 New in 2026: fake "Bepirovirsen / Hibsago / 贺舒可"**
+
+- Features: claims to source it for you, to have it in stock, that you can have it "without an HBsAg test," or that it's "fine with cirrhosis"
+- **Truth: it can only be used under a doctor's monitoring. You need HBsAg quantitation, platelets, liver function and a cirrhosis assessment first, and repeated blood tests during treatment. Anyone who skips these and just gives you the injection is dangerous, whether the drug is real or fake**
 
 ---
 

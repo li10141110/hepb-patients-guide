@@ -47,7 +47,7 @@ We'll go through them one by one.
 
 - **Positive** = active viral replication, highly infectious
 - Negative = usually means the virus is suppressed (or has escaped by mutation)
-- HBeAg turning negative = a key milestone in chronic HBV, called **seroconversion**
+- HBeAg turning negative **and** Anti-HBe appearing = **seroconversion**, a key milestone in chronic HBV
 
 ### Anti-HBe (e antibody)
 
@@ -66,7 +66,7 @@ We'll go through them one by one.
 **Combo 1: big three positive (大三阳)**
 - HBsAg ✅ HBeAg ✅ Anti-HBc ✅
 - Meaning: chronic infection + active virus + high infectiousness
-- Usually needs treatment
+- Most need treatment. For people under 30 with persistently normal ALT and no fibrosis, guidelines disagree (see [Ch 14](./14-guidelines.md))
 
 **Combo 2: small three positive (小三阳)**
 - HBsAg ✅ Anti-HBe ✅ Anti-HBc ✅
@@ -138,14 +138,17 @@ We'll go through them one by one.
 ### ALT (alanine aminotransferase)
 
 - **Most sensitive marker of liver damage**
-- Normal reference: men ≤ 40 U/L, women ≤ 35 U/L (newer guidelines are stricter: men ≤ 30, women ≤ 19)
+- There is no single worldwide "upper limit of normal"; check which one a guideline uses:
+  - [EASL 2025 summary, in Chinese](https://pmc.ncbi.nlm.nih.gov/articles/PMC12861808/) and [APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/): about **40 U/L** (both sexes)
+  - [AASLD/IDSA 2025](https://journals.lww.com/hep/fulltext/2026/04000/aasld_isda_practice_guideline_on_treatment_of.24.aspx): **35 for men, 25 for women**
+  - The stricter **30 for men, 19 for women** is also often quoted; [China 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/) says it still needs confirming in Chinese patients
 - High ALT = liver cells are being destroyed
 - In chronic HBV, rising ALT often means the immune clearance phase
 
 ### AST (aspartate aminotransferase)
 
 - Similar to ALT, but less specific (also in muscle and heart)
-- **AST/ALT > 1** suggests possible fibrosis
+- In chronic HBV, **AST/ALT > 1** is a warning sign of significant fibrosis or cirrhosis
 - Heavy drinkers often have AST > ALT
 
 ### Albumin & total bilirubin & prothrombin time (PT)
@@ -181,7 +184,7 @@ We'll go through them one by one.
 
 ## A sample lab report
 
-![Lab report annotated](../assets/labreport-zh.svg)
+![Lab report annotated](../assets/labreport-en.svg)
 
 Text version:
 
@@ -209,7 +212,9 @@ How to read it?
 
 **Likely interpretation: a patient on long-term nucleoside therapy. The virus is under control, but HBsAg is mostly coming from integrated DNA, which is hard to bring down.**
 
-Bottom line: **keep taking the meds, keep monitoring, wait for new drugs**.
+Bottom line: **keep taking the meds and keep monitoring**.
+
+**Since 2026 there is one more question to ask the doctor.** This patient has HBsAg 1650 (≤ 3000) and suppressed DNA. Without cirrhosis, that falls inside the approved population for Bepirovirsen. But in the Phase III trials, the functional cure rate in the HBsAg 1000–3000 group was only **5–10%** ([NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131)), well below the 19% average. See [Ch 23](./23-aso.md).
 
 ---
 
@@ -238,7 +243,7 @@ Bottom line: **keep taking the meds, keep monitoring, wait for new drugs**.
 ---
 
 **Further Reading**
-- AASLD 2018/2023 Guidance (lab interpretation)
+- [AASLD/IDSA 2025](https://journals.lww.com/hep/fulltext/2026/04000/aasld_isda_practice_guideline_on_treatment_of.24.aspx), [EASL 2025](https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext), [APASL 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13423731/)
 - China 2022 Chronic Hepatitis B Guidelines
 
 > Next chapter → [Ch 11 · What HBV DNA and HBsAg Quantitation Mean](./11-viral-load.md)

@@ -31,7 +31,7 @@ The answer is in the biological differences between the three viruses.
 
 Before 2013, HCV was hard to treat too. Interferon + ribavirin had a 40-50% success rate and huge side effects.
 
-In 2014, **Sofosbuvir** got approved. Then **Ledipasvir, Velpatasvir** and a wave of other DAA drugs followed.
+At the end of 2013, **Sofosbuvir** was approved in the US. Then **Ledipasvir, Velpatasvir** and a wave of other DAA drugs followed.
 
 Within three years, HCV treatment was completely rewritten:
 
@@ -75,7 +75,7 @@ The difference is:
 
 ## Why the vaccine situation is so different
 
-- **HBV** has an effective vaccine (recombinant HBsAg) — approved 1986, 90%+ effective
+- **HBV** has an effective vaccine (HBsAg) — first launched in 1981, recombinant since 1986, 90%+ effective
 - **HCV** has no vaccine — despite 30 years of trying
 - **HIV** has no vaccine — 40 years of trying
 
@@ -141,11 +141,15 @@ Interestingly, if you look at the **theoretical difficulty** of curing:
 
 **HCV (easy) < HIV < HBV (hard)**
 
-But look at **actual mortality**:
+But look at the **actual number of deaths** (2024):
 
-**HCV mortality > HIV (on treatment) < HBV**
+- **HBV** about 1.1 million
+- **HIV** about 630,000
+- **HCV** about 240,000
 
-Because even though HCV is easy to treat, many patients don't know they're infected until cirrhosis or liver cancer sets in. HIV, thanks to early screening + ART, actually has lower mortality.
+(Hepatitis figures: [WHO news release, 2026-04-28](https://www.who.int/news/item/28-04-2026-efforts-to-eliminate-hepatitis-delivers-gains-but-more-action-needed-to-meet-2030-targets). HIV figure: UNAIDS.)
+
+HCV can be cured, yet 240,000 people a year still die of it, because many don't know they're infected until cirrhosis or liver cancer sets in. HIV can't be cured, but early screening + ART has cut deaths sharply. **HBV has a vaccine and has drugs, and it still kills the most people, because only 4.3% of those infected are on treatment.**
 
 **This reminds us — cure drugs are only half of it. Screening and access are the other half.**
 
@@ -171,4 +175,4 @@ Because even though HCV is easy to treat, many patients don't know they're infec
 >
 > Immune tolerance → cccDNA → Integrated DNA → Liver cancer risk
 >
-> Next part → [Part III Diagnosis](./10-化验单.md)
+> Next part → [Part III Diagnosis](./10-lab-report.md)

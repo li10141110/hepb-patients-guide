@@ -8,7 +8,7 @@
 
 **What (Part 1) — What is hepatitis B?**
 
-A DNA virus compressed by evolution to the extreme (3.2 kb, 7 proteins), which uses cccDNA to build a "viral hard drive" and integrated DNA to run an "HBsAg factory", letting it tug-of-war with humans for 60 years. 250 million carriers worldwide.
+A DNA virus compressed by evolution to the extreme (3.2 kb, 7 proteins), which uses cccDNA to build a "viral hard drive" and integrated DNA to run an "HBsAg factory", letting it tug-of-war with humans for 60 years. 240 million carriers worldwide.
 
 **Why (Part 2) — Why is it so hard to treat?**
 
@@ -20,15 +20,15 @@ Look at three sets of indicators: the "two-and-a-half pairs", viral quantificati
 
 **How (Part 4) — How is it treated today?**
 
-Nucleoside drugs (ETV/TDF/TAF) + interferon (Peg-IFN) = the current main force. Suppressing the virus works. Clearing it basically doesn't. Functional cure rate is 0.3-10%, and most patients need long-term meds.
+Nucleoside drugs (ETV/TDF/TAF) + interferon (Peg-IFN) = the current main force. Suppressing the virus works. Clearing it basically doesn't. Functional cure rate is 0.3-10%, and most patients need long-term meds. Since 2026, people without cirrhosis and with HBsAg ≤ 3000 can add 24 weeks of Bepirovirsen to their nucleoside; about 1 in 5 reaches functional cure.
 
 **New Research (Part 5) — What are the new drugs doing?**
 
-siRNA + ASO + Capsid + Entry + therapeutic vaccine + immunotherapy + CRISPR. Combination therapy is the consensus. GSK's Bepirovirsen has hit a 20% functional cure rate and may be approved in 2027-2028.
+siRNA + ASO + Capsid + Entry + therapeutic vaccine + immunotherapy + CRISPR. Combination therapy is the consensus. GSK's Bepirovirsen has a 19% functional cure rate and **was approved in Japan, the US and China in 2026**.
 
 **Future (Part 6) — What about the next 10 years?**
 
-Functional cure rate goes from 20% to 50%. Combination regimens become mainstream. AI accelerates R&D. Personalized treatment becomes common. Sterilizing cure (CRISPR) is a 15-20 year long-term goal. WHO's 2030 elimination target is partially achievable.
+Functional cure rate goes from 19% toward 50% (a hope, not a promise). Combination regimens become mainstream. AI accelerates R&D. Personalized treatment becomes common. Sterilizing cure (CRISPR) is a 15-20 year long-term goal. WHO's 2030 elimination target is partially achievable.
 
 **Summary (Part 7) — The patient's methodology?**
 
@@ -54,15 +54,18 @@ Past 60 years (1963-2023)
 
 Now (2024-2026)
 ──────────────────────────────────────
-2024  WHO 2030 mid-term assessment
-2025  cccDNA → integrated DNA transition research
-2026  Bepirovirsen Phase III readout (20% functional cure)
+2024  New WHO hepatitis B guideline, lower treatment threshold
+2025  Study: HBsAg source shifts from cccDNA to integrated DNA
+2025  New EASL and AASLD guidelines; Pegbing approved in China for HBsAg clearance
+2026  New APASL guideline ("treat-all" where resources allow)
+2026  Bepirovirsen Phase III published (19% functional cure); approved in Japan, US, China
+2026  Bulevirtide approved in the US (hepatitis D)
 
 
 Next 10 years (2027-2035)
 ──────────────────────────────────────
-2027-28  Bepirovirsen approved (first with functional cure as endpoint)
-2028-30  siRNA + immune combination regimens approved
+2027-28  Phase III results for AHB-137, HRS-5635 and others (speculation)
+2030±    First siRNA combination approved (speculation)
 2030+    Therapeutic vaccine combinations approved
 2032+    Functional cure rate 30-40%
 2035+    CRISPR early approval (special indications)
@@ -77,23 +80,24 @@ Long-term vision (2035-2050+)
 
 ---
 
-## Comparison of the five cure paths
+## Comparison of the cure paths
 
 | Path | Goal | Status | Timeline |
 |------|------|--------|----------|
 | Long-term nucleoside meds | Suppression + a few seroconversions | First-line mainstay | Now |
 | Peg-IFN finite course | 3-10% seroconversion | Second-line option | Now |
-| siRNA / ASO | Deep HBsAg reduction | Phase II/III | 2027+ |
-| Immunotherapy (vaccine+PD-1) | Wake up T cells | Phase II/III | 2029+ |
-| CRISPR / gene editing | Fully clear cccDNA | Phase I | 2035+ |
+| ASO (Bepirovirsen) | Functional cure in a finite course | **Approved** (HBsAg ≤ 3000) | Now |
+| siRNA | Deep HBsAg reduction | Phase II/III | 2030± |
+| Immunotherapy (vaccine+PD-1) | Wake up T cells | Phase II | 2030+ |
+| Gene editing / epigenetic silencing | Clear or lock cccDNA | Phase I–IIa | 2035+ |
 
-**The historical trajectory of functional cure rates:**
+**The rough trajectory of functional cure rates** (after 2030 it's speculation; the populations differ, so read it loosely):
 
 ```
 1998   ~0.1% (Lamivudine)
 2010   ~0.3% (TDF)
 2020   3-10% (Peg-IFN high responders)
-2026   20%   (Bepirovirsen monotherapy)
+2026   19%   (Bepirovirsen + nucleoside, HBsAg ≤ 3000 only)
 2030   30-40% (expected from combinations)
 2035   50%+ (personalized combinations)
 2040+  possibly 70%+ (with CRISPR)
@@ -111,7 +115,7 @@ Long-term vision (2035-2050+)
 
 **Layer 2: Near-term opportunities**
 
-- Watch for approvals of Bepirovirsen and other new drugs
+- Get your HBsAg quantitation and ask your doctor whether Bepirovirsen (now approved) suits you
 - Keep HBsAg quant low, be ready to join combination trials
 - Consider a short interferon course (if you have high-responder features)
 
@@ -140,7 +144,7 @@ If you drew the past 60 years of hepatitis B research as one picture:
 
 ## The 10 most important sentences in the whole book
 
-If out of 400 pages you can only remember 10 sentences, these are the 10:
+If out of the whole book you can only remember 10 sentences, these are the 10:
 
 1. **HBV is one of the smallest animal DNA viruses, encoding 7 proteins in 3.2 kb.**
 
@@ -154,11 +158,11 @@ If out of 400 pages you can only remember 10 sentences, these are the 10:
 
 6. **siRNA / ASO is the first mechanism that can "hit both cccDNA and integrated DNA".**
 
-7. **No single drug can cure it. Combination therapy is the consensus.**
+7. **Hitting one step doesn't cure most people. Combination therapy is the direction.**
 
 8. **Immunotherapy (vaccine + PD-1) is the key bridge to cure.**
 
-9. **CRISPR is the only technology that can "fully root it out", but it's still far off.**
+9. **Gene editing and epigenetic silencing are the main hope for a "complete cure", but they're still early.**
 
 10. **You're living in the most hopeful era in the history of hepatitis B.**
 
@@ -191,8 +195,8 @@ The map is not the destination. Walking out is the destination.
 ---
 
 Jason Lee, PhD
-2026 · V3.1
+2026 · V3.4
 
 ---
 
-> Appendix → [A · Glossary](./A-术语词典.md)
+> Appendix → [A · Glossary](./A-glossary.md)

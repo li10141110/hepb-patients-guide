@@ -25,7 +25,7 @@ A: **Risky.** These tools may carry blood residue. **Do not share them.**
 A: **No.** Viruses in mosquito saliva are digested.
 
 **Q7. What about blood donation?**
-A: **HBsAg-positive people cannot donate blood.** People who have recovered (Anti-HBs positive, Anti-HBc negative) can in theory, but many blood banks still refuse them.
+A: **HBsAg-positive people cannot donate blood.** People with antibodies from vaccination (Anti-HBs positive, **Anti-HBc negative**) can. People who recovered from an infection (**Anti-HBc positive**) may still have traces of virus in their blood and generally shouldn't donate. Follow your local blood service's rules.
 
 **Q8. What about cosmetic surgery, tattoos, or ear piercings?**
 A: **Only go to reputable places with strict instrument sterilization.** You can also proactively inform staff about your HBV status so they can take precautions.
@@ -44,7 +44,7 @@ A: Have them get the HBV vaccine and check that Anti-HBs ≥ 10 mIU/mL, which co
 A: **Mother-to-child transmission is the main route, but it can be effectively blocked.** Vaccinate the newborn within 12 hours of birth + HBIG (hepatitis B immunoglobulin), and the blocking rate is > 95%.
 
 **Q12. What if the mother has a high viral load?**
-A: Start **TDF** in late pregnancy (weeks 24-28) to further reduce transmission risk, with a blocking rate > 99%.
+A: If HBV DNA > 200,000 IU/mL, start **TDF** at weeks 24-28 (Chinese guideline; international guidelines say week 28 or weeks 28-32) to lower the risk further. The new international guidelines also accept TAF.
 
 **Q13. Is breastfeeding safe?**
 A: **Safe, provided the newborn has been properly vaccinated and given HBIG.** Major global guidelines recommend breastfeeding.
@@ -59,7 +59,7 @@ A: **Yes.** Father-to-child transmission is not a major route. Just vaccinate th
 A: **HBV is not a genetic disease.** It is transmitted through blood/body fluids. Children are generally safe after vaccination.
 
 **Q17. I'm pregnant. Can I continue taking TAF?**
-A: TAF data are limited. It's recommended to **switch to TDF during pregnancy** (Pregnancy Category B, with extensive safety data).
+A: **Don't stop on your own. Contact your doctor first.** The 2025–2026 AASLD, EASL and APASL guidelines all accept TDF **or TAF** in pregnancy, and EASL says people already on TAF can continue ([EASL 2025 summary, in Chinese](https://pmc.ncbi.nlm.nih.gov/articles/PMC12861808/)). China 2022 still prefers TDF because it has the most data. **Entecavir and interferon do need to be changed. TMF lacks pregnancy data.**
 
 **Q18. Will IVF (in vitro fertilization) transmit it?**
 A: **Generally no.** A reputable reproductive medicine center will handle the viral aspects. Just inform your doctor of your status.
@@ -88,7 +88,7 @@ A: Severe liver disease (especially cholestasis) can cause itching. But mild itc
 ## Medication-Related
 
 **Q24. Is it serious if I miss a dose?**
-A: **One missed dose is not a big deal.** Take it as soon as you remember. Repeated missed doses are the real problem.
+A: **One missed dose is not a big deal.** If you remember within 12 hours, take it. After 12 hours, skip it and take the next one on time. **Never take a double dose.** Repeated missed doses are the real problem.
 
 **Q25. Will the medication cause hair loss?**
 A: **Nucleoside drugs generally do not.** Interferon can.
@@ -153,7 +153,7 @@ A: **Chronic hepatitis B patients on standard therapy have a life expectancy clo
 A: Untreated chronic hepatitis B progresses to cirrhosis in about 20-30% of patients within 20 years. **Standard treatment significantly lowers this.**
 
 **Q43. Will I get liver cancer?**
-A: The annual HCC incidence for chronic hepatitis B is about 0.5-1%, and 3-8% for cirrhosis. **Regular screening is key.**
+A: It depends on you. Without cirrhosis, about 0.04%–2.2% a year; with cirrhosis, about 0.4%–8.8% a year ([2021 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/34089852/)). The risk is higher if you are older, male, or have more active disease. **Proper treatment lowers the risk, and regular screening is key.**
 
 **Q44. If there's liver cancer in my family, am I at higher risk?**
 A: Yes. **A first-degree relative's history of liver cancer roughly doubles your HCC risk.** You need closer monitoring.
@@ -200,11 +200,11 @@ A: **Yes, tell your spouse, parents, and adult children.** Help them get vaccina
 A: Entirely up to you. **Hepatitis B is not a disease to feel ashamed of.**
 
 **Q56. Will I face discrimination when looking for a job?**
-A: **Chinese law explicitly prohibits employment discrimination based on hepatitis B** (the Employment Promotion Law). **Except for a very few professions (direct food contact, some military/police roles), physical exams cannot block hiring due to hepatitis B.**
+A: **Chinese law explicitly prohibits employment discrimination based on hepatitis B** (the Employment Promotion Law). Since 2010, school and job physicals **may not** require a hepatitis B test or ask whether you are a carrier ([report on the 2010 notice, in Chinese](https://www.rmzxw.com.cn/sqmy/jhms/2015/04/16/483891.shtml)). Only a very few special occupations approved at the national level are exempt. **Work with food and in restaurants is not restricted either**; the old version got this wrong. In other countries, local law applies.
 
 **Q57. What about insurance?**
-A: China: Health insurance may charge a premium or exclude coverage for hepatitis B. **Buying insurance before diagnosis is wise.**
-US and Canada: Follow local regulations; under the ACA, chronic conditions cannot be denied coverage.
+A: China: Health insurance may charge a premium or exclude hepatitis B. **Answer truthfully when you apply**; hiding it can lead to a refused claim.
+US: Plans bought under the ACA can't refuse you for a pre-existing condition. Canada: provincial public insurance covers basic care; private insurance such as life insurance has its own rules.
 
 ---
 
@@ -217,7 +217,9 @@ A: Most chronic infections in China occur during the **perinatal period or early
 A: **We strongly recommend family screening for the two-and-a-half panel.** Especially parents (a potential source of infection) and siblings.
 
 **Q60. My child has been vaccinated. Does he still need testing?**
-A: If newborn vaccination + mother-to-child blocking were done properly, generally no. **If you're worried, a single Anti-HBs test to confirm the presence of protective antibodies is enough.**
+A: **If the mother is HBsAg positive, yes, and it matters.** After the child has finished the vaccine series, test **both HBsAg and Anti-HBs**: HBsAg negative means the child wasn't infected; Anti-HBs ≥ 10 means the child is protected. [US CDC](https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/guidelines-for-post-vaccination-serologic-testing.html) advises testing at 9–12 months of age (or 1–2 months after the last dose if vaccination was delayed). In China it's usually done 1–2 months after the last dose. If antibodies are too low, the child can be given more doses.
+If only the father has hepatitis B and the mother doesn't, you can still test once after the routine doses; talk to your pediatrician.
+> 📅 The old version said "generally no." For children of mothers with hepatitis B, that was wrong.
 
 **Q61. I was vaccinated. Why did I still get infected?**
 A: Possible reasons: (1) already infected at the time of vaccination (vaccine ineffective); (2) failed to develop antibodies after vaccination; (3) antibodies faded and were followed by a high-risk exposure.
@@ -264,10 +266,10 @@ A: **Generally safe.** Endoscopy equipment is strictly sterilized.
 A: **Generally no.** Liver function is assessed before surgery; caution is needed for those with severe liver damage.
 
 **Q73. What about chemotherapy?**
-A: **HBV screening must be done before chemotherapy!** HBsAg-positive + chemo = major risk of viral reactivation, which can cause fulminant hepatitis. **Prophylactic antiviral therapy (TAF/TDF/ETV) is usually needed.**
+A: **HBV screening must be done before chemotherapy!** HBsAg-positive + chemo = major risk of viral reactivation, which can cause fulminant hepatitis. **Prophylactic antiviral therapy (TAF/TDF/ETV) is usually needed**, and continues for 6–12 months after chemotherapy ends ([China 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/)).
 
 **Q74. What about biologics like rituximab or TNF inhibitors?**
-A: Similar to chemotherapy — **antivirals must be used before, during, and after treatment.**
+A: Similar to chemotherapy, **you must be tested for hepatitis B before starting**. **Anti-B-cell drugs such as rituximab carry the highest risk**: the virus can reactivate even if HBsAg is already negative and only Anti-HBc is positive. The Chinese guideline says to continue antivirals for **at least 18 months** after this kind of treatment ends, then monitor for 12 more months ([China 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677433/)). For other biologics, your doctor will choose preventive antivirals or close monitoring according to the risk.
 
 ---
 
@@ -293,10 +295,10 @@ A: Superimposed hepatitis A on top of hepatitis B can cause severe disease. **Ge
 ## Future and New Drugs
 
 **Q80. Should I wait for new drugs or start treatment now?**
-A: **Not mutually exclusive — start treatment now, and keep an eye on new drugs.** Not taking medication while waiting for new drugs is the worst choice.
+A: **Not mutually exclusive — start treatment now, and keep an eye on new drugs.** Not taking medication while waiting for new drugs is the worst choice. Besides, Bepirovirsen requires that you have **already been on a nucleoside for 6 months with the virus suppressed**.
 
 **Q81. When will new drugs be available?**
-A: The first may be Bepirovirsen (2027-2028). Combination regimens will be approved over the next 5-10 years.
+A: **The first one is here.** Bepirovirsen was approved in Japan, the US and China in 2026. It's for adults with no cirrhosis, ≥ 6 months on a nucleoside, suppressed DNA and **HBsAg ≤ 3000**. About 1 in 5 reaches functional cure. I found no official price or insurance information for China at the time of writing. See [Ch 23](./23-aso.md).
 
 **Q82. Can I join a clinical trial?**
 A: Depends on the criteria. Check ClinicalTrials.gov, or ask your doctor.
@@ -305,10 +307,16 @@ A: Depends on the criteria. Check ClinicalTrials.gov, or ask your doctor.
 A: Yes — investigational drugs may have unknown side effects. **Read the informed consent form carefully.**
 
 **Q84. Do trials cost money?**
-A: Legitimate trials **do not charge fees.** Any that pay you are the exception.
+A: Legitimate trials **do not charge fees.** Some even pay you for your time and travel.
 
 **Q85. I can't stop my medication. Will new drugs let me stop?**
-A: **Possibly.** One goal of new drugs is "finite-duration therapy with durable off-treatment control."
+A: **Possibly, but not for most people.** In the Phase III trials of Bepirovirsen, 19% were still cured after stopping all drugs. After the 24 weeks of injections you take the nucleoside for at least 24 more weeks, and only then, if you meet the criteria, consider stopping.
+
+**Q85+. I have cirrhosis. Can I use Bepirovirsen?** 📅
+A: **No.** Cirrhosis of any degree (including compensated) is a contraindication ([FDA label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221276Orig1s000lbl.pdf)). Staying on your nucleoside and keeping up liver cancer screening is the best choice right now.
+
+**Q85++. A few years ago my doctor said I "didn't need treatment." Is that still true?** 📅
+A: **It's worth asking again.** The major guidelines all widened their criteria in 2024–2026. In China, being over 30 with detectable DNA already meets the recommendation. See [Ch 14](./14-guidelines.md).
 
 ---
 
@@ -330,7 +338,7 @@ A: **Once the relationship gets serious, tell them.** Hiding it is not a long-te
 A: Some people will accept it; some will not. That's not your fault — it's **a matter of compatibility in the relationship.**
 
 **Q91. I'm afraid to have children. What should I do?**
-A: **Mother-to-child blocking is very mature.** Modern medicine can keep your child nearly 100% healthy.
+A: **Mother-to-child blocking is very mature.** With proper prevention, the great majority of children are not infected.
 
 ---
 

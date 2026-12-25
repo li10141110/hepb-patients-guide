@@ -45,7 +45,9 @@ The Johns Hopkins team's 2025 study directly measured this phenomenon:
 
 In other words, **once cccDNA is suppressed, integrated DNA takes over HBsAg production.**
 
-**This is why nucleoside drugs never achieve HBsAg seroconversion — they never targeted integrated DNA.**
+**This is why nucleoside drugs rarely make HBsAg turn negative (under 1% a year) — they never targeted integrated DNA.**
+
+> How strong is the evidence? The study ([J Clin Invest 2025;135(6):e184243](https://www.jci.org/articles/view/184243)) analyzed liver biopsies from 10 men with both HIV and HBV, 3,436 hepatocytes in all. The sample is small, but the method is very direct.
 
 ---
 
@@ -180,6 +182,6 @@ One-line summary:
 
 **Further Reading**
 - Wooddell CI. et al. *HBsAg from integrated DNA sustains circulation after nucleic acid therapy*. Sci Transl Med. 2017
-- Johns Hopkins. *Transcription of HBsAg shifts from cccDNA to integrated HBV DNA during treatment*. 2025
+- Taddese M. et al. *Transcription of hepatitis B surface antigen shifts from cccDNA to integrated HBV DNA during treatment*. [J Clin Invest 2025;135(6):e184243](https://www.jci.org/articles/view/184243)
 
 > Next chapter → [Ch 9 · HBV vs HCV vs HIV](./09-hbv-vs-hcv-hiv.md)

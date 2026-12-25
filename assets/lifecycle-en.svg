@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" font-family="'PingFang SC','Helvetica Neue','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+    <radialGradient id="cell" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0.4"/>
+    </radialGradient>
+    <radialGradient id="nucleus" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#93c5fd" stop-opacity="0.6"/>
+    </radialGradient>
+  </defs>
+
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">HBV Life Cycle and Drug Targets</text>
+  <text x="480" y="54" text-anchor="middle" font-size="12" fill="#64748b">Every step has a drug aimed at it</text>
+
+  
+  <ellipse cx="480" cy="410" rx="420" ry="270" fill="url(#cell)" stroke="#f59e0b" stroke-width="2"/>
+  <text x="120" y="110" font-size="13" font-weight="600" fill="#92400e">Hepatocyte</text>
+
+  
+  <ellipse cx="480" cy="410" rx="200" ry="130" fill="url(#nucleus)" stroke="#3b82f6" stroke-width="2"/>
+  <text x="480" y="315" text-anchor="middle" font-size="12" font-weight="600" fill="#1e40af">Nucleus</text>
+
+  
+  <g>
+    <circle cx="100" cy="260" r="30" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/>
+    <circle cx="100" cy="260" r="18" fill="#dc2626"/>
+    <text x="100" y="264" text-anchor="middle" font-size="9" fill="#fff" font-weight="700">HBV</text>
+    <text x="100" y="315" text-anchor="middle" font-size="10" fill="#7f1d1d">Dane particle</text>
+  </g>
+
+  
+  <g>
+    <circle cx="215" cy="320" r="12" fill="#dc2626"/>
+    <text x="215" y="325" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">1</text>
+    <text x="215" y="352" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="600">Attach</text>
+    <text x="215" y="367" text-anchor="middle" font-size="10" fill="#334155">NTCP receptor</text>
+    <rect x="150" y="378" width="130" height="30" rx="6" fill="#dbeafe" stroke="#3b82f6"/>
+    <text x="215" y="392" text-anchor="middle" font-size="10" font-weight="600" fill="#1e40af">💊 Bulevirtide</text>
+    <text x="215" y="404" text-anchor="middle" font-size="9" fill="#1e40af">Entry Inhibitor</text>
+  </g>
+  <path d="M 130,260 Q 175,285 205,315" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#ared)"/>
+
+  
+  <g>
+    <circle cx="315" cy="380" r="12" fill="#dc2626"/>
+    <text x="315" y="385" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">2·3</text>
+    <text x="315" y="412" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="600">Entry</text>
+    <text x="315" y="426" text-anchor="middle" font-size="10" fill="#334155">+ Uncoating</text>
+  </g>
+
+  
+  <g>
+    <circle cx="410" cy="410" r="22" fill="#fecaca" stroke="#991b1b" stroke-width="2.5"/>
+    <text x="410" y="404" text-anchor="middle" font-size="10" fill="#7f1d1d" font-weight="700">ccc</text>
+    <text x="410" y="416" text-anchor="middle" font-size="10" fill="#7f1d1d" font-weight="700">DNA</text>
+    <text x="410" y="452" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="600">4. Hard drive</text>
+    <text x="410" y="465" text-anchor="middle" font-size="9" fill="#334155">viral reservoir</text>
+    <rect x="345" y="475" width="130" height="30" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="410" y="489" text-anchor="middle" font-size="10" font-weight="600" fill="#92400e">🔬 Gene editing</text>
+    <text x="410" y="501" text-anchor="middle" font-size="9" fill="#92400e">(Phase 1)</text>
+  </g>
+
+  
+  <g>
+    <circle cx="560" cy="410" r="12" fill="#dc2626"/>
+    <text x="560" y="415" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">5</text>
+    <text x="560" y="380" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="600">Transcription + RT</text>
+    <text x="560" y="365" text-anchor="middle" font-size="10" fill="#334155"> </text>
+
+    <rect x="500" y="440" width="130" height="30" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="565" y="454" text-anchor="middle" font-size="10" font-weight="600" fill="#166534">💊 NUCs (ETV/TDF/TAF)</text>
+    <text x="565" y="466" text-anchor="middle" font-size="9" fill="#166534">Block RT</text>
+
+    <rect x="500" y="478" width="130" height="30" rx="6" fill="#e0e7ff" stroke="#6366f1"/>
+    <text x="565" y="492" text-anchor="middle" font-size="10" font-weight="600" fill="#3730a3">💊 siRNA / ASO</text>
+    <text x="565" y="504" text-anchor="middle" font-size="9" fill="#3730a3">Degrade mRNA</text>
+  </g>
+
+  
+  <g>
+    <circle cx="720" cy="380" r="12" fill="#dc2626"/>
+    <text x="720" y="385" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">6</text>
+    <text x="720" y="352" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="600">Assembly</text>
+    <rect x="655" y="398" width="130" height="30" rx="6" fill="#fce7f3" stroke="#db2777"/>
+    <text x="720" y="412" text-anchor="middle" font-size="10" font-weight="600" fill="#9f1239">💊 Capsid Modulator</text>
+    <text x="720" y="424" text-anchor="middle" font-size="9" fill="#9f1239">Faulty shell</text>
+  </g>
+
+  
+  <g>
+    <circle cx="810" cy="300" r="12" fill="#dc2626"/>
+    <text x="810" y="305" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">7</text>
+    <text x="810" y="278" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="600">Release</text>
+    <text x="810" y="330" text-anchor="middle" font-size="9" fill="#7f1d1d">New virus + recycling</text>
+  </g>
+
+  
+  <g>
+    <circle cx="870" cy="200" r="8" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+    <circle cx="890" cy="220" r="8" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+    <circle cx="855" cy="230" r="8" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="870" y="180" text-anchor="middle" font-size="10" fill="#7f1d1d" font-weight="600">Empty HBsAg</text>
+    <text x="870" y="255" text-anchor="middle" font-size="9" fill="#7f1d1d">far outnumber virus</text>
+  </g>
+
+  
+  <g transform="translate(30,-130)">
+    <rect x="480" y="440" width="80" height="14" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+    <rect x="490" y="440" width="20" height="14" fill="#dc2626"/>
+    <text x="520" y="470" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="600">Integrated DNA</text>
+    <text x="520" y="482" text-anchor="middle" font-size="9" fill="#334155">Main HBsAg source</text>
+  </g>
+
+  
+  <path d="M 230,335 L 300,375" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M 330,395 L 385,405" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M 432,410 L 545,410" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M 575,400 L 705,385" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M 730,370 L 800,310" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+
+  
+  <path d="M 810,285 Q 700,150 500,200 Q 430,220 415,388" fill="none" stroke="#f97316" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ared)"/>
+  <text x="600" y="145" font-size="10" font-weight="600" fill="#c2410c">↺ recycling</text>
+
+  
+  <g>
+    <rect x="30" y="600" width="900" height="90" rx="10" fill="#faf5ff" stroke="#a855f7"/>
+    <text x="50" y="625" font-size="13" font-weight="700" fill="#6b21a8">The Immune Layer</text>
+    <text x="50" y="646" font-size="11" fill="#581c87">Everything above hits the virus. A real cure also needs the immune system to wake up:</text>
+    <text x="50" y="665" font-size="11" fill="#581c87">💊 Therapeutic vaccines · PD-1 inhibitors · TLR agonists · Neutralizing antibodies</text>
+    <text x="50" y="682" font-size="10" fill="#7c3aed">"Lower antigen (siRNA) + wake immunity (vaccine + PD-1)" is the leading combination idea</text>
+  </g>
+
+  <text x="480" y="710" text-anchor="middle" font-size="9" fill="#94a3b8">Jason Lee, PhD · A Patient's Guide to Hepatitis B Cure · V3.4</text>
+</svg>

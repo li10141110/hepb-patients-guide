@@ -16,7 +16,7 @@
   </defs>
 
   <text x="480" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">Roadmap to Hepatitis B Cure</text>
-  <text x="480" y="66" text-anchor="middle" font-size="13" fill="#64748b">A Patient's Guide · V3.1</text>
+  <text x="480" y="66" text-anchor="middle" font-size="13" fill="#64748b">A Patient's Guide · V3.4</text>
 
   <!-- Section 1 -->
   <rect x="30" y="90" width="900" height="290" rx="12" fill="#fef2f2" stroke="#fecaca"/>
@@ -54,9 +54,9 @@
   <text x="80" y="295" font-size="11" fill="#7c2d12">• Chronic infection lasting decades</text>
   <text x="80" y="315" font-size="11" fill="#7c2d12">• Fibrosis → cirrhosis progression</text>
   <text x="80" y="335" font-size="11" fill="#7c2d12">• Hepatocellular carcinoma (HCC)</text>
-  <text x="500" y="295" font-size="11" fill="#7c2d12">• 254 million infected worldwide</text>
-  <text x="500" y="315" font-size="11" fill="#7c2d12">• 800k–1.1M annual deaths</text>
-  <text x="500" y="335" font-size="11" fill="#7c2d12">• ~70M chronic carriers in China alone</text>
+  <text x="500" y="295" font-size="11" fill="#7c2d12">• 240 million infected worldwide</text>
+  <text x="500" y="315" font-size="11" fill="#7c2d12">• About 1.1M deaths a year (2024)</text>
+  <text x="500" y="335" font-size="11" fill="#7c2d12">• ~75M chronic infections in China</text>
 
   <!-- Section 2 -->
   <rect x="30" y="400" width="900" height="180" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
@@ -86,34 +86,34 @@
   <!-- Section 3 -->
   <rect x="30" y="600" width="900" height="290" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>
   <text x="50" y="625" font-size="15" font-weight="700" fill="#065f46">③ Tomorrow's Arsenal</text>
-  <text x="50" y="642" font-size="11" fill="#064e3b">Next-gen drugs in Phase II/III · monotherapy limited · combination is consensus</text>
+  <text x="50" y="642" font-size="11" fill="#064e3b">First ASO approved in 2026 · most others in Phase I–III · combination is consensus</text>
 
   <g font-size="11" fill="#111827">
     <rect x="55" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="140" y="688" text-anchor="middle" font-weight="700">siRNA</text>
-    <text x="140" y="706" text-anchor="middle" font-size="10" fill="#6b7280">VIR-2218 / JNJ-3989</text>
-    <text x="140" y="723" text-anchor="middle" font-size="10" fill="#6b7280">RG6346</text>
+    <text x="140" y="706" text-anchor="middle" font-size="10" fill="#6b7280">Xalnesiran / HRS-5635</text>
+    <text x="140" y="723" text-anchor="middle" font-size="10" fill="#6b7280">Phase II/III</text>
     <text x="140" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ Hits both cccDNA + integrated</text>
     <text x="140" y="756" text-anchor="middle" font-size="10" fill="#6b7280">"Shuts off the factory"</text>
 
     <rect x="235" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="320" y="688" text-anchor="middle" font-weight="700">ASO</text>
     <text x="320" y="706" text-anchor="middle" font-size="10" fill="#6b7280">Bepirovirsen (GSK)</text>
-    <text x="320" y="723" text-anchor="middle" font-size="10" fill="#6b7280">Phase III B-Well</text>
+    <text x="320" y="723" text-anchor="middle" font-size="10" fill="#6b7280">Approved 2026 (JP/US/CN)</text>
     <text x="320" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ Rapid HBsAg drop</text>
     <text x="320" y="756" text-anchor="middle" font-size="10" fill="#6b7280">Antisense oligonucleotide</text>
 
     <rect x="415" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="500" y="688" text-anchor="middle" font-weight="700">Capsid Modulators</text>
-    <text x="500" y="706" text-anchor="middle" font-size="10" fill="#6b7280">ABI-H3733</text>
-    <text x="500" y="723" text-anchor="middle" font-size="10" fill="#6b7280">JNJ series</text>
+    <text x="500" y="706" text-anchor="middle" font-size="10" fill="#6b7280">ALG-000184</text>
+    <text x="500" y="723" text-anchor="middle" font-size="10" fill="#6b7280">Phase II</text>
     <text x="500" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ Break assembly</text>
     <text x="500" y="756" text-anchor="middle" font-size="10" fill="#6b7280">Disrupt nucleocapsid</text>
 
     <rect x="595" y="665" width="170" height="95" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="680" y="688" text-anchor="middle" font-weight="700">Entry Inhibitors</text>
     <text x="680" y="706" text-anchor="middle" font-size="10" fill="#6b7280">Bulevirtide</text>
-    <text x="680" y="723" text-anchor="middle" font-size="10" fill="#6b7280">(EU approved)</text>
+    <text x="680" y="723" text-anchor="middle" font-size="10" fill="#6b7280">(Hep D: EU, US)</text>
     <text x="680" y="741" text-anchor="middle" font-size="10" fill="#059669">✓ Lock the door</text>
     <text x="680" y="756" text-anchor="middle" font-size="10" fill="#6b7280">Blocks NTCP receptor</text>
 
@@ -126,15 +126,15 @@
 
     <rect x="55" y="775" width="435" height="90" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="272" y="798" text-anchor="middle" font-weight="700">CRISPR / Gene Editing</text>
-    <text x="272" y="818" text-anchor="middle" font-size="10" fill="#6b7280">Direct cccDNA cleavage · preclinical → early Phase I</text>
-    <text x="272" y="836" text-anchor="middle" font-size="10" fill="#059669">✓ The only theoretical path to sterilizing cure</text>
+    <text x="272" y="818" text-anchor="middle" font-size="10" fill="#6b7280">Direct cccDNA cleavage · PBGENE-HBV in Phase I</text>
+    <text x="272" y="836" text-anchor="middle" font-size="10" fill="#059669">✓ The most likely path to a sterilizing cure</text>
     <text x="272" y="854" text-anchor="middle" font-size="10" fill="#dc2626">✗ Delivery, off-target, safety hurdles enormous</text>
 
     <rect x="500" y="775" width="425" height="90" rx="8" fill="#fef9c3" stroke="#facc15"/>
     <text x="712" y="798" text-anchor="middle" font-weight="700" fill="#713f12">Combination Therapy</text>
     <text x="712" y="820" text-anchor="middle" font-size="11" fill="#713f12">NUC + siRNA/ASO + Capsid + Immune modulator</text>
     <text x="712" y="840" text-anchor="middle" font-size="11" fill="#713f12">"Multi-hit + immune wake-up" is the emerging consensus</text>
-    <text x="712" y="856" text-anchor="middle" font-size="10" fill="#713f12">Key Phase III readouts expected 2026-2030</text>
+    <text x="712" y="856" text-anchor="middle" font-size="10" fill="#713f12">Key Phase III readouts expected 2027-2030</text>
   </g>
 
   <!-- Section 4 -->
@@ -144,7 +144,7 @@
   <g>
     <rect x="80" y="960" width="380" height="115" rx="10" fill="#fff" stroke="#059669" stroke-width="1.6"/>
     <text x="270" y="985" text-anchor="middle" font-size="14" font-weight="700" fill="#065f46">Functional Cure</text>
-    <text x="270" y="1008" text-anchor="middle" font-size="11" fill="#334155">Sustained HBsAg loss + anti-HBs seroconversion</text>
+    <text x="270" y="1008" text-anchor="middle" font-size="11" fill="#334155">Sustained HBsAg loss + undetectable HBV DNA</text>
     <text x="270" y="1027" text-anchor="middle" font-size="11" fill="#334155">No relapse after treatment stops</text>
     <text x="270" y="1046" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">Realistic near-term goal</text>
     <text x="270" y="1064" text-anchor="middle" font-size="10" fill="#64748b">cccDNA persists but silenced · HCC surveillance continues</text>
@@ -154,12 +154,12 @@
     <text x="690" y="1008" text-anchor="middle" font-size="11" fill="#334155">cccDNA fully cleared + integrated DNA silenced</text>
     <text x="690" y="1027" text-anchor="middle" font-size="11" fill="#334155">True virological eradication</text>
     <text x="690" y="1046" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">Long-term aspiration</text>
-    <text x="690" y="1064" text-anchor="middle" font-size="10" fill="#64748b">Requires CRISPR or immune clearance of infected cells</text>
+    <text x="690" y="1064" text-anchor="middle" font-size="10" fill="#64748b">Needs gene editing or immune clearance of infected cells</text>
   </g>
 
   <line x1="480" y1="380" x2="480" y2="400" stroke="#4b5563" stroke-width="2" marker-end="url(#arr)"/>
   <line x1="480" y1="580" x2="480" y2="600" stroke="#4b5563" stroke-width="2" marker-end="url(#arr)"/>
   <line x1="480" y1="890" x2="480" y2="910" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)"/>
 
-  <text x="480" y="1110" text-anchor="middle" font-size="10" fill="#94a3b8">Jason Lee, PhD · A Patient's Guide to Hepatitis B Cure · V3.1 · 2026 · CC BY-NC-SA</text>
+  <text x="480" y="1110" text-anchor="middle" font-size="10" fill="#94a3b8">Jason Lee, PhD · A Patient's Guide to Hepatitis B Cure · V3.4 · 2026 · CC BY-NC-SA</text>
 </svg>
