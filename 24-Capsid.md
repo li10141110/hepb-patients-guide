@@ -54,7 +54,14 @@ CAM 的独特价值:
 ### CAM-I 家族(异型装配)
 
 **GLS4**(东阳光,中国)、**RO7049389**(Roche)
-- 都做过 II 期
+- GLS4 联合利托那韦已进入 III 期([药渡 2025-02](https://www.pharnexcloud.com/zixun/sd_37714));RO7049389 停在 II 期
+
+### GST-HG141(广生堂,中国)📅
+
+- 核心蛋白调节剂,给"吃着核苷药、DNA 仍压不净"的人加用
+- II 期(发表于 *eClinicalMedicine*,2025 年 8 月):24 周时 DNA 降到检测下限以下的比例 **82-84%**,只用核苷药 32%
+- **III 期已在 2026 年 2 月完成 578 例入组**([新浪财经 2026-12](https://cj.sina.com.cn/articles/view/1801487174/6b60834602003bycw))
+- 注意:它的目标是**把病毒压得更干净**,不是治愈
 
 ### Assembly Biosciences 的系列
 
@@ -97,7 +104,7 @@ CAM 的独特价值:
 
 **试验设计:**
 - 59 名慢性乙肝患者,5 个剂量组(10/50/100/300 mg vs 安慰剂)
-- 7 个中心(香港、中国、摩尔多瓦、新西兰、英国)
+- 多个中心(香港、中国内地、摩尔多瓦、新西兰、英国)
 - 中位年龄 37 岁,68% 亚洲人
 
 **HBV DNA 压制:**
@@ -233,7 +240,7 @@ CAM 领域正在经历一次**重新定位**:
 **5-10 年内预期:**
 
 - 至少一款 CAM 获批(作为联合方案组件)
-- 更多 Class I CAM 进入临床
+- GST-HG141、GLS4 等国产药的 III 期结果公布
 - 与 siRNA / 免疫的组合数据更成熟
 
 ---
@@ -256,7 +263,5 @@ CAM 领域正在经历一次**重新定位**:
 - Aligos Therapeutics. *The Discovery and Preclinical Profile of ALG-000184.* PMID: 39575679
 - B-SUPREME Phase 2: ClinicalTrials.gov NCT06963710 (200 patients, 48 wk, vs TDF, global)
 - Phase 1 SAD/MAD: ClinicalTrials.gov NCT04536337 (completed, 165 patients)
-- Yuen MF. et al. *Capsid inhibitors in HBV.* J Hepatol. 2022
-- Lambert E. et al. *CAM-E mechanism: empty capsid assembly in HBV.* Antiviral Res. 2023
 
 > 下一章 → [Ch 25 · Entry Inhibitor](./25-Entry.md)

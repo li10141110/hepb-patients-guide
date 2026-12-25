@@ -45,7 +45,9 @@ Johns Hopkins 团队 2025 年的研究直接测到了这个现象:
 
 也就是说,**当 cccDNA 被压下去后,整合 DNA 接管了 HBsAg 生产。**
 
-**这就是为什么核苷药永远做不到 HBsAg 转阴——它从没针对整合 DNA。**
+**这就是为什么核苷药很少能让 HBsAg 转阴(每年不到 1%)——它从没针对整合 DNA。**
+
+> 证据强度:这项研究([J Clin Invest 2025;135(6):e184243](https://www.jci.org/articles/view/184243))分析了 10 名同时感染 HIV 和 HBV 的男性的肝穿样本,共 3436 个肝细胞。样本不大,但方法很直接。
 
 ---
 
@@ -180,6 +182,6 @@ HBcrAg 高,提示 cccDNA 活跃;低,提示被抑制或减少。
 
 **延伸阅读**
 - Wooddell CI. et al. *HBsAg from integrated DNA sustains circulation after nucleic acid therapy*. Sci Transl Med. 2017
-- Johns Hopkins. *Transcription of HBsAg shifts from cccDNA to integrated HBV DNA during treatment*. 2025
+- Taddese M. et al. *Transcription of hepatitis B surface antigen shifts from cccDNA to integrated HBV DNA during treatment*. [J Clin Invest 2025;135(6):e184243](https://www.jci.org/articles/view/184243)
 
 > 下一章 → [Ch 9 · 乙肝 vs 丙肝 vs HIV](./09-HBV-vs-HCV-vs-HIV.md)

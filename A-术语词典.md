@@ -24,6 +24,7 @@
 **AHB-137** — 浩博医药的 ASO 类在研药
 **Bepirovirsen** — 贝普若韦生,GSK 的 ASO 类药,2026 年在日本、美国(Hibsago)、中国(贺舒可)获批
 **Bulevirtide** — 已上市的 Entry Inhibitor,用于丁肝(欧盟 2020,美国 2026)
+**BRII-179** — 腾盛博药的治疗性疫苗,与 Elebsiran、Peg-IFN 联合,II 期
 **立贝韦塔单抗(Libevitug,华优诺®)** — 结合 PreS1 的单克隆抗体,用于丁肝(中国 2026 年 1 月附条件批准)
 
 ## C
@@ -54,6 +55,7 @@
 
 ## G
 
+**GST-HG141** — 广生堂的核心蛋白调节剂,中国 III 期
 **GalNAc** — N-Acetyl Galactosamine,肝靶向递送分子
 **Genotype** — 基因型,HBV 分 A-J 共 10 型
 
@@ -122,9 +124,10 @@
 
 **T Cell Exhaustion** — T 细胞耗竭
 **TAF** — Tenofovir Alafenamide,富马酸丙酚替诺福韦
-**TDF** — Tenofovir Disoproxil Fumarate,富马酸替诺福韦
+**TDF** — Tenofovir Disoproxil Fumarate,富马酸替诺福韦二吡呋酯
 **TDP2** — Tyrosyl-DNA Phosphodiesterase 2,cccDNA 形成相关酶
 **TLR** — Toll-like Receptor,天然免疫感应分子
+**TUNE-401** — Tune 的表观沉默药,给 cccDNA 和整合 DNA"上锁",Ib/IIa 期
 **TMF** — Tenofovir Amibufenamide,艾米替诺福韦,中国一线核苷(酸)类药
 **Tobevibart** — Vir 的抗 HBsAg 单克隆抗体,即 VIR-3434
 

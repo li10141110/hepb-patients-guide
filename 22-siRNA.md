@@ -31,7 +31,7 @@ siRNA = **small interfering RNA**(小干扰 RNA)。
 
 **这是核苷药做不到的"通吃两个来源"。**
 
-临床数据显示,siRNA 能把 HBsAg 降 **2-3 个 log**——从 10⁴ 降到 10¹ 级别,是核苷药几十年都做不到的深度。
+临床数据显示,siRNA 加核苷药能把 HBsAg 平均降 **1-2 个 log**(降到原来的十分之一到百分之一),少数人更多。这是核苷药单用很难做到的深度。
 
 ---
 
@@ -49,6 +49,9 @@ siRNA = **small interfering RNA**(小干扰 RNA)。
 **Elebsiran**(Vir,原名 VIR-2218)
 - **旧版把 Elebsiran 和 VIR-2218 列成两个药,其实是同一个**(Alnylam 发明,授权给 Vir)
 - 乙肝方向没有合作伙伴就不进 III 期([Vir 公告 2025-05](https://investors.vir.bio/news/news-details/2025/Vir-Biotechnology-Announces-Preliminary-24-Week-Post-End-of-Treatment-Data-for-Tobevibart-and-Elebsiran-Combinations-in-Chronic-Hepatitis-B-From-the-MARCH-Study/default.aspx));丁肝方向 III 期已达主要终点
+
+**Elebsiran + BRII-179 + Peg-IFN**(Brii,大中华区)📅
+- II 期 ENHANCE:停药 24 周后转阴 17.3%,单用 Peg-IFN 6.1%([HCPLive 2026-11-06](https://www.hcplive.com/view/triple-therapy-more-than-doubles-hbsag-loss-vs-peginterferon-in-hbv))
 
 **Imdusiran**(Arbutus,AB-729)
 - 公司称 IIa 期有 8 人达到功能性治愈,后续随访又增加 2 人;IIb 期在筹备([Arbutus 2026 Q2](https://www.technologypresswirenetherlands.com/article/933607709-arbutus-reports-second-quarter-2026-financial-results-and-provides-corporate-update))
@@ -105,7 +108,7 @@ GalNAc(N-乙酰半乳糖胺)是肝细胞表面 **ASGPR 受体**特异识别的�
 - **深度降 HBsAg** — 这是核心武器
 - **通吃 cccDNA + 整合** — 覆盖两个来源
 - **注射频率友好** — 一般每 4-12 周一次
-- **口服核苷药相比,能实现"停药后维持"的可能性**
+- 和口服核苷药相比,多了一点"停药后仍能维持"的可能
 - **副作用总体温和**——注射部位反应,偶见 ALT 升高
 
 ---
@@ -129,7 +132,7 @@ GalNAc(N-乙酰半乳糖胺)是肝细胞表面 **ASGPR 受体**特异识别的�
 - **需要密切监测**
 
 **④ 长期安全性尚在积累**
-- siRNA 在 HBV 领域临床应用不到 10 年
+- 现在这一代 siRNA 用于 HBV 的临床研究只有几年
 - 长期(> 5 年)数据还有限
 
 ---
@@ -156,7 +159,7 @@ siRNA 和 ASO 常被并列讨论,但机制略有不同:
 如果你在关注 siRNA 试验:
 
 **入组常见要求:**
-- HBsAg > 500 或 > 1000 IU/mL
+- HBsAg 在指定范围内(各试验不同,很多要求 100-3000,也有的收更高的)
 - 已经稳定核苷药治疗
 - 无肝硬化或轻度纤维化
 - ALT < 2-3 × ULN
@@ -169,7 +172,7 @@ siRNA 和 ASO 常被并列讨论,但机制略有不同:
 **结束后:**
 - 停药观察
 - HBsAg 反弹很常见——不用绝望
-- 一小部分达到功能性治愈——那就是你
+- 只有一小部分达到功能性治愈,要有"可能没成功"的心理准备
 
 ---
 
@@ -190,7 +193,7 @@ siRNA 和 ASO 常被并列讨论,但机制略有不同:
 - siRNA **降解 HBV mRNA**,让 HBsAg 造不出来
 - **通吃 cccDNA 和整合 DNA 两个来源**
 - 靠 GalNAc 递送,精准到肝
-- HBsAg 深度下降 2-3 log(核苷药做不到)
+- HBsAg 平均下降约 1-2 log(核苷药很难做到)
 - 主要候选:**Xalnesiran、Daplusiran/Tomligisiran、Elebsiran、Imdusiran、HRS-5635**;**都还没获批**
 - 单药不能治愈,需要联合免疫策略
 - 加 Peg-IFN 后停药转阴率约 23%(II 期,小样本)

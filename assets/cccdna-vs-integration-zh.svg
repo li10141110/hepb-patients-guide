@@ -35,9 +35,9 @@
       <text x="300" y="214" text-anchor="middle" font-size="8" fill="#7f1d1d" font-weight="700">ccc</text>
     </g>
 
-    <text x="250" y="285" text-anchor="middle" font-size="10" fill="#7f1d1d">每细胞 1-50 拷贝</text>
+    <text x="250" y="285" text-anchor="middle" font-size="10" fill="#7f1d1d">平均每肝细胞约 0.1 个</text>
     <text x="250" y="300" text-anchor="middle" font-size="10" fill="#7f1d1d">独立微染色体</text>
-    <text x="250" y="315" text-anchor="middle" font-size="10" fill="#7f1d1d">半衰期以"年"计</text>
+    <text x="250" y="315" text-anchor="middle" font-size="10" fill="#7f1d1d">长期吃药后降得很慢</text>
   </g>
 
   <!-- 右半:整合 DNA -->
@@ -65,7 +65,7 @@
     <rect x="740" y="236" width="20" height="8" fill="#dc2626"/>
     <rect x="790" y="236" width="16" height="8" fill="#dc2626"/>
 
-    <text x="710" y="285" text-anchor="middle" font-size="10" fill="#7f1d1d">每肝 10⁷ - 10⁹ 位点</text>
+    <text x="710" y="285" text-anchor="middle" font-size="10" fill="#7f1d1d">约每 10³-10⁴ 个细胞 1 处</text>
     <text x="710" y="300" text-anchor="middle" font-size="10" fill="#7f1d1d">嵌入宿主基因组</text>
     <text x="710" y="315" text-anchor="middle" font-size="10" fill="#7f1d1d">感染早期就发生,永久保留</text>
   </g>
@@ -77,7 +77,7 @@
   <!-- HBsAg工厂 -->
   <rect x="330" y="400" width="300" height="70" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
   <text x="480" y="428" text-anchor="middle" font-size="14" font-weight="700" fill="#78350f">🏭 HBsAg 工厂</text>
-  <text x="480" y="448" text-anchor="middle" font-size="10" fill="#78350f">每天造出海量 HBsAg 空壳(是完整病毒的 10000 倍)</text>
+  <text x="480" y="448" text-anchor="middle" font-size="10" fill="#78350f">每天造出海量 HBsAg 空壳(远多于完整病毒)</text>
   <text x="480" y="462" text-anchor="middle" font-size="10" fill="#78350f">→ 消耗抗体 · 麻痹免疫</text>
 
   <!-- 对比表 -->
@@ -116,7 +116,7 @@
     <text x="70" y="622" fill="#059669">siRNA / ASO ⭐</text>
     <text x="270" y="622" fill="#059669">✅ 有效</text>
     <text x="450" y="622" fill="#059669">✅ 有效</text>
-    <text x="640" y="622" fill="#059669">深度下降 2-3 log</text>
+    <text x="640" y="622" fill="#059669">平均降 1-2 log</text>
     <text x="810" y="622" fill="#f97316">ASO 已获批</text>
   </g>
   <line x1="55" y1="630" x2="900" y2="630" stroke="#e2e8f0"/>
@@ -138,6 +138,6 @@
     <text x="810" y="672" fill="#dc2626">I 期</text>
   </g>
 
-  <text x="480" y="705" text-anchor="middle" font-size="10" font-weight="600" fill="#4c1d95">💡 siRNA / ASO 是**唯一能"通吃两个来源"**的机制,这就是它们的革命性</text>
+  <text x="480" y="705" text-anchor="middle" font-size="10" font-weight="600" fill="#4c1d95">💡 siRNA / ASO 能同时打到两个来源,这是它们和老药最大的不同</text>
   <text x="480" y="717" text-anchor="middle" font-size="9" fill="#94a3b8">Jason Lee, PhD · 乙肝治愈手册 V3.1</text>
 </svg>

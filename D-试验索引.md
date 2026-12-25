@@ -68,6 +68,16 @@
 
 ---
 
+## BRII-179 + Elebsiran + Peg-IFN
+
+**ENHANCE(II 期)**
+- NCT06650852;停药 24 周后 HBsAg 转阴 17.3%,单用 Peg-IFN 6.1%([HCPLive 2026-11-06](https://www.hcplive.com/view/triple-therapy-more-than-doubles-hbsag-loss-vs-peginterferon-in-hbv))
+
+**ENRICH(II 期,单臂)**
+- 停药 24 周后 32.4%
+
+---
+
 ## VTP-300(治疗性疫苗)
 
 **HBV003(II 期)**
@@ -115,6 +125,11 @@
 **Precision Bio ARCUS 项目**
 - **ELIMINATE-B(I 期,进行中)**:NCT06680232([Precision 公告 2026-11-05](https://investor.precisionbiosciences.com/news-releases/news-release-details/precision-biosciences-announces-late-breaking-pbgene-hbv-data))
 - **ELIMINATE-B2(II 期)**:计划 2027 年第一季度开始
+
+---
+
+**Tune TUNE-401(表观沉默)**
+- Ib/IIa 期,2026 年 5 月公布数据([Tune 公告 2026-05-30](https://businesswire.com/news/home/20260530052195/en/Tune-Therapeutics-Presents-Positive-Phase-1b2a-Proof-of-Concept-Data-on-TUNE-401-a-First-in-Class-Epigenetic-Silencer-for-Patients-with-Hepatitis-B-at-EASL-2026))
 
 ---
 

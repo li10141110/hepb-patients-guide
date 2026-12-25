@@ -30,6 +30,19 @@
 
 ---
 
+**2026-12-25 逐章审阅时新增**
+
+- cccDNA 半衰期与数量:[2023 年综述](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10058911/);整合:[Tu 等,Viruses 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7911709)
+- 肝癌年发病率:[2021 年 Meta 分析](https://pubmed.ncbi.nlm.nih.gov/34089852/);肝癌病因:[《柳叶刀》肝癌重大报告 2025](https://www.eurekalert.org/news-releases/1092387)
+- 治愈定义:[2022 年 AASLD-EASL 终点会议报告](https://pmc.ncbi.nlm.nih.gov/articles/PMC12373085);TAF 换药后血脂:[Hepatol Int 2023](https://link.springer.com/article/10.1007/s12072-023-10528-7);TAF 集采:[新京报 2023-04-10](https://www.bjnews.com.cn/detail/1681130290168070.html)
+- BRII-179 组合:[HCPLive 2026-11-06](https://www.hcplive.com/view/triple-therapy-more-than-doubles-hbsag-loss-vs-peginterferon-in-hbv);TUNE-401:[Tune 公告 2026-05-30](https://businesswire.com/news/home/20260530052195/en/Tune-Therapeutics-Presents-Positive-Phase-1b2a-Proof-of-Concept-Data-on-TUNE-401-a-First-in-Class-Epigenetic-Silencer-for-Patients-with-Hepatitis-B-at-EASL-2026);广生堂:[新浪财经 2026-12](https://cj.sina.com.cn/articles/view/1801487174/6b60834602003bycw)
+- mRNA 疫苗:[2026 年 mRNA 综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC12830159/);Nivolumab:[J Hepatol 2019](https://pubmed.ncbi.nlm.nih.gov/31306680/);SCG101:[Gut 2025](https://pubmed.ncbi.nlm.nih.gov/40803751/)
+- 孩子接种后检测:[美国 CDC](https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/guidelines-for-post-vaccination-serologic-testing.html);就业体检:[2010 年通知报道](https://www.rmzxw.com.cn/sqmy/jhms/2015/04/16/483891.shtml)
+
+> ⚠️ 下面按篇章列出的旧文献,是作者早期整理的,标题多为简写,**没有逐条核对**。引用前请到 PubMed 查原文。
+
+---
+
 ## 综合入门
 
 - **WHO. *Global Hepatitis Report*.** 最新版
@@ -50,7 +63,7 @@
 
 **整合:**
 - Tu T. et al. *HBV DNA Integration*. Viruses. 2021.
-- Johns Hopkins Medicine. *Transcription of HBsAg shifts from cccDNA to integrated HBV DNA during treatment*. 2025.
+- Taddese M. et al. *Transcription of hepatitis B surface antigen shifts from cccDNA to integrated HBV DNA during treatment*. [J Clin Invest 2025;135(6):e184243](https://www.jci.org/articles/view/184243).
 
 **流行病学:**
 - Polaris Observatory Collaborators. *Global prevalence of HBV*. Lancet Gastroenterol Hepatol.
@@ -101,9 +114,9 @@
 ## 第四篇 How
 
 **核苷类药物:**
-- Chan HL. et al. *TAF vs TDF in HBV*. Lancet Gastroenterol Hepatol. 2018.
+- Agarwal K. et al. *96 weeks treatment of tenofovir alafenamide vs. tenofovir disoproxil fumarate for hepatitis B virus infection*. J Hepatol. 2018.
 - Buti M. et al. *Long-term TDF safety*. Aliment Pharmacol Ther. 2018.
-- Agarwal K. et al. *Switching to TAF: 96-week results*. J Hepatol. 2020.
+- Lampertico P. et al. *Switching from TDF to TAF in virologically suppressed patients*. Lancet Gastroenterol Hepatol. 2020.
 
 **干扰素:**
 - Sonneveld MJ. et al. *HBsAg quantification during Peg-IFN*. Hepatology. 2010.
@@ -123,7 +136,6 @@
 
 **联合疗法:**
 - Fanning GC. et al. *Therapeutic strategies for HBV cure*. Nat Rev Drug Discov. 2019.
-- Yuen MF. et al. *Combination therapies for chronic HBV*. J Hepatol. 2024.
 
 **siRNA:**
 - Yuen MF. et al. *JNJ-3989 in chronic HBV*. Lancet Gastroenterol Hepatol. 2022.
@@ -134,7 +146,7 @@
 - Hou J. et al. *Phase 3 Results of Bepirovirsen Treatment for Chronic Hepatitis B Virus Infection*. [NEJM 2026;394:2395-406](https://doi.org/10.1056/NEJMoa2515131)
 
 **Capsid Modulators:**
-- Yuen MF. et al. *Capsid inhibitors in HBV*. J Hepatol. 2022.
+- Aligos Therapeutics. *ALG-000184 monotherapy in chronic HBV infection: phase 1*. Lancet Gastroenterol Hepatol. 2026. PMID 41554267.
 
 **Entry Inhibitor:**
 - Wedemeyer H. et al. *Bulevirtide in chronic HDV*. NEJM. 2023.
@@ -183,7 +195,6 @@
 
 ## 患者向科普书
 
-- **《肝脏的秘密》** —— Emil D. Rocha
 - **HBV Foundation Educational Materials**(hepb.org)
 - **中国肝炎防治基金会** 出版物
 
@@ -231,7 +242,7 @@
 ---
 
 **Jason Lee, PhD**
-**乙肝治愈手册 · V3.3 · 2026**
+**乙肝治愈手册 · V3.4 · 2026**
 
 ---
 

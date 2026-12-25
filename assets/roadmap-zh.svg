@@ -145,7 +145,7 @@
     <rect x="55" y="775" width="435" height="90" rx="8" fill="#fff" stroke="#10b981"/>
     <text x="272" y="798" text-anchor="middle" font-weight="700">CRISPR / 基因编辑</text>
     <text x="272" y="818" text-anchor="middle" font-size="10" fill="#6b7280">直接切断 cccDNA · PBGENE-HBV 在 I 期</text>
-    <text x="272" y="836" text-anchor="middle" font-size="10" fill="#059669">✓ 理论上唯一能实现 sterilizing cure 的路径</text>
+    <text x="272" y="836" text-anchor="middle" font-size="10" fill="#059669">✓ 理论上最可能实现 sterilizing cure 的路径</text>
     <text x="272" y="854" text-anchor="middle" font-size="10" fill="#dc2626">✗ 递送、脱靶、安全性挑战巨大</text>
 
     <!-- Combination -->

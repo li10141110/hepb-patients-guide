@@ -58,6 +58,10 @@
 - 阶段:**I 期**,计划 2027 年进入 II 期
 - 亮点:首次报告人体肝内 cccDNA 下降
 
+**Tune Therapeutics**
+- 主打:TUNE-401(表观沉默,不切 DNA)
+- 阶段:Ib/IIa 期,II 期最早 2026 年底启动([Tune 公告 2026-05-30](https://businesswire.com/news/home/20260530052195/en/Tune-Therapeutics-Presents-Positive-Phase-1b2a-Proof-of-Concept-Data-on-TUNE-401-a-First-in-Class-Epigenetic-Silencer-for-Patients-with-Hepatitis-B-at-EASL-2026))
+
 **Excision BioTherapeutics**
 - 主打:CRISPR 抗病毒
 - 亮点:曾有 HIV CRISPR 经验
@@ -80,6 +84,16 @@
 
 **正大天晴(中国生物制药)**
 - 贝普若韦生的中国商业化合作方;自有 siRNA 项目
+
+**广生堂(福建)**
+- 主打:GST-HG141(核心蛋白调节剂,**III 期**,2026 年 2 月完成入组)、GST-HG131(口服 HBsAg 抑制剂,II 期)
+- 来源:[新浪财经 2026-12](https://cj.sina.com.cn/articles/view/1801487174/6b60834602003bycw)
+
+**腾盛博药(Brii Biosciences)**
+- 主打:BRII-179(治疗性疫苗)+ Elebsiran + Peg-IFN,II 期([HCPLive 2026-11-06](https://www.hcplive.com/view/triple-therapy-more-than-doubles-hbsag-loss-vs-peginterferon-in-hbv))
+
+**华辉安健**
+- 立贝韦塔单抗(丁肝),2026 年 1 月在中国附条件批准
 
 **以下条目本次没有逐一核实 ⚠️**
 
@@ -113,12 +127,8 @@
 - ASO 领域鼻祖
 - 与 GSK 等合作
 
-**Moderna / BioNTech**
-- mRNA 疫苗平台,早期 HBV 治疗性疫苗项目
-
-**Beam Therapeutics / Verve Therapeutics**
+**Beam Therapeutics**
 - 碱基编辑平台
-- 探索 HBV 应用
 
 **Intellia Therapeutics**
 - CRISPR 平台,LNP 递送先驱
@@ -138,9 +148,12 @@
 | mRNA | siRNA | HRS-5635 | 恒瑞 |
 | mRNA | ASO | **Bepirovirsen(已获批)** | GSK |
 | mRNA | ASO | AHB-137 | 浩博医药 |
+| cccDNA | 表观沉默 | TUNE-401 | Tune |
 | Capsid 装配 | CAM | ALG-000184 | Aligos |
+| Capsid 装配 | CAM | GST-HG141 | 广生堂 |
 | HBsAg 中和 | 抗体 | Tobevibart(VIR-3434) | Vir Biotech |
-| 免疫 | 治疗性疫苗 | VTP-300 | Barinthus |
+| 免疫 | 治疗性疫苗 | BRII-179 | 腾盛博药 |
+| 免疫 | 治疗性疫苗 | VTP-300(已停止投入) | Barinthus |
 | 免疫 | TLR8 激动剂 | Selgantolimod | Gilead |
 | 免疫 | PD-1 | 多个抗体 | 多家 |
 
